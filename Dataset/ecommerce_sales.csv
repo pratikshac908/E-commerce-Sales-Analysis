@@ -1,0 +1,2001 @@
+Order_ID,Order_Date,Customer_ID,Product,Category,Quantity,Unit_Price,Discount,Payment_Method,Region,City,Order_Status
+ORD00001,2024-02-02,CUST0118,Blender,Home & Kitchen,2,36.16,0.0,Digital Wallet,North,Bhaktapur,Returned
+ORD00002,2024-10-10,CUST0626,Blender,Home & Kitchen,2,38.65,0.2,Cash,South,Lahan,Completed
+ORD00003,2024-08-27,CUST0223,Jeans,Clothing,5,39.69,0.0,Bank Transfer,East,Itahari,Cancelled
+ORD00004,2024-06-09,CUST0314,Novel,Books,1,12.72,0.1,Digital Wallet,North,Bidur,Completed
+ORD00005,2024-06-07,CUST0417,Jeans,Clothing,1,39.62,0.0,Credit Card,East,Birtamod,Completed
+ORD00006,2024-11-10,CUST0552,Smart Watch,Electronics,5,85.8,0.2,Bank Transfer,East,Itahari,Completed
+ORD00007,2024-02-01,CUST0513,Blender,Home & Kitchen,3,38.43,0.05,Credit Card,East,Birtamod,Returned
+ORD00008,2024-09-12,CUST0669,Business Studies,Books,1,20.14,0.0,Debit Card,East,Dharan,Cancelled
+ORD00009,2024-03-14,CUST0500,Keyboard,Electronics,3,33.03,0.0,Debit Card,West,Nepalgunj,Completed
+ORD00010,2024-02-04,CUST0558,Jeans,Clothing,3,41.84,0.1,Bank Transfer,Central,Dhading,Completed
+ORD00011,2024-07-11,CUST0401,Novel,Books,2,13.23,0.2,Credit Card,Central,Hetauda,Completed
+ORD00012,2024-12-23,CUST0292,Bedsheet Set,Home & Kitchen,3,30.37,0.2,Bank Transfer,East,Itahari,Completed
+ORD00013,2024-09-26,CUST0640,Novel,Books,4,13.12,0.0,Debit Card,Central,Gorkha,Completed
+ORD00014,2024-10-05,CUST0265,Sneakers,Clothing,2,62.31,0.05,Digital Wallet,South,Lahan,Completed
+ORD00015,2024-09-19,CUST0435,Coffee Maker,Home & Kitchen,5,57.18,0.0,Credit Card,North,Bidur,Completed
+ORD00016,2024-10-14,CUST0205,T-Shirt,Clothing,3,15.51,0.05,Debit Card,South,Birgunj,Completed
+ORD00017,2024-07-06,CUST0338,Business Studies,Books,5,19.91,0.1,Digital Wallet,North,Kathmandu,Cancelled
+ORD00018,2024-02-16,CUST0257,Jeans,Clothing,1,40.78,0.0,Digital Wallet,West,Pokhara,Completed
+ORD00019,2024-11-03,CUST0181,Blender,Home & Kitchen,2,39.15,0.1,Bank Transfer,North,Bidur,Completed
+ORD00020,2024-06-13,CUST0575,T-Shirt,Clothing,4,13.58,0.15,Bank Transfer,South,Lahan,Completed
+ORD00021,2024-07-02,CUST0538,Jeans,Clothing,5,37.87,0.0,Cash,South,Lahan,Completed
+ORD00022,2024-05-15,CUST0492,Blender,Home & Kitchen,2,41.32,0.0,Debit Card,East,Dharan,Completed
+ORD00023,2024-03-07,CUST0059,Jeans,Clothing,5,38.23,0.0,Debit Card,Central,Bharatpur,Completed
+ORD00024,2024-12-05,CUST0175,Business Studies,Books,1,20.31,0.0,Bank Transfer,West,Dhangadhi,Completed
+ORD00025,2024-10-13,CUST0153,Jacket,Clothing,3,77.65,0.0,Digital Wallet,Central,Gorkha,Completed
+ORD00026,2024-08-23,CUST0499,Blender,Home & Kitchen,2,35.86,0.1,Bank Transfer,West,Dhangadhi,Pending
+ORD00027,2024-05-27,CUST0625,T-Shirt,Clothing,3,16.46,0.0,Cash,East,Birtamod,Completed
+ORD00028,2024-10-28,CUST0266,Jacket,Clothing,5,70.64,0.1,Cash,Central,Dhading,Completed
+ORD00029,2024-07-18,CUST0232,T-Shirt,Clothing,4,16.42,0.15,Bank Transfer,North,Bhaktapur,Completed
+ORD00030,2024-06-11,CUST0391,Headphones,Electronics,4,48.05,0.15,Digital Wallet,West,Pokhara,Completed
+ORD00031,2024-06-13,CUST0692,Headphones,Electronics,2,42.88,0.1,Debit Card,East,Itahari,Completed
+ORD00032,2024-03-24,CUST0260,Coffee Maker,Home & Kitchen,5,51.32,0.0,Cash,East,Itahari,Pending
+ORD00033,2024-02-03,CUST0195,Blender,Home & Kitchen,3,36.84,0.0,Debit Card,East,Itahari,Cancelled
+ORD00034,2024-07-21,CUST0366,Blender,Home & Kitchen,4,37.53,0.0,Digital Wallet,Central,Hetauda,Completed
+ORD00035,2024-11-20,CUST0642,Smart Watch,Electronics,4,84.91,0.2,Credit Card,East,Birtamod,Completed
+ORD00036,2024-01-24,CUST0511,Sneakers,Clothing,4,67.19,0.2,Bank Transfer,East,Birtamod,Completed
+ORD00037,2024-11-10,CUST0363,Wireless Mouse,Electronics,4,17.58,0.05,Bank Transfer,Central,Bharatpur,Completed
+ORD00038,2024-10-29,CUST0512,Bedsheet Set,Home & Kitchen,3,30.32,0.0,Credit Card,Central,Bharatpur,Completed
+ORD00039,2024-04-11,CUST0011,Business Studies,Books,4,18.7,0.05,Digital Wallet,West,Pokhara,Completed
+ORD00040,2024-08-19,CUST0528,Headphones,Electronics,5,50.2,0.0,Credit Card,South,Rajbiraj,Completed
+ORD00041,2024-03-01,CUST0069,Blender,Home & Kitchen,2,36.09,0.2,Debit Card,North,Kathmandu,Completed
+ORD00042,2024-10-04,CUST0274,Smart Watch,Electronics,3,88.36,0.0,Debit Card,North,Lalitpur,Completed
+ORD00043,2024-09-13,CUST0245,Headphones,Electronics,1,46.03,0.05,Cash,West,Butwal,Completed
+ORD00044,2024-05-09,CUST0484,Wireless Mouse,Electronics,2,17.14,0.05,Bank Transfer,South,Birgunj,Completed
+ORD00045,2024-01-25,CUST0169,Headphones,Electronics,4,48.59,0.0,Cash,Central,Gorkha,Cancelled
+ORD00046,2024-12-21,CUST0168,Blender,Home & Kitchen,4,36.5,0.05,Debit Card,South,Rajbiraj,Completed
+ORD00047,2024-06-12,CUST0619,Data Analysis Guide,Books,2,35.73,0.15,Credit Card,Central,Dhading,Completed
+ORD00048,2024-11-22,CUST0335,Wireless Mouse,Electronics,3,18.89,0.0,Bank Transfer,East,Itahari,Cancelled
+ORD00049,2024-09-05,CUST0520,T-Shirt,Clothing,5,15.49,0.1,Debit Card,South,Janakpur,Completed
+ORD00050,2024-10-11,CUST0409,Cookware Set,Home & Kitchen,1,86.66,0.05,Cash,Central,Dhading,Completed
+ORD00051,2024-10-05,CUST0434,Python Basics,Books,1,22.49,0.0,Credit Card,North,Lalitpur,Completed
+ORD00052,2024-03-12,CUST0481,Bedsheet Set,Home & Kitchen,2,26.19,0.0,Debit Card,Central,Dhading,Completed
+ORD00053,2024-05-13,CUST0468,Keyboard,Electronics,4,30.93,0.0,Cash,West,Butwal,Completed
+ORD00054,2024-06-19,CUST0639,Bedsheet Set,Home & Kitchen,2,26.09,0.0,Bank Transfer,Central,Gorkha,Pending
+ORD00055,2024-07-01,CUST0550,Sneakers,Clothing,5,66.17,0.05,Debit Card,Central,Bharatpur,Completed
+ORD00056,2024-01-17,CUST0214,Python Basics,Books,5,24.31,0.15,Cash,South,Birgunj,Completed
+ORD00057,2024-07-19,CUST0119,Jeans,Clothing,3,43.56,0.1,Bank Transfer,South,Janakpur,Completed
+ORD00058,2024-02-26,CUST0592,Coffee Maker,Home & Kitchen,2,53.83,0.15,Debit Card,North,Bhaktapur,Returned
+ORD00059,2024-09-29,CUST0261,Keyboard,Electronics,1,30.74,0.05,Debit Card,West,Butwal,Completed
+ORD00060,2024-09-06,CUST0218,Jacket,Clothing,5,75.8,0.1,Credit Card,North,Bidur,Completed
+ORD00061,2024-12-03,CUST0078,Novel,Books,5,11.58,0.1,Bank Transfer,Central,Bharatpur,Completed
+ORD00062,2024-09-29,CUST0387,Blender,Home & Kitchen,3,37.07,0.0,Credit Card,East,Birtamod,Completed
+ORD00063,2024-05-14,CUST0359,T-Shirt,Clothing,3,14.99,0.0,Debit Card,West,Butwal,Completed
+ORD00064,2024-12-20,CUST0580,Novel,Books,4,12.14,0.05,Credit Card,North,,Completed
+ORD00065,2024-05-30,CUST0525,Business Studies,Books,4,22.33,0.1,Digital Wallet,West,Pokhara,Completed
+ORD00066,2024-04-29,CUST0507,Sneakers,Clothing,1,56.95,0.05,Debit Card,South,Lahan,Returned
+ORD00067,2024-11-27,CUST0377,Jeans,Clothing,4,42.31,0.0,Digital Wallet,West,Pokhara,Completed
+ORD00068,2024-01-28,CUST0605,Jeans,Clothing,5,39.18,0.2,Digital Wallet,South,Birgunj,Returned
+ORD00069,2024-06-20,CUST0689,Blender,Home & Kitchen,4,37.13,0.0,Credit Card,East,Birtamod,Completed
+ORD00070,2024-10-18,CUST0571,Jacket,Clothing,3,79.34,0.2,Debit Card,West,Nepalgunj,Completed
+ORD00071,2024-03-10,CUST0244,Wireless Mouse,Electronics,3,17.36,0.15,Credit Card,South,Lahan,Cancelled
+ORD00072,2024-06-18,CUST0194,Novel,Books,2,12.33,0.15,Credit Card,North,Bidur,Pending
+ORD00073,2024-02-17,CUST0001,Python Basics,Books,4,23.8,0.1,Cash,South,Rajbiraj,Completed
+ORD00074,2024-09-08,CUST0696,Data Analysis Guide,Books,2,31.9,0.0,Debit Card,South,Rajbiraj,Completed
+ORD00075,2024-06-23,CUST0513,Data Analysis Guide,Books,2,38.68,0.1,Credit Card,West,Nepalgunj,Cancelled
+ORD00076,2024-04-30,CUST0656,Bedsheet Set,Home & Kitchen,2,27.75,0.1,Cash,North,Lalitpur,Completed
+ORD00077,2024-03-24,CUST0552,Bedsheet Set,Home & Kitchen,2,30.03,0.1,Cash,Central,Hetauda,Completed
+ORD00078,2024-07-25,CUST0302,Cookware Set,Home & Kitchen,2,94.2,0.0,Bank Transfer,Central,Bharatpur,Completed
+ORD00079,2024-09-02,CUST0102,Sneakers,Clothing,1,66.37,0.0,Digital Wallet,East,Itahari,Completed
+ORD00080,2024-12-10,CUST0034,T-Shirt,Clothing,4,14.46,0.0,Debit Card,South,Birgunj,Completed
+ORD00081,2024-06-08,CUST0555,Wireless Mouse,Electronics,3,18.33,0.05,Cash,North,Bhaktapur,Completed
+ORD00082,2024-02-28,CUST0213,Cookware Set,Home & Kitchen,5,101.36,0.1,Credit Card,East,Biratnagar,Completed
+ORD00083,2024-10-31,CUST0266,Headphones,Electronics,1,43.9,0.15,Debit Card,South,Janakpur,Completed
+ORD00084,2024-08-18,CUST0586,Wireless Mouse,Electronics,4,18.13,0.1,Cash,East,Dharan,Completed
+ORD00085,2024-09-13,CUST0337,Cookware Set,Home & Kitchen,1,106.29,0.1,Credit Card,West,Pokhara,Completed
+ORD00086,2024-02-05,CUST0666,Jacket,Clothing,3,76.67,0.0,Bank Transfer,South,Rajbiraj,Completed
+ORD00087,2024-04-24,CUST0383,Wireless Mouse,Electronics,3,19.46,0.05,Cash,Central,Bharatpur,Completed
+ORD00088,2024-10-08,CUST0583,Cookware Set,Home & Kitchen,3,98.95,0.0,Digital Wallet,North,Lalitpur,Completed
+ORD00089,2024-10-31,CUST0089,Business Studies,Books,4,21.64,0.0,Debit Card,Central,Bharatpur,Pending
+ORD00090,2024-06-08,CUST0278,Keyboard,Electronics,5,34.87,0.0,Bank Transfer,Central,Bharatpur,Completed
+ORD00091,2024-10-21,CUST0129,Smart Watch,Electronics,2,91.13,0.0,Debit Card,North,Bidur,Completed
+ORD00092,2024-11-04,CUST0040,Jeans,Clothing,5,40.52,0.0,Bank Transfer,East,Itahari,Completed
+ORD00093,2024-05-21,CUST0695,Blender,Home & Kitchen,1,34.39,0.1,Cash,South,Janakpur,Completed
+ORD00094,2024-11-24,CUST0363,Business Studies,Books,2,20.7,0.0,Digital Wallet,East,Biratnagar,Completed
+ORD00095,2024-04-15,CUST0248,Wireless Mouse,Electronics,2,20.01,0.0,Debit Card,Central,Hetauda,Completed
+ORD00096,2024-03-28,CUST0264,Coffee Maker,Home & Kitchen,5,54.95,0.0,Bank Transfer,West,Butwal,Completed
+ORD00097,2024-09-06,CUST0169,Smart Watch,Electronics,1,83.32,0.1,Credit Card,South,Lahan,Completed
+ORD00098,2024-08-21,CUST0087,T-Shirt,Clothing,2,14.45,0.1,Credit Card,South,Rajbiraj,Completed
+ORD00099,2024-02-21,CUST0640,Business Studies,Books,3,20.24,0.0,Cash,North,Lalitpur,Completed
+ORD00100,2024-10-31,CUST0075,Headphones,Electronics,5,48.78,0.0,Bank Transfer,Central,Hetauda,Completed
+ORD00101,2024-03-14,CUST0270,Wireless Mouse,Electronics,3,17.35,0.2,Bank Transfer,South,Janakpur,Completed
+ORD00102,2024-10-21,CUST0108,Jacket,Clothing,5,77.6,0.1,Bank Transfer,Central,Bharatpur,Completed
+ORD00103,2024-01-03,CUST0651,Cookware Set,Home & Kitchen,4,101.25,0.1,Cash,East,Dharan,Completed
+ORD00104,2024-10-18,CUST0145,Data Analysis Guide,Books,4,38.71,0.05,Bank Transfer,North,Bhaktapur,Completed
+ORD00105,2024-10-15,CUST0276,Python Basics,Books,4,22.22,0.15,Cash,Central,Hetauda,Completed
+ORD00106,2024-10-12,CUST0528,Wireless Mouse,Electronics,1,20.42,0.15,Cash,Central,Hetauda,Completed
+ORD00107,2024-08-31,CUST0400,Wireless Mouse,Electronics,3,19.1,0.05,Credit Card,North,Bhaktapur,Completed
+ORD00108,2024-06-21,CUST0268,Cookware Set,Home & Kitchen,3,101.52,0.1,Digital Wallet,East,Dharan,Completed
+ORD00109,2024-09-15,CUST0395,Headphones,Electronics,2,41.03,0.0,Debit Card,West,Butwal,Completed
+ORD00110,2024-04-11,CUST0306,Data Analysis Guide,Books,1,35.4,0.1,Credit Card,North,Kathmandu,Completed
+ORD00111,2024-10-12,CUST0203,Coffee Maker,Home & Kitchen,1,57.03,0.05,Debit Card,South,Janakpur,Completed
+ORD00112,2024-07-22,CUST0419,Headphones,Electronics,4,43.54,0.0,Digital Wallet,Central,Bharatpur,Completed
+ORD00113,2024-06-16,CUST0256,Novel,Books,4,11.94,0.2,Debit Card,East,Dharan,Completed
+ORD00114,2024-07-04,CUST0673,Headphones,Electronics,2,45.99,0.15,Debit Card,West,Dhangadhi,Cancelled
+ORD00115,2024-07-27,CUST0325,Jacket,Clothing,4,76.62,0.0,Debit Card,West,Dhangadhi,Returned
+ORD00116,2024-01-14,CUST0530,T-Shirt,Clothing,4,13.64,0.2,Cash,Central,Bharatpur,Pending
+ORD00117,2024-02-21,CUST0165,T-Shirt,Clothing,5,14.95,0.0,Digital Wallet,East,Dharan,Completed
+ORD00118,2024-03-30,CUST0452,Bedsheet Set,Home & Kitchen,5,26.52,0.05,Digital Wallet,West,Butwal,Completed
+ORD00119,2024-02-11,CUST0392,Coffee Maker,Home & Kitchen,5,60.59,0.15,Credit Card,West,Nepalgunj,Completed
+ORD00120,2024-06-09,CUST0521,Data Analysis Guide,Books,1,39.02,0.0,Debit Card,East,Dharan,Pending
+ORD00121,2024-09-01,CUST0324,Data Analysis Guide,Books,35,33.81,0.05,Digital Wallet,South,Rajbiraj,Completed
+ORD00122,2024-08-27,CUST0504,T-Shirt,Clothing,2,14.08,0.1,Debit Card,North,Bidur,Completed
+ORD00123,2024-06-21,CUST0042,Keyboard,Electronics,3,30.35,0.0,Credit Card,North,Lalitpur,Completed
+ORD00124,2024-11-08,CUST0484,Cookware Set,Home & Kitchen,4,95.49,0.05,Debit Card,Central,Hetauda,Pending
+ORD00125,2024-07-25,CUST0528,Python Basics,Books,4,26.22,,Digital Wallet,North,Kathmandu,Pending
+ORD00126,2024-01-29,CUST0348,Sneakers,Clothing,3,60.6,0.1,Digital Wallet,West,Dhangadhi,Completed
+ORD00127,2024-10-06,CUST0025,Jacket,Clothing,5,68.41,0.0,Credit Card,West,Butwal,Completed
+ORD00128,2024-07-29,CUST0397,Jacket,Clothing,1,68.16,0.0,Digital Wallet,Central,Bharatpur,Completed
+ORD00129,2024-08-20,CUST0547,Wireless Mouse,Electronics,1,17.58,0.1,Credit Card,North,Bhaktapur,Pending
+ORD00130,2024-07-25,CUST0324,Cookware Set,Home & Kitchen,1,103.11,0.0,Digital Wallet,East,Birtamod,Completed
+ORD00131,2024-07-21,CUST0066,T-Shirt,Clothing,5,15.55,0.05,Cash,South,Birgunj,Completed
+ORD00132,2024-02-03,CUST0277,Cookware Set,Home & Kitchen,3,97.27,0.1,Credit Card,South,Birgunj,Completed
+ORD00133,2024-07-23,CUST0696,Business Studies,Books,3,19.4,0.1,Debit Card,West,Dhangadhi,Pending
+ORD00134,2024-10-17,CUST0190,Blender,Home & Kitchen,4,41.97,0.0,Bank Transfer,North,Kathmandu,Completed
+ORD00135,2024-04-21,CUST0371,T-Shirt,Clothing,3,14.59,0.15,Cash,North,Bidur,Completed
+ORD00136,2024-08-08,CUST0249,Jacket,Clothing,3,81.28,0.1,Digital Wallet,East,Itahari,Completed
+ORD00137,2024-01-12,CUST0499,Coffee Maker,Home & Kitchen,1,60.34,0.0,Digital Wallet,East,Biratnagar,Completed
+ORD00138,2024-05-07,CUST0300,Bedsheet Set,Home & Kitchen,1,28.18,0.1,Credit Card,South,Janakpur,Completed
+ORD00139,2024-06-08,CUST0270,Sneakers,Clothing,5,65.8,0.1,Bank Transfer,South,Lahan,Completed
+ORD00140,2024-12-25,CUST0406,Data Analysis Guide,Books,3,33.63,0.1,Debit Card,South,Rajbiraj,Completed
+ORD00141,2024-03-19,CUST0401,Wireless Mouse,Electronics,1,19.33,0.1,Digital Wallet,West,Pokhara,Completed
+ORD00142,2024-04-11,CUST0350,Python Basics,Books,2,22.06,0.1,Cash,North,Bhaktapur,Cancelled
+ORD00143,2024-05-29,CUST0181,Wireless Mouse,Electronics,2,18.58,0.2,Cash,Central,Dhading,Pending
+ORD00144,2024-12-29,CUST0076,Wireless Mouse,Electronics,2,17.53,0.1,Debit Card,West,Nepalgunj,Completed
+ORD00145,2024-11-08,CUST0484,T-Shirt,Clothing,2,13.71,0.15,Bank Transfer,South,Lahan,Completed
+ORD00146,2024-01-13,CUST0238,Keyboard,Electronics,4,28.83,0.1,Credit Card,East,Biratnagar,Completed
+ORD00147,2024-03-26,CUST0429,Headphones,Electronics,1,43.72,0.15,Bank Transfer,East,Itahari,Pending
+ORD00148,2024-10-27,CUST0264,Smart Watch,Electronics,2,91.64,0.2,Debit Card,Central,Gorkha,Completed
+ORD00149,2024-01-22,CUST0598,Sneakers,Clothing,3,60.01,0.0,Bank Transfer,East,Biratnagar,Completed
+ORD00150,2024-11-09,CUST0495,Cookware Set,Home & Kitchen,3,91.81,0.0,Credit Card,South,Birgunj,Returned
+ORD00151,2024-04-12,CUST0283,Keyboard,Electronics,5,35.78,0.1,Credit Card,North,Bidur,Completed
+ORD00152,2024-12-01,CUST0234,Blender,Home & Kitchen,5,42.05,0.05,Credit Card,Central,Dhading,Completed
+ORD00153,2024-04-17,CUST0525,Cookware Set,Home & Kitchen,2,88.13,0.1,Cash,North,Kathmandu,Completed
+ORD00154,2024-06-07,CUST0006,Wireless Mouse,Electronics,3,18.34,0.1,Debit Card,South,Lahan,Completed
+ORD00155,2024-08-30,CUST0041,Headphones,Electronics,1,46.92,0.15,Cash,Central,Gorkha,Completed
+ORD00156,2024-02-16,CUST0060,Data Analysis Guide,Books,4,37.15,0.05,Bank Transfer,Central,Gorkha,Completed
+ORD00157,2024-07-22,CUST0243,Bedsheet Set,Home & Kitchen,1,27.46,0.1,Credit Card,South,Lahan,Completed
+ORD00158,2024-10-13,CUST0348,Jacket,Clothing,1,79.81,0.0,Cash,East,Birtamod,Returned
+ORD00159,2024-12-30,CUST0206,Cookware Set,Home & Kitchen,4,88.09,0.05,Digital Wallet,East,Dharan,Completed
+ORD00160,2024-08-31,CUST0132,Smart Watch,Electronics,1,86.6,0.0,Cash,North,Bhaktapur,Completed
+ORD00161,2024-05-29,CUST0220,Jeans,Clothing,3,44.42,0.05,Bank Transfer,South,Lahan,Completed
+ORD00162,2024-05-28,CUST0347,Cookware Set,Home & Kitchen,1,98.58,0.05,Digital Wallet,South,Lahan,Pending
+ORD00163,2024-06-01,CUST0209,Wireless Mouse,Electronics,4,20.06,0.1,Credit Card,South,Rajbiraj,Completed
+ORD00164,2024-10-24,CUST0402,Cookware Set,Home & Kitchen,4,86.48,0.1,Cash,East,Biratnagar,Completed
+ORD00165,2024-04-27,CUST0268,T-Shirt,Clothing,3,14.08,0.05,Debit Card,East,Birtamod,Returned
+ORD00166,2024-03-02,CUST0654,Cookware Set,Home & Kitchen,5,86.51,0.0,Credit Card,East,Itahari,Completed
+ORD00167,2024-05-02,CUST0695,Jeans,Clothing,3,39.58,0.0,Bank Transfer,North,Bidur,Completed
+ORD00168,2024-01-09,CUST0459,Sneakers,Clothing,1,54.06,0.2,Debit Card,South,Birgunj,Cancelled
+ORD00169,2024-02-08,CUST0389,Wireless Mouse,Electronics,1,18.7,0.15,Credit Card,East,Dharan,Completed
+ORD00170,2024-02-02,CUST0022,Headphones,Electronics,2,45.73,0.0,Debit Card,Central,Hetauda,Completed
+ORD00171,2024-10-09,CUST0436,Cookware Set,Home & Kitchen,2,99.25,0.0,Bank Transfer,West,Dhangadhi,Completed
+ORD00172,2024-09-21,CUST0267,Wireless Mouse,Electronics,2,18.22,0.05,Cash,South,Rajbiraj,Pending
+ORD00173,2024-09-12,CUST0203,Headphones,Electronics,2,40.53,0.1,Bank Transfer,South,Birgunj,Cancelled
+ORD00174,2024-06-18,CUST0556,Wireless Mouse,Electronics,3,19.39,0.05,Cash,East,Biratnagar,Completed
+ORD00175,2024-09-19,CUST0030,Headphones,Electronics,1,41.04,0.0,Credit Card,Central,Gorkha,Completed
+ORD00176,2024-02-29,CUST0183,Blender,Home & Kitchen,4,41.44,0.05,Debit Card,Central,Gorkha,Completed
+ORD00177,2024-11-25,CUST0542,Jacket,Clothing,2,67.87,0.0,Credit Card,Central,Gorkha,Completed
+ORD00178,2024-07-02,CUST0648,Data Analysis Guide,Books,4,35.58,0.0,Cash,East,Biratnagar,Completed
+ORD00179,2024-12-09,CUST0361,Wireless Mouse,Electronics,3,20.29,0.0,Debit Card,West,Dhangadhi,Completed
+ORD00180,2024-02-25,CUST0371,Coffee Maker,Home & Kitchen,5,56.43,0.1,Bank Transfer,West,Butwal,Completed
+ORD00181,2024-07-01,CUST0677,Sneakers,Clothing,3,62.03,0.05,Debit Card,North,Bhaktapur,Completed
+ORD00182,2024-09-11,CUST0065,Sneakers,Clothing,2,63.0,0.0,Debit Card,Central,Dhading,Completed
+ORD00183,2024-06-30,CUST0337,Python Basics,Books,3,22.25,0.1,Bank Transfer,South,Lahan,Completed
+ORD00184,2024-06-12,CUST0170,Python Basics,Books,4,25.16,0.05,Cash,South,Janakpur,Completed
+ORD00185,2024-03-01,CUST0334,Python Basics,Books,3,26.25,0.1,Credit Card,North,Bidur,Completed
+ORD00186,2024-05-19,CUST0635,Smart Watch,Electronics,3,99.18,0.2,Cash,Central,Gorkha,Completed
+ORD00187,2024-03-28,CUST0418,Keyboard,Electronics,3,31.92,0.0,Debit Card,Central,Dhading,Completed
+ORD00188,2024-04-20,CUST0695,Cookware Set,Home & Kitchen,2,92.7,0.15,Digital Wallet,Central,Gorkha,Completed
+ORD00189,2024-09-07,CUST0354,Headphones,Electronics,2,47.96,0.1,Cash,Central,Dhading,Completed
+ORD00190,2024-08-18,CUST0605,Bedsheet Set,Home & Kitchen,5,28.54,0.1,Digital Wallet,South,Rajbiraj,Completed
+ORD00191,2024-08-10,CUST0119,T-Shirt,Clothing,4,14.35,0.05,Bank Transfer,East,Biratnagar,Pending
+ORD00192,2024-05-12,CUST0225,Jacket,Clothing,1,70.34,0.0,Digital Wallet,West,Pokhara,Completed
+ORD00193,2024-12-17,CUST0192,Bedsheet Set,Home & Kitchen,5,26.25,0.0,Debit Card,South,Janakpur,Completed
+ORD00194,2024-02-02,CUST0539,Blender,Home & Kitchen,4,38.04,0.2,Debit Card,West,Dhangadhi,Cancelled
+ORD00195,2024-05-05,CUST0360,Keyboard,Electronics,1,30.0,0.1,Cash,East,Biratnagar,Completed
+ORD00196,2024-02-13,CUST0156,Keyboard,Electronics,4,28.94,0.05,Cash,Central,Bharatpur,Completed
+ORD00197,2024-05-04,CUST0121,Blender,Home & Kitchen,3,34.64,0.05,Debit Card,North,Bidur,Completed
+ORD00198,2024-12-18,CUST0270,T-Shirt,Clothing,5,16.57,0.0,Bank Transfer,Central,Bharatpur,Completed
+ORD00199,2024-05-14,CUST0108,Wireless Mouse,Electronics,3,16.95,0.0,Bank Transfer,West,Pokhara,Completed
+ORD00200,2024-11-28,CUST0489,Sneakers,Clothing,3,54.97,0.1,Debit Card,West,Butwal,Completed
+ORD00201,2024-06-30,CUST0594,Blender,Home & Kitchen,2,37.97,,Digital Wallet,West,Pokhara,Pending
+ORD00202,2024-09-13,CUST0679,Blender,Home & Kitchen,2,36.25,0.1,Bank Transfer,West,Butwal,Completed
+ORD00203,2024-06-16,CUST0165,Jacket,Clothing,4,83.38,0.1,Credit Card,North,Bhaktapur,Completed
+ORD00204,2024-04-07,CUST0308,Jeans,Clothing,5,46.22,0.1,Debit Card,West,Nepalgunj,Pending
+ORD00205,2024-10-06,CUST0353,Headphones,Electronics,5,44.51,0.15,Digital Wallet,Central,Gorkha,Completed
+ORD00206,2024-12-20,CUST0348,Jacket,Clothing,4,74.9,0.0,Cash,West,Pokhara,Completed
+ORD00207,2024-04-06,CUST0318,Jacket,Clothing,4,73.69,0.1,Digital Wallet,North,Bidur,Completed
+ORD00208,2024-10-12,CUST0155,Jacket,Clothing,3,68.12,0.1,Cash,Central,Bharatpur,Completed
+ORD00209,2024-04-05,CUST0079,Coffee Maker,Home & Kitchen,2,53.04,0.0,Credit Card,North,Lalitpur,Returned
+ORD00210,2024-09-19,CUST0283,Headphones,Electronics,4,41.71,0.0,Cash,East,Itahari,Completed
+ORD00211,2024-10-15,CUST0065,Headphones,Electronics,2,41.51,0.0,Cash,East,Biratnagar,Completed
+ORD00212,2024-06-13,CUST0045,Keyboard,Electronics,2,32.75,0.0,Bank Transfer,North,Lalitpur,Completed
+ORD00213,2024-09-26,CUST0367,Python Basics,Books,5,22.12,0.05,Credit Card,South,Birgunj,Completed
+ORD00214,2024-04-09,CUST0602,Coffee Maker,Home & Kitchen,3,50.75,0.0,Credit Card,Central,Hetauda,Completed
+ORD00215,2024-01-30,CUST0379,Smart Watch,Electronics,2,89.51,0.1,Credit Card,East,Birtamod,Completed
+ORD00216,2024-02-05,CUST0017,Business Studies,Books,5,19.95,0.0,Cash,North,Lalitpur,Completed
+ORD00217,2024-06-12,CUST0589,Sneakers,Clothing,5,55.82,0.0,Bank Transfer,West,Pokhara,Completed
+ORD00218,2024-11-26,CUST0479,Jeans,Clothing,2,37.84,0.0,Digital Wallet,North,Lalitpur,Completed
+ORD00219,2024-02-16,CUST0213,Novel,Books,3,11.31,0.0,Bank Transfer,North,Bidur,Pending
+ORD00220,2024-06-15,CUST0192,Headphones,Electronics,3,42.84,0.2,Bank Transfer,West,Nepalgunj,Completed
+ORD00221,2024-09-14,CUST0630,Keyboard,Electronics,4,34.43,0.0,Digital Wallet,East,Itahari,Completed
+ORD00222,2024-03-15,CUST0334,Coffee Maker,Home & Kitchen,5,60.58,0.0,Digital Wallet,East,Birtamod,Cancelled
+ORD00223,2024-09-21,CUST0099,Smart Watch,Electronics,3,88.05,0.0,Debit Card,North,Kathmandu,Completed
+ORD00224,2024-04-21,CUST0198,Blender,Home & Kitchen,4,37.59,0.05,Bank Transfer,West,Nepalgunj,Completed
+ORD00225,2024-10-22,CUST0186,Smart Watch,Electronics,3,94.05,0.1,Digital Wallet,West,Butwal,Cancelled
+ORD00226,2024-07-30,CUST0281,Headphones,Electronics,5,46.71,0.1,Bank Transfer,East,Itahari,Cancelled
+ORD00227,2024-07-19,CUST0243,Smart Watch,Electronics,3,83.71,0.05,Bank Transfer,East,Birtamod,Completed
+ORD00228,2024-03-05,CUST0383,Jeans,Clothing,2,38.8,0.1,Debit Card,East,Biratnagar,Completed
+ORD00229,2024-06-18,CUST0227,Wireless Mouse,Electronics,3,18.43,0.05,Credit Card,West,Pokhara,Returned
+ORD00230,2024-11-09,CUST0449,Wireless Mouse,Electronics,5,18.95,,Bank Transfer,East,Birtamod,Completed
+ORD00231,2024-01-08,CUST0345,Business Studies,Books,4,18.61,0.1,Cash,West,Butwal,Completed
+ORD00232,2024-10-04,CUST0659,T-Shirt,Clothing,1,14.47,0.0,Bank Transfer,West,Butwal,Completed
+ORD00233,2024-06-29,CUST0580,Jeans,Clothing,1,40.63,0.1,Digital Wallet,West,Pokhara,Completed
+ORD00234,2024-09-20,CUST0233,Keyboard,Electronics,3,30.64,0.15,Debit Card,East,Dharan,Pending
+ORD00235,2024-08-30,CUST0030,Jeans,Clothing,5,42.06,0.05,Debit Card,East,Biratnagar,Pending
+ORD00236,2024-06-07,CUST0410,Wireless Mouse,Electronics,3,19.31,0.2,Digital Wallet,Central,Hetauda,Completed
+ORD00237,2024-04-22,CUST0237,Bedsheet Set,Home & Kitchen,3,28.34,0.15,Debit Card,South,Janakpur,Completed
+ORD00238,2024-08-17,CUST0632,Keyboard,Electronics,4,30.22,0.0,Debit Card,East,Biratnagar,Completed
+ORD00239,2024-02-21,CUST0284,Business Studies,Books,3,18.45,0.1,Debit Card,West,Dhangadhi,Completed
+ORD00240,2024-08-01,CUST0204,Novel,Books,5,12.97,0.1,Digital Wallet,West,Dhangadhi,Completed
+ORD00241,2024-02-04,CUST0238,Wireless Mouse,Electronics,4,18.6,0.05,Credit Card,Central,Dhading,Completed
+ORD00242,2024-08-25,CUST0606,Headphones,Electronics,4,41.12,0.05,Credit Card,Central,Hetauda,Completed
+ORD00243,2024-08-18,CUST0079,Wireless Mouse,Electronics,4,17.7,0.15,Credit Card,South,Birgunj,Completed
+ORD00244,2024-01-31,CUST0671,Cookware Set,Home & Kitchen,4,102.3,0.1,Digital Wallet,East,Dharan,Completed
+ORD00245,2024-10-04,CUST0164,Keyboard,Electronics,1,34.09,0.05,Credit Card,North,Bhaktapur,Completed
+ORD00246,2024-06-01,CUST0594,Python Basics,Books,3,26.22,0.0,Cash,North,Kathmandu,Cancelled
+ORD00247,2024-10-15,CUST0382,Bedsheet Set,Home & Kitchen,1,28.91,0.05,Credit Card,South,Janakpur,Completed
+ORD00248,2024-01-16,CUST0399,Coffee Maker,Home & Kitchen,3,54.62,0.15,Cash,Central,Dhading,Completed
+ORD00249,2024-03-06,CUST0144,Jeans,Clothing,1,41.74,0.1,Credit Card,West,Butwal,Completed
+ORD00250,2024-06-29,CUST0506,Business Studies,Books,3,18.85,0.0,Credit Card,North,Bidur,Completed
+ORD00251,2024-03-09,CUST0454,Keyboard,Electronics,2,33.38,0.15,Cash,West,Pokhara,Completed
+ORD00252,2024-04-30,CUST0337,Sneakers,Clothing,1,61.72,0.15,Digital Wallet,West,Dhangadhi,Completed
+ORD00253,2024-08-29,CUST0321,Jacket,Clothing,1,70.06,0.05,Credit Card,West,Nepalgunj,Completed
+ORD00254,2024-02-22,CUST0419,Novel,Books,3,13.14,0.0,Cash,South,Rajbiraj,Completed
+ORD00255,2024-09-05,CUST0331,Jacket,Clothing,1,73.58,0.1,Bank Transfer,North,Bhaktapur,Completed
+ORD00256,2024-03-05,CUST0683,Coffee Maker,Home & Kitchen,5,50.1,0.0,Digital Wallet,South,Rajbiraj,Completed
+ORD00257,2024-08-03,CUST0029,Wireless Mouse,Electronics,4,17.98,0.0,Digital Wallet,South,Birgunj,Completed
+ORD00258,2024-10-17,CUST0176,Novel,Books,4,13.1,0.1,Debit Card,West,Butwal,Completed
+ORD00259,2024-03-03,CUST0596,T-Shirt,Clothing,1,16.53,0.15,Bank Transfer,Central,Hetauda,Completed
+ORD00260,2024-04-19,CUST0555,Jeans,Clothing,4,42.33,0.05,Credit Card,East,Biratnagar,Completed
+ORD00261,2024-12-04,CUST0244,Python Basics,Books,4,26.65,0.15,Digital Wallet,Central,Dhading,Pending
+ORD00262,2024-12-28,CUST0355,Jeans,Clothing,2,45.89,0.15,Cash,East,Dharan,Completed
+ORD00263,2024-07-31,CUST0019,Jacket,Clothing,1,81.12,0.0,Credit Card,West,Pokhara,Completed
+ORD00264,2024-06-12,CUST0124,Coffee Maker,Home & Kitchen,3,59.9,0.0,Bank Transfer,Central,Bharatpur,Completed
+ORD00265,2024-05-06,CUST0662,Headphones,Electronics,4,44.28,0.1,Digital Wallet,South,Birgunj,Completed
+ORD00266,2024-08-12,CUST0451,Sneakers,Clothing,1,63.99,0.1,Debit Card,West,Nepalgunj,Completed
+ORD00267,2024-08-04,CUST0028,Wireless Mouse,Electronics,1,19.0,0.05,Credit Card,Central,Hetauda,Cancelled
+ORD00268,2024-04-17,CUST0555,Wireless Mouse,Electronics,2,19.58,0.1,Digital Wallet,East,Biratnagar,Completed
+ORD00269,2024-01-09,CUST0283,Data Analysis Guide,Books,3,32.87,0.1,Cash,South,Lahan,Completed
+ORD00270,2024-02-25,CUST0399,Cookware Set,Home & Kitchen,3,100.79,0.1,Credit Card,North,Kathmandu,Completed
+ORD00271,2024-12-16,CUST0600,Jeans,Clothing,3,46.65,0.1,Bank Transfer,West,Butwal,Completed
+ORD00272,2024-06-02,CUST0587,Jacket,Clothing,2,72.49,0.0,Digital Wallet,Central,Gorkha,Returned
+ORD00273,2024-06-25,CUST0096,T-Shirt,Clothing,1,16.75,0.0,Cash,South,Lahan,Returned
+ORD00274,2024-06-19,CUST0257,Bedsheet Set,Home & Kitchen,1,27.53,0.0,Debit Card,East,Biratnagar,Completed
+ORD00275,2024-10-13,CUST0191,Python Basics,Books,1,22.65,0.15,Debit Card,East,Itahari,Completed
+ORD00276,2024-01-24,CUST0640,Business Studies,Books,4,18.49,0.15,Cash,East,Biratnagar,Completed
+ORD00277,2024-01-31,CUST0547,T-Shirt,Clothing,4,16.09,0.1,Credit Card,North,Kathmandu,Completed
+ORD00278,2024-04-10,CUST0454,Sneakers,Clothing,3,61.32,0.0,Debit Card,North,Kathmandu,Completed
+ORD00279,2024-06-27,CUST0041,Jeans,Clothing,1,40.64,0.1,Debit Card,South,Lahan,Cancelled
+ORD00280,2024-09-02,CUST0563,T-Shirt,Clothing,3,15.51,0.0,Credit Card,South,Lahan,Completed
+ORD00281,2024-06-28,CUST0393,Jeans,Clothing,5,40.87,0.05,Credit Card,East,Itahari,Completed
+ORD00282,2024-06-10,CUST0192,Coffee Maker,Home & Kitchen,2,54.93,0.0,Debit Card,North,Kathmandu,Completed
+ORD00283,2024-12-09,CUST0310,T-Shirt,Clothing,3,16.35,0.15,Debit Card,South,Birgunj,Completed
+ORD00284,2024-02-28,CUST0313,Jacket,Clothing,3,78.52,0.0,Debit Card,Central,Hetauda,Completed
+ORD00285,2024-07-28,CUST0208,Jeans,Clothing,2,44.84,0.1,Digital Wallet,West,Butwal,Completed
+ORD00286,2024-07-17,CUST0637,Jeans,Clothing,3,43.19,0.2,Cash,East,Biratnagar,Completed
+ORD00287,2024-06-22,CUST0643,Smart Watch,Electronics,3,99.51,0.1,Credit Card,East,Itahari,Returned
+ORD00288,2024-10-22,CUST0036,Wireless Mouse,Electronics,3,17.63,0.0,Bank Transfer,West,Dhangadhi,Completed
+ORD00289,2024-04-07,CUST0656,Blender,Home & Kitchen,4,36.39,0.15,Digital Wallet,North,Bidur,Completed
+ORD00290,2024-12-15,CUST0283,T-Shirt,Clothing,3,13.81,0.1,Cash,West,Pokhara,Completed
+ORD00291,2024-05-01,CUST0560,Headphones,Electronics,1,45.98,0.05,Credit Card,East,Biratnagar,Completed
+ORD00292,2024-07-18,CUST0547,Jeans,Clothing,1,43.47,0.1,Bank Transfer,West,Pokhara,Completed
+ORD00293,2024-07-09,CUST0420,Coffee Maker,Home & Kitchen,3,58.28,0.15,Digital Wallet,West,Dhangadhi,Pending
+ORD00294,2024-11-07,CUST0521,Wireless Mouse,Electronics,5,18.02,0.05,Cash,North,Bidur,Completed
+ORD00295,2024-06-09,CUST0477,Cookware Set,Home & Kitchen,1,85.76,0.05,Credit Card,East,Biratnagar,Completed
+ORD00296,2024-04-14,CUST0597,Python Basics,Books,1,24.94,0.05,Credit Card,South,Rajbiraj,Completed
+ORD00297,2024-01-08,CUST0297,Cookware Set,Home & Kitchen,4,106.37,0.0,Debit Card,North,Bhaktapur,Completed
+ORD00298,2024-05-13,CUST0518,Cookware Set,Home & Kitchen,3,91.66,0.1,Debit Card,West,Pokhara,Pending
+ORD00299,2024-10-29,CUST0686,Headphones,Electronics,2,42.32,0.0,Debit Card,Central,Bharatpur,Completed
+ORD00300,2024-01-04,CUST0663,Data Analysis Guide,Books,2,33.67,0.05,Cash,South,Birgunj,Completed
+ORD00301,2024-11-23,CUST0104,Sneakers,Clothing,4,59.62,0.05,Credit Card,East,Birtamod,Cancelled
+ORD00302,2024-07-17,CUST0349,Novel,Books,3,11.46,0.0,Debit Card,East,Biratnagar,Completed
+ORD00303,2024-02-21,CUST0358,T-Shirt,Clothing,4,14.64,0.05,Bank Transfer,East,Biratnagar,Completed
+ORD00304,2024-04-20,CUST0438,Smart Watch,Electronics,2,92.6,0.1,Bank Transfer,North,,Completed
+ORD00305,2024-07-21,CUST0453,Smart Watch,Electronics,3,86.86,0.0,Credit Card,West,Butwal,Completed
+ORD00306,2024-04-25,CUST0594,Coffee Maker,Home & Kitchen,5,54.29,0.0,Digital Wallet,West,Butwal,Completed
+ORD00307,2024-02-09,CUST0373,T-Shirt,Clothing,2,13.63,0.15,Bank Transfer,North,Bidur,Pending
+ORD00308,2024-08-31,CUST0492,Keyboard,Electronics,2,35.26,0.2,Cash,North,Bidur,Completed
+ORD00309,2024-09-03,CUST0630,Coffee Maker,Home & Kitchen,1,54.42,0.05,Debit Card,East,Itahari,Completed
+ORD00310,2024-02-13,CUST0072,Business Studies,Books,4,19.44,0.0,Cash,East,Birtamod,Pending
+ORD00311,2024-04-12,CUST0450,T-Shirt,Clothing,1,13.79,0.0,Debit Card,South,Rajbiraj,Completed
+ORD00312,2024-03-30,CUST0257,Jacket,Clothing,2,77.96,0.0,Debit Card,Central,Gorkha,Completed
+ORD00313,2024-08-29,CUST0635,Wireless Mouse,Electronics,4,20.17,0.05,Bank Transfer,Central,Dhading,Completed
+ORD00314,2024-09-24,CUST0387,Coffee Maker,Home & Kitchen,1,50.0,0.15,Digital Wallet,Central,Hetauda,Completed
+ORD00315,2024-09-23,CUST0423,T-Shirt,Clothing,5,13.98,0.1,Cash,North,Kathmandu,Completed
+ORD00316,2024-12-09,CUST0529,Python Basics,Books,3,22.37,0.0,Credit Card,Central,Dhading,Completed
+ORD00317,2024-10-08,CUST0170,Jacket,Clothing,2,77.44,0.2,Bank Transfer,Central,Hetauda,Completed
+ORD00318,2024-04-27,CUST0381,T-Shirt,Clothing,3,16.54,0.05,Credit Card,Central,Gorkha,Completed
+ORD00319,2024-02-09,CUST0542,Smart Watch,Electronics,4,88.67,0.0,Digital Wallet,East,Dharan,Completed
+ORD00320,2024-08-12,CUST0545,Keyboard,Electronics,3,31.22,0.05,Debit Card,East,Birtamod,Completed
+ORD00321,2024-12-01,CUST0160,Blender,Home & Kitchen,5,40.6,0.0,Debit Card,North,Bhaktapur,Completed
+ORD00322,2024-12-22,CUST0587,Sneakers,Clothing,5,63.8,0.15,Credit Card,North,Kathmandu,Completed
+ORD00323,2024-03-25,CUST0114,Jacket,Clothing,2,71.57,0.05,Debit Card,Central,Bharatpur,Completed
+ORD00324,2024-03-27,CUST0186,Business Studies,Books,4,18.71,0.1,Digital Wallet,West,Nepalgunj,Completed
+ORD00325,2024-01-14,CUST0600,Python Basics,Books,2,23.49,0.05,Cash,Central,Dhading,Completed
+ORD00326,2024-02-21,CUST0432,Business Studies,Books,5,21.41,0.15,Credit Card,Central,Dhading,Completed
+ORD00327,2024-07-22,CUST0380,Keyboard,Electronics,2,33.69,0.1,Debit Card,Central,Dhading,Completed
+ORD00328,2024-07-19,CUST0390,Cookware Set,Home & Kitchen,2,99.42,0.05,Credit Card,East,Birtamod,Completed
+ORD00329,2024-05-15,CUST0679,Data Analysis Guide,Books,4,37.89,0.0,Cash,West,Dhangadhi,Completed
+ORD00330,2024-04-23,CUST0160,Jacket,Clothing,4,72.07,0.15,Bank Transfer,West,Nepalgunj,Completed
+ORD00331,2024-10-30,CUST0210,Headphones,Electronics,1,43.86,0.05,Bank Transfer,South,Birgunj,Completed
+ORD00332,2024-06-17,CUST0343,Coffee Maker,Home & Kitchen,3,50.01,0.0,Bank Transfer,South,Lahan,Cancelled
+ORD00333,2024-10-22,CUST0592,T-Shirt,Clothing,2,16.37,0.15,Credit Card,North,Bidur,Completed
+ORD00334,2024-12-18,CUST0384,Sneakers,Clothing,4,61.69,0.0,Cash,East,Dharan,Cancelled
+ORD00335,2024-04-26,CUST0509,Business Studies,Books,3,19.31,0.0,Credit Card,North,Bidur,Pending
+ORD00336,2024-03-15,CUST0573,Blender,Home & Kitchen,5,34.78,0.05,Cash,South,Lahan,Completed
+ORD00337,2024-12-14,CUST0625,Jacket,Clothing,5,79.44,0.0,Cash,North,Kathmandu,Completed
+ORD00338,2024-08-20,CUST0323,T-Shirt,Clothing,4,15.97,0.05,Digital Wallet,West,Dhangadhi,Completed
+ORD00339,2024-04-16,CUST0321,T-Shirt,Clothing,4,15.7,0.0,Debit Card,North,Bidur,Cancelled
+ORD00340,2024-08-15,CUST0057,Keyboard,Electronics,5,30.23,0.0,Credit Card,South,Lahan,Completed
+ORD00341,2024-07-07,CUST0057,Bedsheet Set,Home & Kitchen,1,30.83,0.0,Cash,North,Kathmandu,Pending
+ORD00342,2024-11-27,CUST0342,Novel,Books,4,12.79,0.0,Cash,Central,Hetauda,Completed
+ORD00343,2024-04-03,CUST0525,Smart Watch,Electronics,4,92.98,0.2,Digital Wallet,West,Dhangadhi,Completed
+ORD00344,2024-12-28,CUST0587,Jeans,Clothing,1,43.81,0.1,Credit Card,South,Janakpur,Completed
+ORD00345,2024-12-08,CUST0286,Novel,Books,5,13.19,0.05,Digital Wallet,Central,Bharatpur,Completed
+ORD00346,2024-03-07,CUST0400,Headphones,Electronics,4,49.69,0.05,Cash,West,Nepalgunj,Completed
+ORD00347,2024-03-01,CUST0569,Sneakers,Clothing,2,61.86,0.1,Digital Wallet,West,,Cancelled
+ORD00348,2024-07-14,CUST0224,T-Shirt,Clothing,3,14.88,0.0,Bank Transfer,East,Birtamod,Completed
+ORD00349,2024-01-17,CUST0111,Coffee Maker,Home & Kitchen,3,53.9,0.0,Debit Card,West,Nepalgunj,Cancelled
+ORD00350,2024-04-19,CUST0645,Wireless Mouse,Electronics,5,19.98,0.1,Digital Wallet,East,Biratnagar,Returned
+ORD00351,2024-06-08,CUST0383,Cookware Set,Home & Kitchen,5,98.97,0.05,Credit Card,South,Birgunj,Completed
+ORD00352,2024-12-20,CUST0109,T-Shirt,Clothing,5,13.75,0.1,Bank Transfer,East,Dharan,Completed
+ORD00353,2024-12-29,CUST0177,Cookware Set,Home & Kitchen,4,88.47,0.15,Cash,South,Janakpur,Completed
+ORD00354,2024-02-25,CUST0229,Keyboard,Electronics,1,35.14,0.15,Digital Wallet,North,Bidur,Completed
+ORD00355,2024-11-22,CUST0141,T-Shirt,Clothing,5,16.42,0.0,Digital Wallet,Central,Bharatpur,Returned
+ORD00356,2024-02-03,CUST0306,Sneakers,Clothing,1,66.56,0.0,,West,Nepalgunj,Cancelled
+ORD00357,2024-09-30,CUST0569,Wireless Mouse,Electronics,1,18.39,0.0,Debit Card,West,Nepalgunj,Cancelled
+ORD00358,2024-11-05,CUST0517,Wireless Mouse,Electronics,1,19.84,0.1,Digital Wallet,West,Pokhara,Completed
+ORD00359,2024-11-22,CUST0642,Keyboard,Electronics,5,34.63,0.15,Cash,North,Bhaktapur,Completed
+ORD00360,2024-03-22,CUST0586,Jeans,Clothing,3,40.72,0.15,Digital Wallet,West,Butwal,Completed
+ORD00361,2024-11-23,CUST0218,Headphones,Electronics,2,41.94,0.0,Digital Wallet,East,Biratnagar,Cancelled
+ORD00362,2024-02-12,CUST0041,Python Basics,Books,1,26.86,0.15,Cash,Central,Bharatpur,Completed
+ORD00363,2024-07-08,CUST0107,Jacket,Clothing,3,68.0,0.05,Credit Card,South,Lahan,Completed
+ORD00364,2024-06-20,CUST0555,Coffee Maker,Home & Kitchen,4,56.73,0.15,Debit Card,East,Biratnagar,Completed
+ORD00365,2024-04-25,CUST0239,Python Basics,Books,5,25.03,0.05,Bank Transfer,South,Rajbiraj,Completed
+ORD00366,2024-01-09,CUST0505,Keyboard,Electronics,3,33.6,0.0,Cash,West,Nepalgunj,Completed
+ORD00367,2024-10-09,CUST0321,Blender,Home & Kitchen,4,36.34,0.0,Digital Wallet,East,Dharan,Completed
+ORD00368,2024-05-02,CUST0627,Business Studies,Books,5,21.17,0.2,Debit Card,North,Bhaktapur,Pending
+ORD00369,2024-08-30,CUST0356,Coffee Maker,Home & Kitchen,5,52.12,0.05,Digital Wallet,South,Birgunj,Completed
+ORD00370,2024-05-30,CUST0631,Jacket,Clothing,2,81.18,0.05,Cash,East,Itahari,Completed
+ORD00371,2024-05-16,CUST0176,Sneakers,Clothing,5,56.89,0.05,Debit Card,West,Pokhara,Pending
+ORD00372,2024-11-20,CUST0545,Headphones,Electronics,3,47.4,0.05,Credit Card,Central,Gorkha,Completed
+ORD00373,2024-02-04,CUST0367,Jeans,Clothing,5,45.04,0.15,Debit Card,West,Pokhara,Completed
+ORD00374,2024-09-26,CUST0134,Business Studies,Books,1,18.83,0.0,Cash,East,Biratnagar,Completed
+ORD00375,2024-09-30,CUST0164,Business Studies,Books,1,19.05,0.0,Debit Card,North,Lalitpur,Completed
+ORD00376,2024-05-19,CUST0220,Wireless Mouse,Electronics,5,19.82,0.1,Debit Card,South,Janakpur,Completed
+ORD00377,2024-04-06,CUST0109,Bedsheet Set,Home & Kitchen,4,25.73,0.05,Debit Card,Central,Bharatpur,Completed
+ORD00378,2024-01-02,CUST0656,T-Shirt,Clothing,1,14.13,0.0,Debit Card,South,Janakpur,Completed
+ORD00379,2024-12-08,CUST0149,Business Studies,Books,5,20.0,0.0,Digital Wallet,East,Biratnagar,Completed
+ORD00380,2024-12-12,CUST0419,Smart Watch,Electronics,1,98.31,0.0,Cash,Central,Hetauda,Completed
+ORD00381,2024-03-29,CUST0400,Business Studies,Books,4,20.47,0.0,Cash,South,Rajbiraj,Completed
+ORD00382,2024-01-12,CUST0378,Novel,Books,2,11.82,0.0,Credit Card,South,Lahan,Completed
+ORD00383,2024-02-14,CUST0440,Headphones,Electronics,1,50.19,0.0,Cash,Central,Hetauda,Completed
+ORD00384,2024-01-25,CUST0641,Smart Watch,Electronics,5,89.18,0.1,Bank Transfer,South,Janakpur,Completed
+ORD00385,2024-10-31,CUST0678,Novel,Books,5,11.95,0.15,Digital Wallet,West,Dhangadhi,Completed
+ORD00386,2024-11-22,CUST0612,Smart Watch,Electronics,1,88.16,0.15,Cash,North,Bhaktapur,Completed
+ORD00387,2024-02-26,CUST0322,Jacket,Clothing,1,72.65,0.05,Debit Card,North,Bidur,Completed
+ORD00388,2024-09-30,CUST0510,Business Studies,Books,4,19.43,0.0,Debit Card,North,Kathmandu,Completed
+ORD00389,2024-03-06,CUST0131,Jacket,Clothing,1,78.85,0.2,Credit Card,South,Birgunj,Completed
+ORD00390,2024-05-14,CUST0618,Sneakers,Clothing,4,54.54,0.1,Credit Card,South,Janakpur,Completed
+ORD00391,2024-08-07,CUST0137,Sneakers,Clothing,5,63.0,0.05,Digital Wallet,East,Dharan,Completed
+ORD00392,2024-09-20,CUST0080,Headphones,Electronics,4,42.49,0.0,Bank Transfer,North,Kathmandu,Pending
+ORD00393,2024-11-16,CUST0581,Python Basics,Books,2,23.63,0.0,Bank Transfer,East,Biratnagar,Completed
+ORD00394,2024-01-17,CUST0531,T-Shirt,Clothing,1,13.98,0.05,Digital Wallet,North,Bhaktapur,Completed
+ORD00395,2024-03-12,CUST0097,Wireless Mouse,Electronics,4,18.9,0.05,Bank Transfer,North,Bidur,Cancelled
+ORD00396,2024-04-12,CUST0676,Wireless Mouse,Electronics,1,19.62,0.0,Cash,West,Nepalgunj,Completed
+ORD00397,2024-04-23,CUST0079,Python Basics,Books,3,23.47,0.2,Debit Card,Central,Dhading,Completed
+ORD00398,2024-12-31,CUST0035,Wireless Mouse,Electronics,3,17.32,0.1,Debit Card,West,Dhangadhi,Completed
+ORD00399,2024-10-11,CUST0670,Novel,Books,4,11.4,0.1,Debit Card,East,Birtamod,Completed
+ORD00400,2024-04-27,CUST0157,Coffee Maker,Home & Kitchen,2,59.4,0.0,Digital Wallet,West,Pokhara,Completed
+ORD00401,2024-12-21,CUST0165,Business Studies,Books,4,19.18,0.1,Credit Card,South,Birgunj,Completed
+ORD00402,2024-07-01,CUST0556,Data Analysis Guide,Books,4,37.47,0.1,Bank Transfer,East,Itahari,Pending
+ORD00403,2024-07-02,CUST0426,Python Basics,Books,2,23.35,0.0,Digital Wallet,North,Bidur,Cancelled
+ORD00404,2024-06-07,CUST0365,Business Studies,Books,2,18.83,0.1,Debit Card,North,Bidur,Cancelled
+ORD00405,2024-02-22,CUST0692,Smart Watch,Electronics,1,94.34,0.1,Digital Wallet,Central,Gorkha,Completed
+ORD00406,2024-12-07,CUST0061,Cookware Set,Home & Kitchen,3,95.29,0.15,Credit Card,East,Dharan,Returned
+ORD00407,2024-01-06,CUST0649,Sneakers,Clothing,2,54.41,0.0,Cash,East,Dharan,Cancelled
+ORD00408,2024-03-04,CUST0188,Jacket,Clothing,1,83.34,0.15,Credit Card,North,Kathmandu,Completed
+ORD00409,2024-03-25,CUST0436,Business Studies,Books,3,18.65,0.05,Credit Card,East,Dharan,Completed
+ORD00410,2024-04-12,CUST0227,Python Basics,Books,3,23.47,0.0,Credit Card,South,Janakpur,Completed
+ORD00411,2024-02-18,CUST0206,Cookware Set,Home & Kitchen,1,93.54,0.0,Digital Wallet,West,Dhangadhi,Completed
+ORD00412,2024-01-07,CUST0225,Jacket,Clothing,1,75.58,0.0,Digital Wallet,North,Kathmandu,Completed
+ORD00413,2024-09-05,CUST0392,Jeans,Clothing,1,45.06,0.0,Bank Transfer,East,Dharan,Completed
+ORD00414,2024-12-20,CUST0615,Jeans,Clothing,4,37.86,0.05,Bank Transfer,South,Rajbiraj,Completed
+ORD00415,2024-02-14,CUST0079,Jacket,Clothing,2,82.89,0.1,Bank Transfer,North,Bidur,Completed
+ORD00416,2024-04-18,CUST0464,T-Shirt,Clothing,1,15.63,0.0,Bank Transfer,East,Dharan,Completed
+ORD00417,2024-07-04,CUST0603,Smart Watch,Electronics,1,98.71,0.2,Credit Card,West,Butwal,Completed
+ORD00418,2024-12-05,CUST0515,Headphones,Electronics,5,48.59,0.0,Digital Wallet,East,Itahari,Cancelled
+ORD00419,2024-09-11,CUST0687,Coffee Maker,Home & Kitchen,2,60.73,0.1,Digital Wallet,East,Birtamod,Returned
+ORD00420,2024-10-07,CUST0010,Jeans,Clothing,4,43.35,0.15,Credit Card,South,,Completed
+ORD00421,2024-07-31,CUST0254,Novel,Books,3,11.74,0.15,Credit Card,North,Bhaktapur,Completed
+ORD00422,2024-06-01,CUST0300,Blender,Home & Kitchen,1,37.9,0.1,Bank Transfer,Central,Bharatpur,Pending
+ORD00423,2024-03-14,CUST0375,Keyboard,Electronics,2,33.43,0.1,Bank Transfer,West,Butwal,Completed
+ORD00424,2024-11-12,CUST0223,Smart Watch,Electronics,1,88.46,0.0,Debit Card,South,Lahan,Returned
+ORD00425,2024-10-21,CUST0178,Wireless Mouse,Electronics,4,19.63,0.0,Credit Card,South,Rajbiraj,Completed
+ORD00426,2024-01-10,CUST0597,Novel,Books,2,11.04,0.05,Debit Card,South,Janakpur,Completed
+ORD00427,2024-09-18,CUST0163,Headphones,Electronics,3,48.72,0.0,Credit Card,Central,Dhading,Completed
+ORD00428,2024-01-31,CUST0668,Jacket,Clothing,1,70.87,0.05,Digital Wallet,South,Birgunj,Completed
+ORD00429,2024-09-27,CUST0026,Python Basics,Books,5,26.58,0.0,Debit Card,South,Janakpur,Completed
+ORD00430,2024-10-29,CUST0297,Python Basics,Books,2,22.42,0.15,Credit Card,South,Janakpur,Completed
+ORD00431,2024-02-17,CUST0427,Smart Watch,Electronics,3,82.63,0.15,Bank Transfer,North,Lalitpur,Pending
+ORD00432,2024-06-07,CUST0682,Smart Watch,Electronics,5,96.0,0.15,Bank Transfer,South,Janakpur,Completed
+ORD00433,2024-02-15,CUST0536,Smart Watch,Electronics,4,96.13,0.1,Bank Transfer,Central,Hetauda,Completed
+ORD00434,2024-07-26,CUST0011,Keyboard,Electronics,4,34.0,0.0,Bank Transfer,South,Birgunj,Completed
+ORD00435,2024-12-05,CUST0524,Headphones,Electronics,5,50.01,0.0,Credit Card,South,Rajbiraj,Completed
+ORD00436,2024-01-30,CUST0229,T-Shirt,Clothing,1,14.39,0.1,Digital Wallet,East,Itahari,Completed
+ORD00437,2024-05-25,CUST0602,Data Analysis Guide,Books,5,37.87,0.1,Digital Wallet,North,Kathmandu,Completed
+ORD00438,2024-12-22,CUST0543,Jacket,Clothing,3,73.31,0.05,Digital Wallet,East,Itahari,Completed
+ORD00439,2024-04-20,CUST0135,Blender,Home & Kitchen,3,38.69,0.05,Debit Card,East,Dharan,Pending
+ORD00440,2024-02-18,CUST0253,Headphones,Electronics,2,44.91,0.05,Debit Card,West,Nepalgunj,Completed
+ORD00441,2024-06-27,CUST0575,Coffee Maker,Home & Kitchen,4,49.57,0.0,Bank Transfer,North,Kathmandu,Completed
+ORD00442,2024-07-05,CUST0645,Blender,Home & Kitchen,5,39.0,0.0,Credit Card,North,Kathmandu,Pending
+ORD00443,2024-08-30,CUST0423,Python Basics,Books,4,25.55,0.05,Digital Wallet,Central,Bharatpur,Completed
+ORD00444,2024-04-24,CUST0153,Python Basics,Books,1,22.52,0.1,Digital Wallet,South,Rajbiraj,Completed
+ORD00445,2024-12-15,CUST0273,T-Shirt,Clothing,3,16.57,0.2,Digital Wallet,North,Bhaktapur,Completed
+ORD00446,2024-07-09,CUST0557,Keyboard,Electronics,4,32.53,0.05,Cash,West,Pokhara,Pending
+ORD00447,2024-04-14,CUST0419,Headphones,Electronics,2,42.26,0.1,Digital Wallet,South,Rajbiraj,Completed
+ORD00448,2024-12-17,CUST0142,T-Shirt,Clothing,4,15.63,0.15,,West,Dhangadhi,Completed
+ORD00449,2024-12-04,CUST0200,Business Studies,Books,4,18.84,0.0,Digital Wallet,Central,Gorkha,Pending
+ORD00450,2024-07-01,CUST0138,T-Shirt,Clothing,1,13.71,0.1,Credit Card,South,Lahan,Completed
+ORD00451,2024-01-10,CUST0329,Coffee Maker,Home & Kitchen,3,57.79,0.05,Debit Card,South,Janakpur,Pending
+ORD00452,2024-08-06,CUST0313,T-Shirt,Clothing,1,13.87,0.1,Debit Card,West,Nepalgunj,Completed
+ORD00453,2024-07-22,CUST0380,Headphones,Electronics,3,41.55,0.0,Debit Card,South,Rajbiraj,Completed
+ORD00454,2024-02-24,CUST0662,Sneakers,Clothing,2,63.77,0.15,Debit Card,Central,Bharatpur,Completed
+ORD00455,2024-08-20,CUST0457,Coffee Maker,Home & Kitchen,5,50.17,0.2,Debit Card,East,Biratnagar,Pending
+ORD00456,2024-11-03,CUST0410,Blender,Home & Kitchen,5,40.97,0.0,Digital Wallet,East,Birtamod,Completed
+ORD00457,2024-02-08,CUST0257,T-Shirt,Clothing,3,16.13,0.0,Credit Card,North,Bhaktapur,Completed
+ORD00458,2024-09-21,CUST0445,Headphones,Electronics,3,41.9,0.0,Digital Wallet,West,Nepalgunj,Completed
+ORD00459,2024-02-21,CUST0669,Bedsheet Set,Home & Kitchen,4,28.39,0.1,Digital Wallet,South,Lahan,Completed
+ORD00460,2024-10-01,CUST0007,Headphones,Electronics,4,41.46,0.1,Bank Transfer,North,Kathmandu,Completed
+ORD00461,2024-06-02,CUST0245,Business Studies,Books,4,20.78,0.0,Credit Card,Central,Hetauda,Completed
+ORD00462,2024-01-03,CUST0040,Smart Watch,Electronics,4,81.33,0.15,Debit Card,West,Dhangadhi,Completed
+ORD00463,2024-12-19,CUST0143,Smart Watch,Electronics,5,98.59,0.05,Bank Transfer,West,Dhangadhi,Completed
+ORD00464,2024-03-01,CUST0047,Jacket,Clothing,5,70.93,0.05,Cash,East,Biratnagar,Completed
+ORD00465,2024-08-06,CUST0415,Jacket,Clothing,1,78.77,0.05,Cash,West,Nepalgunj,Completed
+ORD00466,2024-03-07,CUST0574,Sneakers,Clothing,3,55.69,0.05,Credit Card,West,Nepalgunj,Completed
+ORD00467,2024-12-07,CUST0659,Sneakers,Clothing,3,56.77,0.05,Digital Wallet,South,Birgunj,Completed
+ORD00468,2024-09-27,CUST0166,Data Analysis Guide,Books,3,34.97,0.0,Debit Card,West,Nepalgunj,Completed
+ORD00469,2024-10-21,CUST0490,T-Shirt,Clothing,3,15.39,0.05,Bank Transfer,West,Dhangadhi,Returned
+ORD00470,2024-06-07,CUST0231,T-Shirt,Clothing,4,16.8,0.15,Debit Card,West,Dhangadhi,Completed
+ORD00471,2024-06-20,CUST0222,Sneakers,Clothing,3,54.34,0.05,Credit Card,North,Kathmandu,Pending
+ORD00472,2024-08-20,CUST0427,Keyboard,Electronics,2,28.8,0.15,Cash,South,Birgunj,Completed
+ORD00473,2024-10-14,CUST0476,Blender,Home & Kitchen,3,37.13,0.1,Cash,Central,Dhading,Completed
+ORD00474,2024-11-05,CUST0409,Headphones,Electronics,5,44.12,0.1,Cash,East,Biratnagar,Pending
+ORD00475,2024-01-07,CUST0070,Blender,Home & Kitchen,2,41.59,0.0,Bank Transfer,Central,Dhading,Completed
+ORD00476,2024-08-30,CUST0288,Smart Watch,Electronics,1,97.97,0.1,Debit Card,West,Butwal,Completed
+ORD00477,2024-02-09,CUST0200,Business Studies,Books,5,21.87,0.0,Debit Card,Central,Gorkha,Completed
+ORD00478,2024-04-15,CUST0004,Sneakers,Clothing,1,55.89,0.0,Digital Wallet,East,Dharan,Completed
+ORD00479,2024-10-30,CUST0029,Data Analysis Guide,Books,4,34.67,0.0,Credit Card,South,Rajbiraj,Cancelled
+ORD00480,2024-04-01,CUST0315,Jeans,Clothing,5,44.69,0.0,Bank Transfer,Central,Gorkha,Completed
+ORD00481,2024-10-18,CUST0071,Wireless Mouse,Electronics,2,17.92,0.15,Debit Card,East,Itahari,Completed
+ORD00482,2024-06-18,CUST0518,Cookware Set,Home & Kitchen,2,99.36,0.2,Debit Card,South,Birgunj,Completed
+ORD00483,2024-03-26,CUST0040,Bedsheet Set,Home & Kitchen,2,26.66,0.1,Credit Card,East,Biratnagar,Completed
+ORD00484,2024-05-02,CUST0165,Bedsheet Set,Home & Kitchen,1,27.19,0.0,Debit Card,Central,Dhading,Pending
+ORD00485,2024-07-13,CUST0690,Jeans,Clothing,1,45.75,0.15,Cash,South,Birgunj,Completed
+ORD00486,2024-10-07,CUST0496,Blender,Home & Kitchen,1,36.29,0.1,Digital Wallet,Central,Hetauda,Cancelled
+ORD00487,2024-08-09,CUST0391,Novel,Books,3,13.35,0.0,Bank Transfer,Central,Dhading,Completed
+ORD00488,2024-12-07,CUST0011,Blender,Home & Kitchen,3,36.76,0.05,Digital Wallet,West,Pokhara,Completed
+ORD00489,2024-11-13,CUST0031,Jacket,Clothing,1,67.89,0.1,Debit Card,North,Bhaktapur,Completed
+ORD00490,2024-10-02,CUST0636,Coffee Maker,Home & Kitchen,5,52.58,0.0,Bank Transfer,South,Birgunj,Completed
+ORD00491,2024-08-08,CUST0560,Blender,Home & Kitchen,4,35.63,0.05,Credit Card,East,Birtamod,Completed
+ORD00492,2024-04-16,CUST0666,Novel,Books,1,12.14,0.1,Debit Card,West,Pokhara,Completed
+ORD00493,2024-05-31,CUST0566,T-Shirt,Clothing,5,13.87,0.0,Debit Card,East,Birtamod,Completed
+ORD00494,2024-02-13,CUST0002,T-Shirt,Clothing,1,15.57,0.05,Cash,Central,Hetauda,Cancelled
+ORD00495,2024-05-16,CUST0564,Cookware Set,Home & Kitchen,3,103.79,0.05,Debit Card,West,Dhangadhi,Completed
+ORD00496,2024-12-05,CUST0321,Jeans,Clothing,3,41.15,0.1,Bank Transfer,North,Lalitpur,Completed
+ORD00497,2024-06-04,CUST0485,Blender,Home & Kitchen,3,35.61,0.2,Debit Card,North,Kathmandu,Completed
+ORD00498,2024-02-11,CUST0290,Jacket,Clothing,5,74.1,0.15,Debit Card,West,Butwal,Completed
+ORD00499,2024-08-26,CUST0505,Wireless Mouse,Electronics,5,19.85,0.1,Digital Wallet,South,Janakpur,Pending
+ORD00500,2024-12-18,CUST0590,Coffee Maker,Home & Kitchen,2,56.66,0.1,Cash,Central,Bharatpur,Completed
+ORD00501,2024-11-13,CUST0683,Wireless Mouse,Electronics,3,17.06,0.1,Cash,North,Bhaktapur,Completed
+ORD00502,2024-04-10,CUST0379,Wireless Mouse,Electronics,5,18.84,0.05,Bank Transfer,Central,Gorkha,Completed
+ORD00503,2024-06-15,CUST0196,Coffee Maker,Home & Kitchen,4,55.16,0.0,Cash,East,Itahari,Completed
+ORD00504,2024-07-13,CUST0428,Bedsheet Set,Home & Kitchen,5,27.22,0.1,Credit Card,Central,Dhading,Completed
+ORD00505,2024-03-31,CUST0350,Data Analysis Guide,Books,3,32.35,0.1,Digital Wallet,East,Dharan,Completed
+ORD00506,2024-04-08,CUST0142,Wireless Mouse,Electronics,2,20.64,0.05,Digital Wallet,East,Itahari,Completed
+ORD00507,2024-03-27,CUST0508,Wireless Mouse,Electronics,3,17.37,0.15,Debit Card,East,Biratnagar,Completed
+ORD00508,2024-12-30,CUST0054,Data Analysis Guide,Books,5,32.98,0.1,Bank Transfer,West,Butwal,Completed
+ORD00509,2024-09-30,CUST0283,Smart Watch,Electronics,5,82.95,0.05,Debit Card,Central,Gorkha,Completed
+ORD00510,2024-11-03,CUST0485,Headphones,Electronics,4,46.14,0.0,Credit Card,West,Pokhara,Completed
+ORD00511,2024-10-25,CUST0645,Wireless Mouse,Electronics,4,18.46,0.0,Credit Card,South,Birgunj,Completed
+ORD00512,2024-12-17,CUST0435,T-Shirt,Clothing,3,14.32,0.05,Digital Wallet,North,Kathmandu,Completed
+ORD00513,2024-02-08,CUST0686,Data Analysis Guide,Books,2,34.81,0.05,Debit Card,East,Birtamod,Cancelled
+ORD00514,2024-11-18,CUST0583,Coffee Maker,Home & Kitchen,3,57.65,0.0,Cash,North,Bhaktapur,Completed
+ORD00515,2024-01-25,CUST0166,Cookware Set,Home & Kitchen,3,91.39,0.0,Digital Wallet,West,Nepalgunj,Completed
+ORD00516,2024-06-23,CUST0592,Smart Watch,Electronics,5,98.02,0.0,Bank Transfer,West,Nepalgunj,Completed
+ORD00517,2024-08-05,CUST0236,Jeans,Clothing,3,40.63,0.1,Cash,North,Kathmandu,Completed
+ORD00518,2024-05-10,CUST0442,Sneakers,Clothing,4,56.62,0.1,Bank Transfer,South,Janakpur,Completed
+ORD00519,2024-02-23,CUST0141,Headphones,Electronics,1,49.95,0.05,Debit Card,North,Lalitpur,Completed
+ORD00520,2024-03-11,CUST0377,Wireless Mouse,Electronics,4,19.95,0.0,Bank Transfer,West,Pokhara,Completed
+ORD00521,2024-10-28,CUST0476,Sneakers,Clothing,3,58.53,0.0,Debit Card,South,Birgunj,Completed
+ORD00522,2024-04-26,CUST0640,Smart Watch,Electronics,5,96.58,0.0,Credit Card,South,Birgunj,Completed
+ORD00523,2024-04-23,CUST0661,Jeans,Clothing,3,42.59,0.05,Digital Wallet,West,Dhangadhi,Completed
+ORD00524,2024-12-03,CUST0561,Bedsheet Set,Home & Kitchen,3,27.34,0.0,Digital Wallet,Central,Bharatpur,Completed
+ORD00525,2024-02-22,CUST0392,Wireless Mouse,Electronics,1,20.07,0.0,Bank Transfer,Central,Hetauda,Completed
+ORD00526,2024-11-30,CUST0618,Jacket,Clothing,5,79.91,0.2,Bank Transfer,South,Rajbiraj,Returned
+ORD00527,2024-12-03,CUST0075,Bedsheet Set,Home & Kitchen,4,27.03,0.05,Credit Card,West,Pokhara,Completed
+ORD00528,2024-08-07,CUST0698,Bedsheet Set,Home & Kitchen,5,28.94,0.15,Digital Wallet,West,Pokhara,Completed
+ORD00529,2024-03-01,CUST0143,Bedsheet Set,Home & Kitchen,1,27.48,0.0,Digital Wallet,North,Lalitpur,Pending
+ORD00530,2024-02-27,CUST0283,Jacket,Clothing,2,67.52,0.0,Digital Wallet,East,Biratnagar,Completed
+ORD00531,2024-04-14,CUST0636,Bedsheet Set,Home & Kitchen,5,31.12,0.15,Credit Card,West,Dhangadhi,Completed
+ORD00532,2024-07-30,CUST0502,Smart Watch,Electronics,1,90.86,0.05,Credit Card,East,Dharan,Completed
+ORD00533,2024-02-26,CUST0595,T-Shirt,Clothing,3,15.47,0.1,Digital Wallet,East,Birtamod,Completed
+ORD00534,2024-06-15,CUST0482,Headphones,Electronics,3,46.44,0.2,Bank Transfer,South,Janakpur,Completed
+ORD00535,2024-02-12,CUST0421,Jeans,Clothing,5,42.89,0.1,Credit Card,East,Itahari,Completed
+ORD00536,2024-07-16,CUST0122,Jacket,Clothing,5,72.29,0.0,Credit Card,North,Kathmandu,Completed
+ORD00537,2024-01-08,CUST0698,Wireless Mouse,Electronics,5,20.6,0.05,Cash,North,Kathmandu,Pending
+ORD00538,2024-09-16,CUST0446,Blender,Home & Kitchen,2,39.4,0.0,Debit Card,East,Dharan,Completed
+ORD00539,2024-01-21,CUST0468,Sneakers,Clothing,3,62.86,0.0,Bank Transfer,Central,Dhading,Completed
+ORD00540,2024-03-12,CUST0300,Wireless Mouse,Electronics,4,18.5,0.0,Bank Transfer,Central,Bharatpur,Completed
+ORD00541,2024-03-04,CUST0667,Keyboard,Electronics,5,30.83,0.15,Cash,South,Rajbiraj,Completed
+ORD00542,2024-10-31,CUST0316,Jacket,Clothing,1,68.56,0.1,Bank Transfer,South,Janakpur,Completed
+ORD00543,2024-01-20,CUST0134,Jeans,Clothing,5,41.04,0.0,Debit Card,West,Butwal,Completed
+ORD00544,2024-06-06,CUST0127,T-Shirt,Clothing,2,14.08,0.0,Bank Transfer,Central,Gorkha,Completed
+ORD00545,2024-08-04,CUST0489,Wireless Mouse,Electronics,1,19.34,0.1,Cash,South,Birgunj,Cancelled
+ORD00546,2024-07-07,CUST0522,Blender,Home & Kitchen,4,41.55,0.15,Cash,North,Bhaktapur,Completed
+ORD00547,2024-09-06,CUST0145,Python Basics,Books,4,23.2,0.0,Credit Card,South,Lahan,Completed
+ORD00548,2024-10-20,CUST0489,T-Shirt,Clothing,1,14.6,0.0,Credit Card,Central,Hetauda,Completed
+ORD00549,2024-05-24,CUST0699,Coffee Maker,Home & Kitchen,1,57.61,0.15,Credit Card,South,Lahan,Completed
+ORD00550,2024-10-30,CUST0373,Python Basics,Books,5,22.39,0.15,Cash,East,Birtamod,Completed
+ORD00551,2024-04-26,CUST0680,Novel,Books,5,13.25,0.15,Credit Card,West,Dhangadhi,Completed
+ORD00552,2024-12-26,CUST0110,Bedsheet Set,Home & Kitchen,1,27.44,0.0,Credit Card,East,Dharan,Completed
+ORD00553,2024-07-03,CUST0283,Python Basics,Books,5,22.13,0.0,Digital Wallet,West,Butwal,Completed
+ORD00554,2024-09-26,CUST0390,Business Studies,Books,5,18.77,0.05,Bank Transfer,Central,Dhading,Cancelled
+ORD00555,2024-11-16,CUST0251,Coffee Maker,Home & Kitchen,5,60.79,0.0,Credit Card,East,Birtamod,Completed
+ORD00556,2024-10-17,CUST0071,Jeans,Clothing,2,40.08,0.15,Cash,Central,Dhading,Completed
+ORD00557,2024-11-07,CUST0321,Wireless Mouse,Electronics,3,19.35,0.0,Bank Transfer,West,Dhangadhi,Completed
+ORD00558,2024-07-15,CUST0238,Wireless Mouse,Electronics,5,17.29,0.1,Cash,North,Lalitpur,Completed
+ORD00559,2024-01-16,CUST0143,T-Shirt,Clothing,5,14.14,0.15,Credit Card,North,Kathmandu,Returned
+ORD00560,2024-06-29,CUST0261,Jeans,Clothing,4,45.92,0.2,Credit Card,East,Biratnagar,Completed
+ORD00561,2024-03-07,CUST0293,Jeans,Clothing,1,39.17,0.1,Bank Transfer,East,Dharan,Completed
+ORD00562,2024-11-21,CUST0619,Jeans,Clothing,1,37.97,0.15,Cash,West,Dhangadhi,Cancelled
+ORD00563,2024-03-24,CUST0345,Jacket,Clothing,2,75.77,0.0,Credit Card,East,Dharan,Completed
+ORD00564,2024-04-01,CUST0291,Business Studies,Books,1,21.8,0.05,Bank Transfer,South,Birgunj,Completed
+ORD00565,2024-08-23,CUST0273,Keyboard,Electronics,1,31.09,0.0,Bank Transfer,North,Bidur,Completed
+ORD00566,2024-07-28,CUST0419,Keyboard,Electronics,1,29.7,0.2,Digital Wallet,Central,Hetauda,Completed
+ORD00567,2024-12-13,CUST0193,Bedsheet Set,Home & Kitchen,4,31.25,0.15,Credit Card,Central,Gorkha,Completed
+ORD00568,2024-06-01,CUST0613,Data Analysis Guide,Books,3,36.71,0.0,Credit Card,West,Nepalgunj,Returned
+ORD00569,2024-04-13,CUST0294,Python Basics,Books,3,26.09,0.0,Debit Card,Central,Dhading,Completed
+ORD00570,2024-01-19,CUST0299,Data Analysis Guide,Books,5,37.29,0.05,Credit Card,East,Dharan,Completed
+ORD00571,2024-01-03,CUST0045,Python Basics,Books,3,25.29,0.0,Cash,North,Bhaktapur,Completed
+ORD00572,2024-05-16,CUST0619,Sneakers,Clothing,3,59.08,0.15,Debit Card,South,Rajbiraj,Completed
+ORD00573,2024-12-04,CUST0330,Jeans,Clothing,2,40.8,0.0,Digital Wallet,North,Bidur,Completed
+ORD00574,2024-07-10,CUST0096,Smart Watch,Electronics,3,94.14,0.1,Credit Card,South,Lahan,Completed
+ORD00575,2024-11-23,CUST0120,Cookware Set,Home & Kitchen,1,100.48,0.1,Digital Wallet,Central,Gorkha,Completed
+ORD00576,2024-02-07,CUST0256,Data Analysis Guide,Books,3,38.82,0.05,Bank Transfer,North,Bidur,Completed
+ORD00577,2024-02-04,CUST0547,Sneakers,Clothing,5,61.51,0.0,Credit Card,West,Dhangadhi,Completed
+ORD00578,2024-11-01,CUST0067,Jeans,Clothing,3,40.52,0.2,Digital Wallet,North,Bhaktapur,Completed
+ORD00579,2024-02-09,CUST0085,Wireless Mouse,Electronics,2,18.64,0.1,Cash,Central,Bharatpur,Completed
+ORD00580,2024-01-20,CUST0393,Wireless Mouse,Electronics,4,19.15,0.05,Credit Card,Central,Gorkha,Completed
+ORD00581,2024-05-27,CUST0350,Wireless Mouse,Electronics,5,18.39,0.05,Debit Card,Central,Hetauda,Completed
+ORD00582,2024-12-04,CUST0671,Smart Watch,Electronics,3,95.59,0.15,Digital Wallet,West,Nepalgunj,Pending
+ORD00583,2024-09-09,CUST0527,Data Analysis Guide,Books,2,36.0,0.15,Bank Transfer,West,Butwal,Pending
+ORD00584,2024-02-06,CUST0460,Jeans,Clothing,4,37.89,0.15,Debit Card,North,Bidur,Completed
+ORD00585,2024-11-02,CUST0236,Data Analysis Guide,Books,1,35.89,0.1,Credit Card,North,Bhaktapur,Completed
+ORD00586,2024-11-04,CUST0439,Blender,Home & Kitchen,5,39.5,0.15,Debit Card,South,Rajbiraj,Completed
+ORD00587,2024-10-20,CUST0410,Smart Watch,Electronics,2,98.02,0.0,Bank Transfer,Central,Dhading,Returned
+ORD00588,2024-11-26,CUST0195,Smart Watch,Electronics,2,88.2,0.1,Cash,North,Bidur,Completed
+ORD00589,2024-03-28,CUST0260,Coffee Maker,Home & Kitchen,4,56.45,0.05,Cash,West,Pokhara,Completed
+ORD00590,2024-12-24,CUST0652,Keyboard,Electronics,1,32.14,0.1,Credit Card,Central,Dhading,Completed
+ORD00591,2024-10-20,CUST0377,Data Analysis Guide,Books,2,35.59,0.2,Digital Wallet,North,Lalitpur,Completed
+ORD00592,2024-07-31,CUST0331,Wireless Mouse,Electronics,1,16.92,0.2,Cash,South,Lahan,Cancelled
+ORD00593,2024-10-12,CUST0558,Cookware Set,Home & Kitchen,2,104.25,0.05,Cash,East,Dharan,Cancelled
+ORD00594,2024-08-17,CUST0187,Coffee Maker,Home & Kitchen,3,60.52,0.1,Bank Transfer,North,Lalitpur,Completed
+ORD00595,2024-08-23,CUST0154,Wireless Mouse,Electronics,1,18.88,0.15,Cash,North,Bidur,Completed
+ORD00596,2024-08-13,CUST0692,Wireless Mouse,Electronics,2,18.92,0.2,Bank Transfer,East,Birtamod,Completed
+ORD00597,2024-10-12,CUST0563,Data Analysis Guide,Books,4,31.94,0.1,Cash,West,Nepalgunj,Completed
+ORD00598,2024-09-27,CUST0297,Keyboard,Electronics,5,33.01,0.0,Debit Card,South,Janakpur,Cancelled
+ORD00599,2024-02-19,CUST0663,Jeans,Clothing,1,41.77,0.0,Bank Transfer,East,Biratnagar,Completed
+ORD00600,2024-10-29,CUST0261,T-Shirt,Clothing,4,15.84,0.15,Digital Wallet,East,Biratnagar,Pending
+ORD00601,2024-07-15,CUST0473,Wireless Mouse,Electronics,1,16.84,0.1,Digital Wallet,East,,Completed
+ORD00602,2024-04-28,CUST0025,Cookware Set,Home & Kitchen,3,100.36,0.1,Debit Card,East,Dharan,Completed
+ORD00603,2024-07-07,CUST0489,Cookware Set,Home & Kitchen,5,91.5,0.1,Digital Wallet,North,Kathmandu,Completed
+ORD00604,2024-12-19,CUST0125,Sneakers,Clothing,4,62.6,0.05,Cash,North,Bhaktapur,Completed
+ORD00605,2024-11-09,CUST0169,Business Studies,Books,2,20.76,0.05,Credit Card,South,,Completed
+ORD00606,2024-11-01,CUST0567,Keyboard,Electronics,2,30.4,0.15,Debit Card,North,Bhaktapur,Pending
+ORD00607,2024-06-18,CUST0144,Smart Watch,Electronics,4,88.72,0.0,Bank Transfer,North,Lalitpur,Completed
+ORD00608,2024-10-13,CUST0338,Jacket,Clothing,5,81.29,0.1,Cash,Central,Hetauda,Completed
+ORD00609,2024-05-20,CUST0645,Data Analysis Guide,Books,2,36.16,0.1,Digital Wallet,West,Dhangadhi,Completed
+ORD00610,2024-09-08,CUST0669,Headphones,Electronics,1,41.18,0.15,Credit Card,South,Janakpur,Returned
+ORD00611,2024-08-22,CUST0311,Headphones,Electronics,3,44.88,0.0,Debit Card,East,Birtamod,Completed
+ORD00612,2024-04-01,CUST0059,T-Shirt,Clothing,4,14.53,0.1,Bank Transfer,Central,Hetauda,Completed
+ORD00613,2024-04-07,CUST0201,Coffee Maker,Home & Kitchen,3,57.26,0.0,Cash,West,Pokhara,Completed
+ORD00614,2024-01-23,CUST0432,Keyboard,Electronics,5,33.13,0.0,Bank Transfer,West,Butwal,Completed
+ORD00615,2024-02-21,CUST0236,Sneakers,Clothing,5,54.14,0.05,Bank Transfer,East,Biratnagar,Cancelled
+ORD00616,2024-06-07,CUST0504,Coffee Maker,Home & Kitchen,4,56.85,0.0,Debit Card,North,Kathmandu,Completed
+ORD00617,2024-06-23,CUST0695,T-Shirt,Clothing,1,15.93,0.15,Bank Transfer,West,Pokhara,Completed
+ORD00618,2024-03-01,CUST0435,Wireless Mouse,Electronics,5,19.78,0.15,Digital Wallet,Central,Gorkha,Completed
+ORD00619,2024-06-01,CUST0438,Smart Watch,Electronics,4,81.25,0.0,Credit Card,East,Birtamod,Completed
+ORD00620,2024-08-09,CUST0371,Jeans,Clothing,2,40.61,0.15,Credit Card,North,Kathmandu,Completed
+ORD00621,2024-03-26,CUST0131,Jeans,Clothing,3,41.69,0.05,Credit Card,Central,Gorkha,Completed
+ORD00622,2024-05-03,CUST0405,Python Basics,Books,5,22.55,0.1,Digital Wallet,Central,Bharatpur,Completed
+ORD00623,2024-05-14,CUST0653,Cookware Set,Home & Kitchen,5,94.29,0.15,Credit Card,South,Birgunj,Returned
+ORD00624,2024-07-03,CUST0483,Blender,Home & Kitchen,3,34.79,0.1,Debit Card,North,Lalitpur,Completed
+ORD00625,2024-05-14,CUST0527,Novel,Books,1,11.1,0.0,Cash,Central,Dhading,Completed
+ORD00626,2024-09-26,CUST0605,Jacket,Clothing,4,78.53,0.0,Credit Card,West,Nepalgunj,Completed
+ORD00627,2024-04-29,CUST0272,T-Shirt,Clothing,4,14.37,0.05,Debit Card,Central,Gorkha,Completed
+ORD00628,2024-06-07,CUST0236,Novel,Books,1,12.68,0.15,Digital Wallet,North,Bidur,Pending
+ORD00629,2024-05-18,CUST0679,Keyboard,Electronics,5,29.14,0.1,Bank Transfer,West,Nepalgunj,Completed
+ORD00630,2024-03-07,CUST0322,Bedsheet Set,Home & Kitchen,2,28.67,0.05,Cash,West,Pokhara,Completed
+ORD00631,2024-09-07,CUST0514,Coffee Maker,Home & Kitchen,5,54.24,0.0,Digital Wallet,North,Kathmandu,Completed
+ORD00632,2024-03-27,CUST0446,Smart Watch,Electronics,3,95.7,0.15,Cash,East,Dharan,Completed
+ORD00633,2024-04-18,CUST0087,Sneakers,Clothing,2,64.35,0.0,Cash,South,Janakpur,Completed
+ORD00634,2024-10-17,CUST0220,Headphones,Electronics,1,44.22,0.1,Cash,West,Nepalgunj,Completed
+ORD00635,2024-12-13,CUST0229,Wireless Mouse,Electronics,1,19.18,0.1,Bank Transfer,West,Butwal,Completed
+ORD00636,2024-09-02,CUST0126,Sneakers,Clothing,4,57.0,0.0,Credit Card,East,Biratnagar,Cancelled
+ORD00637,2024-12-01,CUST0546,Smart Watch,Electronics,2,91.46,0.0,Cash,North,Lalitpur,Completed
+ORD00638,2024-11-08,CUST0677,Bedsheet Set,Home & Kitchen,5,25.7,0.05,Credit Card,West,Dhangadhi,Completed
+ORD00639,2024-06-25,CUST0677,Business Studies,Books,2,19.91,0.0,Bank Transfer,East,Birtamod,Completed
+ORD00640,2024-10-08,CUST0137,Coffee Maker,Home & Kitchen,5,51.71,0.1,Digital Wallet,Central,Dhading,Completed
+ORD00641,2024-04-30,CUST0315,Wireless Mouse,Electronics,5,20.25,0.15,,South,Rajbiraj,Completed
+ORD00642,2024-06-17,CUST0163,Smart Watch,Electronics,1,88.81,0.0,Digital Wallet,West,Nepalgunj,Completed
+ORD00643,2024-07-14,CUST0044,Headphones,Electronics,4,46.35,,Cash,East,Birtamod,Completed
+ORD00644,2024-12-17,CUST0434,Headphones,Electronics,5,44.07,0.0,Credit Card,Central,Dhading,Completed
+ORD00645,2024-11-06,CUST0602,Business Studies,Books,2,19.27,0.0,Bank Transfer,South,Lahan,Completed
+ORD00646,2024-06-28,CUST0055,T-Shirt,Clothing,1,14.17,0.1,Debit Card,North,Lalitpur,Completed
+ORD00647,2024-08-26,CUST0450,Wireless Mouse,Electronics,5,20.36,0.1,Credit Card,South,Rajbiraj,Completed
+ORD00648,2024-03-15,CUST0024,Python Basics,Books,3,25.82,0.1,Digital Wallet,East,Dharan,Completed
+ORD00649,2024-10-21,CUST0591,Jeans,Clothing,1,39.03,0.0,Debit Card,North,Kathmandu,Cancelled
+ORD00650,2024-07-21,CUST0045,Headphones,Electronics,5,47.89,0.1,Digital Wallet,East,Biratnagar,Completed
+ORD00651,2024-07-13,CUST0305,Wireless Mouse,Electronics,4,18.35,0.05,Credit Card,South,Lahan,Returned
+ORD00652,2024-10-07,CUST0087,Blender,Home & Kitchen,1,34.33,0.2,Bank Transfer,Central,Hetauda,Completed
+ORD00653,2024-08-19,CUST0289,Blender,Home & Kitchen,2,38.62,0.1,Cash,North,Kathmandu,Completed
+ORD00654,2024-01-27,CUST0301,Keyboard,Electronics,1,29.72,0.15,Cash,South,Janakpur,Completed
+ORD00655,2024-04-15,CUST0378,Business Studies,Books,5,18.92,0.0,Bank Transfer,South,Lahan,Completed
+ORD00656,2024-03-05,CUST0581,Novel,Books,1,12.64,0.05,Cash,Central,Bharatpur,Completed
+ORD00657,2024-09-25,CUST0698,Novel,Books,4,11.48,0.1,Credit Card,East,Itahari,Completed
+ORD00658,2024-01-13,CUST0240,Headphones,Electronics,3,49.33,0.05,Cash,West,Nepalgunj,Completed
+ORD00659,2024-08-06,CUST0647,Smart Watch,Electronics,3,92.97,0.1,Digital Wallet,West,Dhangadhi,Completed
+ORD00660,2024-09-11,CUST0300,Business Studies,Books,5,21.66,0.05,Debit Card,South,Janakpur,Cancelled
+ORD00661,2024-07-03,CUST0083,T-Shirt,Clothing,5,15.53,0.2,Credit Card,North,Lalitpur,Completed
+ORD00662,2024-11-11,CUST0421,Blender,Home & Kitchen,1,41.46,0.0,Credit Card,South,Lahan,Cancelled
+ORD00663,2024-02-18,CUST0506,Bedsheet Set,Home & Kitchen,1,27.43,0.15,Bank Transfer,North,Lalitpur,Completed
+ORD00664,2024-12-14,CUST0212,Smart Watch,Electronics,1,90.85,0.05,Credit Card,Central,Hetauda,Completed
+ORD00665,2024-08-12,CUST0413,Blender,Home & Kitchen,4,38.51,0.05,Cash,South,Janakpur,Completed
+ORD00666,2024-08-20,CUST0303,Python Basics,Books,3,26.37,0.05,Bank Transfer,East,Dharan,Completed
+ORD00667,2024-02-04,CUST0102,Coffee Maker,Home & Kitchen,1,51.5,0.0,Debit Card,Central,Bharatpur,Completed
+ORD00668,2024-08-15,CUST0271,T-Shirt,Clothing,2,15.41,0.2,Debit Card,Central,Hetauda,Completed
+ORD00669,2024-09-22,CUST0300,Business Studies,Books,3,21.32,0.15,Digital Wallet,East,Dharan,Completed
+ORD00670,2024-07-31,CUST0240,Jacket,Clothing,4,73.61,0.2,Digital Wallet,West,Nepalgunj,Completed
+ORD00671,2024-01-31,CUST0641,Blender,Home & Kitchen,2,41.45,0.2,Credit Card,Central,Dhading,Returned
+ORD00672,2024-07-10,CUST0272,Bedsheet Set,Home & Kitchen,5,27.5,0.1,Cash,Central,Gorkha,Completed
+ORD00673,2024-12-08,CUST0439,Cookware Set,Home & Kitchen,5,89.12,0.05,Credit Card,North,Kathmandu,Completed
+ORD00674,2024-09-21,CUST0008,Smart Watch,Electronics,4,91.54,0.15,Debit Card,North,Bhaktapur,Completed
+ORD00675,2024-02-20,CUST0220,Wireless Mouse,Electronics,3,18.36,0.0,Debit Card,East,Biratnagar,Completed
+ORD00676,2024-12-17,CUST0621,Keyboard,Electronics,5,28.91,0.15,Bank Transfer,North,Kathmandu,Completed
+ORD00677,2024-12-16,CUST0625,Sneakers,Clothing,4,54.92,0.05,Bank Transfer,South,Lahan,Completed
+ORD00678,2024-03-02,CUST0685,Sneakers,Clothing,3,56.58,0.1,Digital Wallet,West,Butwal,Completed
+ORD00679,2024-10-20,CUST0040,Blender,Home & Kitchen,3,40.63,0.05,Digital Wallet,West,Butwal,Completed
+ORD00680,2024-05-28,CUST0604,Jeans,Clothing,5,46.04,0.05,Credit Card,Central,Dhading,Completed
+ORD00681,2024-08-05,CUST0188,Cookware Set,Home & Kitchen,3,96.9,0.0,Credit Card,North,Kathmandu,Completed
+ORD00682,2024-06-11,CUST0005,Python Basics,Books,1,22.16,0.05,Digital Wallet,West,Pokhara,Completed
+ORD00683,2024-10-13,CUST0065,Keyboard,Electronics,5,32.56,0.05,Cash,West,Nepalgunj,Cancelled
+ORD00684,2024-12-30,CUST0526,Coffee Maker,Home & Kitchen,1,59.85,0.0,Cash,North,Lalitpur,Completed
+ORD00685,2024-10-18,CUST0415,Cookware Set,Home & Kitchen,4,101.16,0.0,Digital Wallet,West,Dhangadhi,Completed
+ORD00686,2024-12-06,CUST0402,T-Shirt,Clothing,4,14.46,0.1,Debit Card,North,Kathmandu,Pending
+ORD00687,2024-12-12,CUST0618,Wireless Mouse,Electronics,3,17.15,0.0,Digital Wallet,Central,Bharatpur,Completed
+ORD00688,2024-02-02,CUST0066,Blender,Home & Kitchen,1,41.73,0.15,Digital Wallet,South,Janakpur,Completed
+ORD00689,2024-04-02,CUST0058,Python Basics,Books,3,26.11,0.0,Debit Card,West,Pokhara,Completed
+ORD00690,2024-09-21,CUST0654,Blender,Home & Kitchen,5,34.65,0.1,Digital Wallet,North,Lalitpur,Completed
+ORD00691,2024-08-03,CUST0425,Data Analysis Guide,Books,2,37.84,0.0,Credit Card,North,Bhaktapur,Completed
+ORD00692,2024-01-19,CUST0544,Data Analysis Guide,Books,4,32.25,0.05,Debit Card,South,Janakpur,Completed
+ORD00693,2024-02-04,CUST0368,Jacket,Clothing,5,68.54,0.1,Digital Wallet,South,Rajbiraj,Completed
+ORD00694,2024-07-09,CUST0102,Bedsheet Set,Home & Kitchen,5,29.87,0.1,Bank Transfer,North,Bhaktapur,Completed
+ORD00695,2024-08-13,CUST0366,Sneakers,Clothing,3,61.08,0.05,Credit Card,West,Butwal,Completed
+ORD00696,2024-03-02,CUST0675,Data Analysis Guide,Books,2,34.69,0.05,Digital Wallet,South,Rajbiraj,Pending
+ORD00697,2024-03-03,CUST0083,Keyboard,Electronics,4,35.16,0.0,Cash,East,Dharan,Completed
+ORD00698,2024-02-17,CUST0089,Jacket,Clothing,3,81.35,0.05,Digital Wallet,South,Janakpur,Completed
+ORD00699,2024-07-25,CUST0243,Python Basics,Books,4,21.9,0.05,Digital Wallet,Central,Dhading,Completed
+ORD00700,2024-01-03,CUST0319,Keyboard,Electronics,4,33.14,0.1,Credit Card,South,Janakpur,Completed
+ORD00701,2024-07-28,CUST0441,Cookware Set,Home & Kitchen,4,101.64,0.05,Digital Wallet,North,Bidur,Completed
+ORD00702,2024-06-23,CUST0112,Jeans,Clothing,2,42.89,0.1,Debit Card,Central,Dhading,Completed
+ORD00703,2024-06-19,CUST0654,Python Basics,Books,4,26.79,0.05,Credit Card,North,Bidur,Completed
+ORD00704,2024-09-05,CUST0106,Data Analysis Guide,Books,3,36.78,0.0,Cash,North,Lalitpur,Completed
+ORD00705,2024-07-10,CUST0141,Jeans,Clothing,5,38.76,0.0,Credit Card,Central,Gorkha,Completed
+ORD00706,2024-09-23,CUST0678,Bedsheet Set,Home & Kitchen,4,26.42,0.0,Digital Wallet,East,Birtamod,Completed
+ORD00707,2024-12-02,CUST0264,Sneakers,Clothing,5,64.91,0.05,Cash,South,Janakpur,Completed
+ORD00708,2024-10-19,CUST0401,Bedsheet Set,Home & Kitchen,5,31.34,0.15,Cash,South,Birgunj,Completed
+ORD00709,2024-07-08,CUST0305,Coffee Maker,Home & Kitchen,5,50.69,0.1,Credit Card,North,Lalitpur,Completed
+ORD00710,2024-06-29,CUST0182,Blender,Home & Kitchen,4,35.04,0.05,Digital Wallet,East,Itahari,Completed
+ORD00711,2024-03-27,CUST0355,Keyboard,Electronics,3,34.17,0.0,Credit Card,South,Lahan,Completed
+ORD00712,2024-08-07,CUST0544,Headphones,Electronics,1,41.14,0.15,Debit Card,West,Dhangadhi,Completed
+ORD00713,2024-02-20,CUST0009,Bedsheet Set,Home & Kitchen,2,25.62,0.0,Debit Card,Central,Bharatpur,Completed
+ORD00714,2024-12-06,CUST0613,Jacket,Clothing,3,82.17,0.05,Digital Wallet,South,Janakpur,Returned
+ORD00715,2024-11-05,CUST0130,Jeans,Clothing,4,45.2,0.15,Cash,West,Pokhara,Completed
+ORD00716,2024-02-13,CUST0643,Keyboard,Electronics,3,35.01,0.05,Bank Transfer,North,Bidur,Completed
+ORD00717,2024-10-14,CUST0674,Jeans,Clothing,3,43.81,0.0,Bank Transfer,East,Dharan,Pending
+ORD00718,2024-02-12,CUST0654,Python Basics,Books,1,23.3,0.0,Digital Wallet,North,Bhaktapur,Completed
+ORD00719,2024-09-20,CUST0456,Headphones,Electronics,4,49.47,0.1,Credit Card,East,Itahari,Completed
+ORD00720,2024-02-02,CUST0634,Jeans,Clothing,3,40.56,0.0,Digital Wallet,Central,Dhading,Completed
+ORD00721,2024-06-27,CUST0602,Python Basics,Books,1,23.05,0.1,,South,Janakpur,Cancelled
+ORD00722,2024-08-28,CUST0448,Smart Watch,Electronics,2,97.46,0.05,Bank Transfer,West,Pokhara,Completed
+ORD00723,2024-09-23,CUST0625,Bedsheet Set,Home & Kitchen,5,29.39,0.0,Bank Transfer,Central,Gorkha,Completed
+ORD00724,2024-06-02,CUST0240,Wireless Mouse,Electronics,1,20.3,0.0,Credit Card,East,Dharan,Pending
+ORD00725,2024-12-03,CUST0585,Novel,Books,3,11.21,0.15,Credit Card,North,Bidur,Pending
+ORD00726,2024-10-10,CUST0648,Cookware Set,Home & Kitchen,3,105.4,0.05,Digital Wallet,East,Biratnagar,Returned
+ORD00727,2024-03-17,CUST0445,Python Basics,Books,1,24.84,0.1,Credit Card,East,Dharan,Completed
+ORD00728,2024-09-02,CUST0086,Wireless Mouse,Electronics,1,19.37,0.05,Bank Transfer,West,Dhangadhi,Cancelled
+ORD00729,2024-09-24,CUST0150,Jeans,Clothing,5,46.25,0.0,Cash,West,Dhangadhi,Completed
+ORD00730,2024-05-02,CUST0119,Bedsheet Set,Home & Kitchen,3,27.55,0.05,Cash,South,Janakpur,Completed
+ORD00731,2024-09-27,CUST0374,Keyboard,Electronics,2,33.87,0.05,Bank Transfer,Central,Dhading,Cancelled
+ORD00732,2024-11-24,CUST0304,Headphones,Electronics,1,46.84,0.05,Debit Card,South,Janakpur,Completed
+ORD00733,2024-10-26,CUST0580,Keyboard,Electronics,3,34.35,0.15,Cash,South,Janakpur,Completed
+ORD00734,2024-10-06,CUST0199,Python Basics,Books,4,26.34,0.15,Bank Transfer,North,Bidur,Completed
+ORD00735,2024-08-20,CUST0116,Bedsheet Set,Home & Kitchen,4,29.39,0.1,Credit Card,West,Pokhara,Pending
+ORD00736,2024-04-09,CUST0432,Cookware Set,Home & Kitchen,1,86.91,0.1,Credit Card,West,Butwal,Completed
+ORD00737,2024-10-18,CUST0098,Bedsheet Set,Home & Kitchen,4,26.33,0.05,Credit Card,Central,Hetauda,Pending
+ORD00738,2024-05-13,CUST0634,Jeans,Clothing,5,46.61,0.1,Debit Card,North,Bhaktapur,Completed
+ORD00739,2024-07-13,CUST0057,Jeans,Clothing,2,46.75,0.0,Credit Card,North,Kathmandu,Completed
+ORD00740,2024-04-25,CUST0344,Sneakers,Clothing,1,66.77,0.15,Credit Card,East,Dharan,Completed
+ORD00741,2024-04-24,CUST0665,Coffee Maker,Home & Kitchen,5,49.95,0.15,Bank Transfer,North,Lalitpur,Cancelled
+ORD00742,2024-02-27,CUST0388,Headphones,Electronics,3,44.29,0.0,Cash,South,Lahan,Completed
+ORD00743,2024-12-17,CUST0566,Python Basics,Books,4,25.61,0.15,Debit Card,North,Lalitpur,Completed
+ORD00744,2024-02-24,CUST0297,Cookware Set,Home & Kitchen,2,101.24,0.15,Cash,South,Janakpur,Completed
+ORD00745,2024-02-01,CUST0529,Jeans,Clothing,2,38.59,0.05,Bank Transfer,Central,Bharatpur,Cancelled
+ORD00746,2024-12-08,CUST0496,Sneakers,Clothing,2,62.05,0.15,Cash,East,Dharan,Pending
+ORD00747,2024-07-22,CUST0360,Keyboard,Electronics,2,29.81,0.0,Cash,Central,Bharatpur,Completed
+ORD00748,2024-06-09,CUST0071,Business Studies,Books,3,20.17,0.0,Bank Transfer,Central,Gorkha,Completed
+ORD00749,2024-09-26,CUST0680,Business Studies,Books,1,19.05,0.0,Credit Card,North,Lalitpur,Completed
+ORD00750,2024-05-20,CUST0035,Python Basics,Books,5,21.88,0.1,Cash,South,Birgunj,Completed
+ORD00751,2024-02-16,CUST0250,Jacket,Clothing,3,68.82,0.05,Digital Wallet,East,Birtamod,Pending
+ORD00752,2024-09-24,CUST0449,Keyboard,Electronics,5,35.21,0.15,Cash,West,Butwal,Completed
+ORD00753,2024-03-05,CUST0539,Smart Watch,Electronics,3,94.68,0.0,Bank Transfer,East,Dharan,Completed
+ORD00754,2024-07-21,CUST0375,Keyboard,Electronics,2,35.36,0.0,Bank Transfer,South,Janakpur,Completed
+ORD00755,2024-12-13,CUST0281,Smart Watch,Electronics,3,89.3,0.1,Debit Card,Central,Gorkha,Completed
+ORD00756,2024-12-08,CUST0286,Smart Watch,Electronics,1,88.19,0.0,Bank Transfer,South,Lahan,Completed
+ORD00757,2024-05-12,CUST0683,Business Studies,Books,5,19.58,0.1,Debit Card,South,Lahan,Completed
+ORD00758,2024-10-12,CUST0234,Headphones,Electronics,4,46.6,0.05,Debit Card,East,Biratnagar,Completed
+ORD00759,2024-08-12,CUST0599,Wireless Mouse,Electronics,1,18.08,0.2,Bank Transfer,Central,,Completed
+ORD00760,2024-06-24,CUST0037,Blender,Home & Kitchen,3,40.44,0.1,Credit Card,East,Dharan,Completed
+ORD00761,2024-02-21,CUST0462,Cookware Set,Home & Kitchen,3,102.25,0.0,Debit Card,North,Bidur,Completed
+ORD00762,2024-05-17,CUST0477,Coffee Maker,Home & Kitchen,2,60.1,0.0,Digital Wallet,South,Birgunj,Completed
+ORD00763,2024-08-26,CUST0473,Blender,Home & Kitchen,1,36.23,0.0,Cash,Central,Bharatpur,Completed
+ORD00764,2024-12-27,CUST0296,Business Studies,Books,4,20.32,0.2,Bank Transfer,Central,Bharatpur,Completed
+ORD00765,2024-01-02,CUST0484,Coffee Maker,Home & Kitchen,2,52.2,0.1,Debit Card,North,Bidur,Completed
+ORD00766,2024-09-19,CUST0312,Sneakers,Clothing,3,54.5,0.05,Cash,North,Bhaktapur,Completed
+ORD00767,2024-11-05,CUST0416,Bedsheet Set,Home & Kitchen,2,29.56,0.0,Credit Card,North,Bidur,Completed
+ORD00768,2024-12-14,CUST0626,T-Shirt,Clothing,4,15.31,0.15,Debit Card,North,Lalitpur,Completed
+ORD00769,2024-06-04,CUST0471,T-Shirt,Clothing,1,15.89,0.0,Credit Card,South,Rajbiraj,Completed
+ORD00770,2024-02-13,CUST0517,Jacket,Clothing,2,68.95,0.1,Digital Wallet,South,Rajbiraj,Completed
+ORD00771,2024-04-09,CUST0679,Smart Watch,Electronics,3,99.59,0.1,Debit Card,North,Bhaktapur,Completed
+ORD00772,2024-11-07,CUST0154,Cookware Set,Home & Kitchen,3,106.28,0.0,Digital Wallet,North,Bhaktapur,Completed
+ORD00773,2024-11-17,CUST0412,Smart Watch,Electronics,4,89.2,0.05,Debit Card,East,Birtamod,Completed
+ORD00774,2024-08-21,CUST0461,Wireless Mouse,Electronics,1,20.17,0.0,Cash,East,Birtamod,Completed
+ORD00775,2024-02-14,CUST0487,Keyboard,Electronics,3,30.51,0.05,Bank Transfer,North,Lalitpur,Completed
+ORD00776,2024-02-14,CUST0093,Python Basics,Books,4,25.49,0.2,Bank Transfer,West,Nepalgunj,Completed
+ORD00777,2024-06-24,CUST0533,T-Shirt,Clothing,2,16.4,0.1,Credit Card,South,Birgunj,Completed
+ORD00778,2024-08-03,CUST0136,Bedsheet Set,Home & Kitchen,1,30.22,0.15,Digital Wallet,Central,Hetauda,Completed
+ORD00779,2024-01-12,CUST0287,Data Analysis Guide,Books,5,37.75,0.05,Bank Transfer,South,Birgunj,Completed
+ORD00780,2024-09-08,CUST0500,Keyboard,Electronics,4,32.06,0.0,Digital Wallet,Central,Dhading,Completed
+ORD00781,2024-07-18,CUST0185,Cookware Set,Home & Kitchen,4,102.64,0.1,Credit Card,North,Bidur,Completed
+ORD00782,2024-01-05,CUST0089,T-Shirt,Clothing,4,15.78,0.05,Digital Wallet,Central,Dhading,Completed
+ORD00783,2024-02-05,CUST0473,Keyboard,Electronics,4,29.73,0.0,Digital Wallet,Central,Dhading,Completed
+ORD00784,2024-06-15,CUST0197,Cookware Set,Home & Kitchen,4,87.89,0.05,Digital Wallet,East,Itahari,Completed
+ORD00785,2024-09-21,CUST0579,Data Analysis Guide,Books,3,37.44,0.1,Cash,South,Rajbiraj,Completed
+ORD00786,2024-10-29,CUST0629,Keyboard,Electronics,1,33.2,0.1,Cash,North,Kathmandu,Completed
+ORD00787,2024-06-06,CUST0245,Jeans,Clothing,3,42.6,0.0,Digital Wallet,Central,Bharatpur,Pending
+ORD00788,2024-04-18,CUST0517,Smart Watch,Electronics,2,97.86,0.15,Cash,North,Kathmandu,Completed
+ORD00789,2024-12-20,CUST0157,T-Shirt,Clothing,4,15.68,0.05,Digital Wallet,East,Birtamod,Completed
+ORD00790,2024-06-16,CUST0651,Cookware Set,Home & Kitchen,3,93.78,0.0,Digital Wallet,West,Nepalgunj,Completed
+ORD00791,2024-04-25,CUST0173,Cookware Set,Home & Kitchen,5,94.15,0.0,Debit Card,East,Birtamod,Cancelled
+ORD00792,2024-06-10,CUST0618,Cookware Set,Home & Kitchen,3,98.15,0.15,Digital Wallet,West,Butwal,Completed
+ORD00793,2024-04-20,CUST0551,Headphones,Electronics,3,48.03,0.05,Digital Wallet,East,Dharan,Completed
+ORD00794,2024-07-07,CUST0219,Bedsheet Set,Home & Kitchen,5,28.68,0.05,Cash,South,Lahan,Completed
+ORD00795,2024-12-02,CUST0578,Blender,Home & Kitchen,3,38.45,0.0,Digital Wallet,North,Bhaktapur,Completed
+ORD00796,2024-09-27,CUST0443,Blender,Home & Kitchen,2,40.28,0.1,Credit Card,South,Birgunj,Completed
+ORD00797,2024-10-12,CUST0469,Smart Watch,Electronics,2,93.91,0.1,Debit Card,Central,Bharatpur,Cancelled
+ORD00798,2024-07-18,CUST0266,Jacket,Clothing,5,81.2,0.0,Digital Wallet,South,Lahan,Cancelled
+ORD00799,2024-02-10,CUST0164,Jacket,Clothing,4,68.53,0.15,Bank Transfer,North,Kathmandu,Cancelled
+ORD00800,2024-05-23,CUST0488,Wireless Mouse,Electronics,1,19.72,0.0,Digital Wallet,West,Pokhara,Completed
+ORD00801,2024-12-30,CUST0037,Smart Watch,Electronics,3,90.16,0.0,Digital Wallet,South,Janakpur,Completed
+ORD00802,2024-01-17,CUST0244,Jacket,Clothing,2,68.73,0.1,Debit Card,North,Kathmandu,Completed
+ORD00803,2024-11-17,CUST0100,Cookware Set,Home & Kitchen,4,99.69,0.1,Digital Wallet,South,Janakpur,Completed
+ORD00804,2024-09-07,CUST0001,Wireless Mouse,Electronics,1,19.57,0.0,Debit Card,East,Biratnagar,Completed
+ORD00805,2024-04-13,CUST0006,Bedsheet Set,Home & Kitchen,4,28.43,0.1,Credit Card,East,Biratnagar,Completed
+ORD00806,2024-10-11,CUST0066,Jacket,Clothing,4,80.6,0.0,Debit Card,East,Birtamod,Completed
+ORD00807,2024-11-02,CUST0658,Bedsheet Set,Home & Kitchen,2,27.05,0.1,Digital Wallet,South,Janakpur,Returned
+ORD00808,2024-01-16,CUST0540,T-Shirt,Clothing,1,14.17,0.1,Bank Transfer,North,Bhaktapur,Pending
+ORD00809,2024-08-31,CUST0693,Jeans,Clothing,4,41.04,0.2,Cash,West,Pokhara,Completed
+ORD00810,2024-12-31,CUST0059,Blender,Home & Kitchen,2,37.63,0.05,Bank Transfer,West,Dhangadhi,Completed
+ORD00811,2024-01-09,CUST0699,Business Studies,Books,5,21.06,0.1,Digital Wallet,South,Janakpur,Completed
+ORD00812,2024-08-31,CUST0420,T-Shirt,Clothing,4,16.29,0.1,Cash,Central,Gorkha,Completed
+ORD00813,2024-02-19,CUST0556,Jeans,Clothing,5,44.46,,Bank Transfer,Central,Gorkha,Completed
+ORD00814,2024-08-25,CUST0601,Bedsheet Set,Home & Kitchen,3,26.27,0.0,Cash,North,Bidur,Completed
+ORD00815,2024-08-16,CUST0184,Coffee Maker,Home & Kitchen,5,53.93,0.2,Cash,South,Lahan,Completed
+ORD00816,2024-02-03,CUST0519,Smart Watch,Electronics,1,83.2,0.0,Digital Wallet,East,Itahari,Pending
+ORD00817,2024-09-06,CUST0454,Jacket,Clothing,2,78.83,0.1,Digital Wallet,Central,Dhading,Pending
+ORD00818,2024-11-24,CUST0290,T-Shirt,Clothing,1,14.32,0.0,Cash,East,Birtamod,Completed
+ORD00819,2024-11-12,CUST0345,Python Basics,Books,4,24.37,0.15,Cash,West,Butwal,Completed
+ORD00820,2024-01-11,CUST0147,Sneakers,Clothing,3,64.45,0.0,Bank Transfer,South,Rajbiraj,Completed
+ORD00821,2024-03-31,CUST0130,Jeans,Clothing,2,44.0,0.2,Credit Card,Central,Dhading,Completed
+ORD00822,2024-03-29,CUST0646,Novel,Books,2,11.59,0.1,Credit Card,East,Itahari,Completed
+ORD00823,2024-06-14,CUST0513,Jeans,Clothing,4,40.88,0.0,Cash,South,Rajbiraj,Completed
+ORD00824,2024-02-22,CUST0397,Headphones,Electronics,1,46.97,0.1,Credit Card,East,Biratnagar,Completed
+ORD00825,2024-11-08,CUST0487,Headphones,Electronics,3,45.94,0.1,Debit Card,East,Itahari,Completed
+ORD00826,2024-10-11,CUST0284,Keyboard,Electronics,4,29.48,0.0,Cash,North,Bhaktapur,Completed
+ORD00827,2024-10-22,CUST0175,Wireless Mouse,Electronics,2,20.21,0.0,Cash,North,Bidur,Cancelled
+ORD00828,2024-03-13,CUST0660,Jeans,Clothing,2,42.54,0.1,Debit Card,West,Pokhara,Completed
+ORD00829,2024-01-06,CUST0693,Blender,Home & Kitchen,2,38.16,0.1,Debit Card,Central,Dhading,Completed
+ORD00830,2024-11-29,CUST0151,Coffee Maker,Home & Kitchen,3,51.9,0.0,Digital Wallet,South,Janakpur,Returned
+ORD00831,2024-04-15,CUST0562,Headphones,Electronics,2,44.23,0.15,Bank Transfer,North,Lalitpur,Completed
+ORD00832,2024-08-28,CUST0310,Jacket,Clothing,2,72.99,0.0,Digital Wallet,North,Bhaktapur,Completed
+ORD00833,2024-11-28,CUST0496,Keyboard,Electronics,3,30.71,0.0,Cash,North,Lalitpur,Cancelled
+ORD00834,2024-01-14,CUST0077,Python Basics,Books,1,24.6,0.1,Credit Card,East,Birtamod,Completed
+ORD00835,2024-01-03,CUST0336,Smart Watch,Electronics,3,89.15,0.0,Debit Card,South,Rajbiraj,Completed
+ORD00836,2024-01-02,CUST0088,Cookware Set,Home & Kitchen,1,104.08,0.0,Cash,South,Janakpur,Completed
+ORD00837,2024-02-27,CUST0571,Jacket,Clothing,1,83.03,0.05,Debit Card,North,Lalitpur,Completed
+ORD00838,2024-01-19,CUST0280,Cookware Set,Home & Kitchen,2,90.09,0.0,Digital Wallet,North,Kathmandu,Pending
+ORD00839,2024-10-27,CUST0185,Jeans,Clothing,2,38.72,0.0,Debit Card,Central,Gorkha,Completed
+ORD00840,2024-08-09,CUST0490,Cookware Set,Home & Kitchen,1,101.91,0.1,Bank Transfer,South,Rajbiraj,Completed
+ORD00841,2024-12-24,CUST0669,Keyboard,Electronics,5,35.8,0.05,Debit Card,West,Nepalgunj,Completed
+ORD00842,2024-10-20,CUST0238,Business Studies,Books,2,21.8,0.15,Cash,East,Biratnagar,Returned
+ORD00843,2024-12-18,CUST0503,T-Shirt,Clothing,5,13.58,0.1,Digital Wallet,Central,Hetauda,Completed
+ORD00844,2024-03-28,CUST0483,Bedsheet Set,Home & Kitchen,5,26.75,0.05,Debit Card,South,Janakpur,Completed
+ORD00845,2024-04-15,CUST0343,Novel,Books,5,10.91,0.0,Digital Wallet,South,Birgunj,Cancelled
+ORD00846,2024-11-06,CUST0564,Novel,Books,5,12.97,0.1,Cash,West,Nepalgunj,Completed
+ORD00847,2024-03-30,CUST0090,Headphones,Electronics,1,46.26,0.0,Digital Wallet,East,Biratnagar,Completed
+ORD00848,2024-01-21,CUST0615,Wireless Mouse,Electronics,2,18.74,0.0,Cash,North,Bidur,Completed
+ORD00849,2024-09-01,CUST0283,Keyboard,Electronics,4,32.7,0.15,Bank Transfer,South,Birgunj,Pending
+ORD00850,2024-10-20,CUST0032,Wireless Mouse,Electronics,3,17.68,0.1,Digital Wallet,West,Nepalgunj,Completed
+ORD00851,2024-12-20,CUST0693,Coffee Maker,Home & Kitchen,1,56.78,0.1,Credit Card,North,Bhaktapur,Completed
+ORD00852,2024-12-05,CUST0542,Business Studies,Books,3,18.13,0.0,Cash,Central,Gorkha,Pending
+ORD00853,2024-02-14,CUST0572,Novel,Books,5,12.51,0.0,Bank Transfer,West,Butwal,Completed
+ORD00854,2024-10-09,CUST0103,Jeans,Clothing,5,44.59,0.05,Debit Card,West,Butwal,Completed
+ORD00855,2024-11-05,CUST0526,Blender,Home & Kitchen,2,39.83,0.1,Cash,West,Butwal,Completed
+ORD00856,2024-09-12,CUST0489,Data Analysis Guide,Books,2,34.06,0.05,Digital Wallet,Central,Hetauda,Cancelled
+ORD00857,2024-10-27,CUST0632,Data Analysis Guide,Books,2,37.86,0.0,Debit Card,North,Lalitpur,Completed
+ORD00858,2024-11-02,CUST0261,Wireless Mouse,Electronics,2,19.56,0.0,Cash,Central,Dhading,Completed
+ORD00859,2024-06-12,CUST0650,Jacket,Clothing,2,69.62,0.1,Cash,Central,Dhading,Completed
+ORD00860,2024-01-15,CUST0496,Business Studies,Books,2,18.86,0.1,Credit Card,North,Bidur,Completed
+ORD00861,2024-06-15,CUST0178,Jeans,Clothing,3,43.69,0.0,Credit Card,East,Dharan,Cancelled
+ORD00862,2024-03-14,CUST0150,Jeans,Clothing,1,40.47,0.0,Cash,West,Butwal,Completed
+ORD00863,2024-02-11,CUST0633,Novel,Books,2,11.12,0.0,Credit Card,North,Kathmandu,Completed
+ORD00864,2024-02-15,CUST0452,Python Basics,Books,2,22.42,0.0,Bank Transfer,West,Butwal,Completed
+ORD00865,2024-09-12,CUST0083,Python Basics,Books,1,22.47,0.05,Cash,East,Itahari,Completed
+ORD00866,2024-07-03,CUST0088,Coffee Maker,Home & Kitchen,5,55.28,0.0,Digital Wallet,Central,Bharatpur,Completed
+ORD00867,2024-07-16,CUST0580,Smart Watch,Electronics,4,91.99,0.1,Debit Card,West,Nepalgunj,Pending
+ORD00868,2024-09-29,CUST0119,Jeans,Clothing,5,39.43,0.1,Debit Card,South,,Completed
+ORD00869,2024-07-19,CUST0154,T-Shirt,Clothing,3,15.85,0.2,Cash,Central,Bharatpur,Completed
+ORD00870,2024-08-18,CUST0431,Sneakers,Clothing,1,57.71,0.15,Digital Wallet,North,Lalitpur,Completed
+ORD00871,2024-02-01,CUST0605,T-Shirt,Clothing,5,14.53,0.0,Debit Card,South,Birgunj,Completed
+ORD00872,2024-11-07,CUST0236,Blender,Home & Kitchen,3,36.07,0.0,Debit Card,East,Biratnagar,Completed
+ORD00873,2024-06-13,CUST0466,T-Shirt,Clothing,4,16.09,0.0,Credit Card,South,Birgunj,Completed
+ORD00874,2024-02-26,CUST0493,Bedsheet Set,Home & Kitchen,2,31.11,0.1,Cash,Central,Dhading,Pending
+ORD00875,2024-10-24,CUST0421,Jacket,Clothing,3,75.63,0.0,Digital Wallet,Central,Dhading,Cancelled
+ORD00876,2024-09-25,CUST0480,Sneakers,Clothing,3,54.55,0.05,Cash,East,Dharan,Pending
+ORD00877,2024-01-20,CUST0160,Headphones,Electronics,2,43.08,0.0,Debit Card,West,Butwal,Completed
+ORD00878,2024-03-11,CUST0436,Headphones,Electronics,3,42.06,0.0,Debit Card,East,Itahari,Completed
+ORD00879,2024-01-06,CUST0003,Novel,Books,4,13.02,0.1,Debit Card,Central,Bharatpur,Cancelled
+ORD00880,2024-04-09,CUST0512,Sneakers,Clothing,1,55.12,0.1,Debit Card,West,Nepalgunj,Completed
+ORD00881,2024-02-06,CUST0555,Wireless Mouse,Electronics,1,20.58,0.05,Debit Card,North,Lalitpur,Completed
+ORD00882,2024-09-16,CUST0556,Bedsheet Set,Home & Kitchen,5,28.83,0.15,Bank Transfer,North,Bidur,Pending
+ORD00883,2024-07-10,CUST0021,Sneakers,Clothing,3,60.83,0.0,Debit Card,South,,Completed
+ORD00884,2024-12-24,CUST0638,Keyboard,Electronics,5,34.77,0.0,Debit Card,Central,Dhading,Completed
+ORD00885,2024-10-01,CUST0305,Jacket,Clothing,4,67.95,0.05,Digital Wallet,West,Dhangadhi,Completed
+ORD00886,2024-08-11,CUST0057,Wireless Mouse,Electronics,4,19.81,0.1,Bank Transfer,South,Birgunj,Completed
+ORD00887,2024-07-05,CUST0375,Coffee Maker,Home & Kitchen,5,50.91,0.1,Cash,West,Butwal,Completed
+ORD00888,2024-01-20,CUST0401,Wireless Mouse,Electronics,4,20.07,0.0,Digital Wallet,East,Biratnagar,Completed
+ORD00889,2024-01-26,CUST0282,Wireless Mouse,Electronics,2,18.8,0.2,Credit Card,East,Itahari,Pending
+ORD00890,2024-08-13,CUST0525,Smart Watch,Electronics,3,81.3,0.0,Cash,West,Nepalgunj,Completed
+ORD00891,2024-01-02,CUST0381,Bedsheet Set,Home & Kitchen,42,30.33,0.05,Credit Card,North,Lalitpur,Completed
+ORD00892,2024-01-16,CUST0152,Smart Watch,Electronics,2,80.63,0.1,Credit Card,South,Janakpur,Completed
+ORD00893,2024-03-21,CUST0435,Data Analysis Guide,Books,4,32.57,0.15,Cash,Central,Dhading,Pending
+ORD00894,2024-11-19,CUST0185,Smart Watch,Electronics,1,95.72,0.1,Debit Card,North,Kathmandu,Returned
+ORD00895,2024-06-16,CUST0084,Coffee Maker,Home & Kitchen,4,55.12,0.2,Credit Card,North,Bhaktapur,Completed
+ORD00896,2024-09-16,CUST0187,Sneakers,Clothing,3,65.63,0.0,Credit Card,East,Biratnagar,Cancelled
+ORD00897,2024-05-30,CUST0634,T-Shirt,Clothing,2,15.6,0.1,Digital Wallet,Central,Hetauda,Completed
+ORD00898,2024-03-04,CUST0401,Wireless Mouse,Electronics,1,19.19,0.15,Cash,West,Dhangadhi,Completed
+ORD00899,2024-05-15,CUST0223,Coffee Maker,Home & Kitchen,4,53.04,0.05,Debit Card,South,Lahan,Completed
+ORD00900,2024-02-03,CUST0257,Novel,Books,5,11.15,0.05,Bank Transfer,South,Janakpur,Completed
+ORD00901,2024-10-08,CUST0602,Headphones,Electronics,4,50.02,0.2,Debit Card,Central,Hetauda,Completed
+ORD00902,2024-03-08,CUST0467,Headphones,Electronics,3,41.54,0.0,Bank Transfer,Central,Bharatpur,Completed
+ORD00903,2024-05-17,CUST0542,Data Analysis Guide,Books,4,35.57,0.05,Debit Card,South,Lahan,Completed
+ORD00904,2024-12-24,CUST0428,Sneakers,Clothing,3,57.6,0.15,Credit Card,South,Birgunj,Cancelled
+ORD00905,2024-08-04,CUST0695,Headphones,Electronics,2,43.11,0.15,Credit Card,East,Birtamod,Completed
+ORD00906,2024-06-16,CUST0460,Wireless Mouse,Electronics,2,19.07,0.2,Debit Card,East,Itahari,Cancelled
+ORD00907,2024-07-17,CUST0281,Blender,Home & Kitchen,2,40.87,0.15,Credit Card,North,Bhaktapur,Completed
+ORD00908,2024-10-13,CUST0177,Blender,Home & Kitchen,5,40.7,0.0,Credit Card,South,Birgunj,Pending
+ORD00909,2024-04-03,CUST0033,Bedsheet Set,Home & Kitchen,4,30.55,0.15,Debit Card,South,Lahan,Completed
+ORD00910,2024-08-20,CUST0538,Novel,Books,1,11.57,0.05,Bank Transfer,West,Dhangadhi,Completed
+ORD00911,2024-11-15,CUST0654,T-Shirt,Clothing,5,15.04,0.1,Debit Card,North,Kathmandu,Completed
+ORD00912,2024-07-28,CUST0465,Sneakers,Clothing,1,54.12,0.05,Debit Card,Central,Gorkha,Cancelled
+ORD00913,2024-02-23,CUST0342,T-Shirt,Clothing,3,15.96,0.15,Bank Transfer,East,Birtamod,Completed
+ORD00914,2024-03-31,CUST0092,Jacket,Clothing,1,72.49,0.1,Debit Card,West,Butwal,Completed
+ORD00915,2024-12-12,CUST0451,Headphones,Electronics,2,46.06,0.15,Bank Transfer,Central,Dhading,Cancelled
+ORD00916,2024-07-17,CUST0141,Headphones,Electronics,4,42.18,0.0,Digital Wallet,East,Dharan,Completed
+ORD00917,2024-04-20,CUST0436,Jeans,Clothing,5,45.37,0.0,Bank Transfer,West,Pokhara,Completed
+ORD00918,2024-06-02,CUST0211,Blender,Home & Kitchen,5,41.03,0.05,Cash,North,Bidur,Completed
+ORD00919,2024-07-30,CUST0607,Smart Watch,Electronics,5,97.28,0.0,Cash,South,Birgunj,Completed
+ORD00920,2024-07-15,CUST0656,Sneakers,Clothing,2,54.61,0.1,Debit Card,West,Dhangadhi,Completed
+ORD00921,2024-09-13,CUST0164,Cookware Set,Home & Kitchen,1,106.24,0.0,Cash,South,Birgunj,Completed
+ORD00922,2024-04-04,CUST0229,Blender,Home & Kitchen,5,36.27,0.1,Digital Wallet,West,Butwal,Completed
+ORD00923,2024-08-25,CUST0646,Bedsheet Set,Home & Kitchen,5,27.11,0.0,Bank Transfer,West,Nepalgunj,Completed
+ORD00924,2024-06-11,CUST0014,Blender,Home & Kitchen,2,36.28,0.0,Credit Card,North,Lalitpur,Completed
+ORD00925,2024-12-10,CUST0362,Cookware Set,Home & Kitchen,1,91.09,0.1,Credit Card,East,Birtamod,Returned
+ORD00926,2024-02-27,CUST0100,Keyboard,Electronics,4,32.69,0.0,Credit Card,South,Janakpur,Completed
+ORD00927,2024-02-24,CUST0304,Jeans,Clothing,1,40.02,0.0,Digital Wallet,South,Janakpur,Completed
+ORD00928,2024-06-17,CUST0023,Blender,Home & Kitchen,1,37.49,0.0,,Central,Hetauda,Completed
+ORD00929,2024-07-05,CUST0099,Headphones,Electronics,5,46.99,0.0,Bank Transfer,West,Butwal,Completed
+ORD00930,2024-09-09,CUST0282,Keyboard,Electronics,3,34.69,0.1,Debit Card,West,Pokhara,Completed
+ORD00931,2024-05-27,CUST0043,Keyboard,Electronics,1,33.68,0.0,Debit Card,Central,Bharatpur,Completed
+ORD00932,2024-11-30,CUST0559,Jeans,Clothing,4,43.29,0.05,Bank Transfer,East,Biratnagar,Completed
+ORD00933,2024-06-22,CUST0405,Sneakers,Clothing,2,55.95,0.1,Digital Wallet,North,Bidur,Completed
+ORD00934,2024-02-17,CUST0316,Smart Watch,Electronics,3,96.08,0.05,Cash,North,Kathmandu,Pending
+ORD00935,2024-02-13,CUST0331,Blender,Home & Kitchen,5,34.51,0.1,Bank Transfer,North,Bidur,Completed
+ORD00936,2024-12-22,CUST0588,Novel,Books,2,11.5,0.0,Digital Wallet,North,Bidur,Completed
+ORD00937,2024-02-19,CUST0592,Wireless Mouse,Electronics,4,16.88,0.15,Digital Wallet,South,Lahan,Completed
+ORD00938,2024-12-12,CUST0034,Novel,Books,5,12.56,0.05,Debit Card,East,Birtamod,Completed
+ORD00939,2024-04-11,CUST0480,Headphones,Electronics,3,44.15,0.0,Bank Transfer,Central,Dhading,Completed
+ORD00940,2024-02-04,CUST0329,Business Studies,Books,5,20.87,0.15,Digital Wallet,Central,Dhading,Pending
+ORD00941,2024-04-21,CUST0549,Data Analysis Guide,Books,3,34.17,0.1,Bank Transfer,East,Itahari,Completed
+ORD00942,2024-08-12,CUST0551,Headphones,Electronics,3,45.01,0.1,Bank Transfer,Central,Gorkha,Completed
+ORD00943,2024-06-05,CUST0496,Blender,Home & Kitchen,5,38.03,0.15,Cash,West,Butwal,Completed
+ORD00944,2024-10-14,CUST0473,Business Studies,Books,4,18.2,0.0,Debit Card,East,Itahari,Completed
+ORD00945,2024-08-11,CUST0149,Python Basics,Books,5,23.87,0.15,Bank Transfer,West,Butwal,Cancelled
+ORD00946,2024-05-26,CUST0597,Novel,Books,4,12.49,0.1,Bank Transfer,South,Janakpur,Completed
+ORD00947,2024-08-20,CUST0491,Sneakers,Clothing,4,61.21,0.05,,Central,Dhading,Completed
+ORD00948,2024-12-21,CUST0192,Keyboard,Electronics,2,29.33,0.0,Digital Wallet,South,Lahan,Completed
+ORD00949,2024-05-30,CUST0163,Business Studies,Books,2,20.94,0.0,Digital Wallet,Central,Gorkha,Returned
+ORD00950,2024-02-26,CUST0351,Bedsheet Set,Home & Kitchen,5,27.1,0.15,Digital Wallet,West,Butwal,Pending
+ORD00951,2024-05-29,CUST0240,Coffee Maker,Home & Kitchen,4,49.67,0.0,Bank Transfer,Central,Dhading,Completed
+ORD00952,2024-11-03,CUST0474,Jacket,Clothing,2,70.07,0.0,Debit Card,South,Lahan,Completed
+ORD00953,2024-03-20,CUST0285,T-Shirt,Clothing,2,15.14,0.1,Bank Transfer,East,Biratnagar,Pending
+ORD00954,2024-12-13,CUST0118,Keyboard,Electronics,4,30.99,0.1,Digital Wallet,East,Birtamod,Completed
+ORD00955,2024-08-03,CUST0277,Blender,Home & Kitchen,1,40.01,0.0,Credit Card,West,Dhangadhi,Completed
+ORD00956,2024-08-08,CUST0572,Keyboard,Electronics,1,30.49,0.15,Cash,East,Birtamod,Completed
+ORD00957,2024-04-26,CUST0582,Cookware Set,Home & Kitchen,4,101.65,0.05,Credit Card,West,Butwal,Completed
+ORD00958,2024-12-02,CUST0219,Python Basics,Books,2,23.11,0.15,Bank Transfer,Central,Hetauda,Completed
+ORD00959,2024-01-14,CUST0558,Jacket,Clothing,4,77.74,0.0,Digital Wallet,West,,Completed
+ORD00960,2024-04-19,CUST0066,Jeans,Clothing,3,45.18,0.0,Bank Transfer,South,Lahan,Completed
+ORD00961,2024-06-02,CUST0689,Jeans,Clothing,5,41.36,0.1,Digital Wallet,Central,Dhading,Completed
+ORD00962,2024-06-23,CUST0536,Business Studies,Books,3,18.21,0.0,Debit Card,West,Pokhara,Completed
+ORD00963,2024-06-22,CUST0029,Cookware Set,Home & Kitchen,5,96.69,0.05,Cash,South,Lahan,Pending
+ORD00964,2024-02-24,CUST0494,T-Shirt,Clothing,5,16.78,0.0,Bank Transfer,North,Kathmandu,Pending
+ORD00965,2024-03-23,CUST0346,Smart Watch,Electronics,2,99.07,0.1,Credit Card,West,Dhangadhi,Completed
+ORD00966,2024-02-04,CUST0619,Smart Watch,Electronics,5,84.43,0.15,Bank Transfer,Central,Hetauda,Completed
+ORD00967,2024-07-28,CUST0168,Jacket,Clothing,4,79.97,0.15,Cash,South,Rajbiraj,Completed
+ORD00968,2024-05-08,CUST0625,Business Studies,Books,1,19.52,0.2,Cash,North,Kathmandu,Completed
+ORD00969,2024-07-26,CUST0610,Blender,Home & Kitchen,1,35.54,0.15,Digital Wallet,Central,Bharatpur,Completed
+ORD00970,2024-08-03,CUST0195,Wireless Mouse,Electronics,2,19.36,0.05,Credit Card,Central,Gorkha,Pending
+ORD00971,2024-09-13,CUST0303,Business Studies,Books,1,20.2,0.05,Credit Card,South,Rajbiraj,Completed
+ORD00972,2024-07-19,CUST0449,Sneakers,Clothing,2,61.12,0.15,Credit Card,Central,Bharatpur,Completed
+ORD00973,2024-08-25,CUST0169,Python Basics,Books,5,25.97,0.15,Digital Wallet,West,Dhangadhi,Completed
+ORD00974,2024-08-02,CUST0700,Keyboard,Electronics,3,31.17,0.2,Credit Card,West,Pokhara,Completed
+ORD00975,2024-08-26,CUST0134,Bedsheet Set,Home & Kitchen,1,29.31,0.1,Digital Wallet,West,Butwal,Completed
+ORD00976,2024-08-13,CUST0171,Novel,Books,3,11.77,0.0,Credit Card,South,Rajbiraj,Completed
+ORD00977,2024-04-25,CUST0351,Headphones,Electronics,2,40.92,0.15,Digital Wallet,Central,Bharatpur,Cancelled
+ORD00978,2024-03-31,CUST0332,Blender,Home & Kitchen,5,37.36,0.15,Bank Transfer,South,Lahan,Completed
+ORD00979,2024-10-15,CUST0036,Data Analysis Guide,Books,1,38.82,0.1,Cash,North,Lalitpur,Completed
+ORD00980,2024-05-05,CUST0638,Smart Watch,Electronics,4,89.56,0.15,Debit Card,South,Birgunj,Completed
+ORD00981,2024-07-19,CUST0169,Smart Watch,Electronics,3,82.22,0.1,Cash,East,Birtamod,Completed
+ORD00982,2024-03-13,CUST0073,Blender,Home & Kitchen,1,39.95,0.15,Digital Wallet,West,Nepalgunj,Completed
+ORD00983,2024-06-06,CUST0364,Sneakers,Clothing,4,66.72,0.0,Digital Wallet,South,Lahan,Completed
+ORD00984,2024-07-12,CUST0650,Keyboard,Electronics,3,35.19,0.15,Digital Wallet,East,Itahari,Completed
+ORD00985,2024-08-17,CUST0002,Jeans,Clothing,4,43.08,0.0,Cash,Central,Dhading,Pending
+ORD00986,2024-07-11,CUST0342,Coffee Maker,Home & Kitchen,4,54.05,0.0,Digital Wallet,East,Dharan,Completed
+ORD00987,2024-05-12,CUST0638,Keyboard,Electronics,4,32.89,0.0,Debit Card,South,Rajbiraj,Cancelled
+ORD00988,2024-12-18,CUST0626,Jacket,Clothing,3,80.96,0.05,Debit Card,South,Lahan,Completed
+ORD00989,2024-07-06,CUST0120,Novel,Books,1,13.07,0.0,Bank Transfer,Central,Dhading,Pending
+ORD00990,2024-10-22,CUST0435,Jacket,Clothing,1,81.01,0.2,Cash,South,Rajbiraj,Completed
+ORD00991,2024-09-26,CUST0586,Python Basics,Books,3,24.0,0.1,Bank Transfer,North,Kathmandu,Completed
+ORD00992,2024-07-23,CUST0471,Jacket,Clothing,2,69.46,0.15,Digital Wallet,South,Birgunj,Completed
+ORD00993,2024-11-20,CUST0461,Business Studies,Books,4,20.5,0.0,Cash,West,Butwal,Pending
+ORD00994,2024-02-16,CUST0542,Blender,Home & Kitchen,3,35.51,0.0,Cash,North,Lalitpur,Completed
+ORD00995,2024-12-03,CUST0318,Headphones,Electronics,5,41.1,0.1,Digital Wallet,Central,Bharatpur,Completed
+ORD00996,2024-11-07,CUST0047,Novel,Books,1,12.12,0.1,Credit Card,East,Biratnagar,Completed
+ORD00997,2024-07-03,CUST0448,Jacket,Clothing,2,78.31,0.05,Cash,West,Dhangadhi,Completed
+ORD00998,2024-09-25,CUST0440,Keyboard,Electronics,4,34.81,0.15,Digital Wallet,East,Birtamod,Completed
+ORD00999,2024-07-09,CUST0597,Headphones,Electronics,1,48.25,0.15,Credit Card,North,Bhaktapur,Completed
+ORD01000,2024-04-08,CUST0647,Blender,Home & Kitchen,2,41.37,0.1,Credit Card,South,Birgunj,Completed
+ORD01001,2024-10-19,CUST0237,Keyboard,Electronics,4,34.15,0.2,Credit Card,East,Birtamod,Completed
+ORD01002,2024-03-31,CUST0670,Smart Watch,Electronics,3,93.87,0.1,Cash,North,Lalitpur,Completed
+ORD01003,2024-04-25,CUST0007,Keyboard,Electronics,4,28.87,0.1,Debit Card,North,Lalitpur,Returned
+ORD01004,2024-07-09,CUST0678,Jacket,Clothing,3,77.83,0.05,Cash,South,Rajbiraj,Completed
+ORD01005,2024-11-02,CUST0097,T-Shirt,Clothing,5,13.9,0.0,Credit Card,West,Dhangadhi,Completed
+ORD01006,2024-05-20,CUST0453,Sneakers,Clothing,5,54.77,0.0,Debit Card,East,Itahari,Completed
+ORD01007,2024-06-29,CUST0479,Wireless Mouse,Electronics,5,17.29,0.1,Credit Card,East,Biratnagar,Completed
+ORD01008,2024-01-16,CUST0444,Smart Watch,Electronics,1,96.22,0.1,Bank Transfer,North,Kathmandu,Completed
+ORD01009,2024-02-12,CUST0694,Blender,Home & Kitchen,3,40.42,0.0,Cash,North,Bidur,Completed
+ORD01010,2024-01-21,CUST0387,Sneakers,Clothing,1,66.52,0.1,Credit Card,Central,Bharatpur,Completed
+ORD01011,2024-01-27,CUST0093,Cookware Set,Home & Kitchen,2,105.96,0.0,Cash,North,Bhaktapur,Cancelled
+ORD01012,2024-11-13,CUST0426,Smart Watch,Electronics,2,97.59,0.0,Bank Transfer,East,Dharan,Completed
+ORD01013,2024-11-04,CUST0204,Smart Watch,Electronics,4,82.7,0.15,Bank Transfer,South,Birgunj,Completed
+ORD01014,2024-10-27,CUST0429,Keyboard,Electronics,3,34.98,0.05,Bank Transfer,East,Birtamod,Completed
+ORD01015,2024-01-21,CUST0267,Sneakers,Clothing,5,65.07,0.0,Cash,West,Nepalgunj,Completed
+ORD01016,2024-01-29,CUST0030,T-Shirt,Clothing,2,16.37,0.05,Debit Card,South,Birgunj,Completed
+ORD01017,2024-04-12,CUST0447,Coffee Maker,Home & Kitchen,4,51.34,0.05,Debit Card,West,Butwal,Completed
+ORD01018,2024-07-25,CUST0063,Jacket,Clothing,4,69.43,0.1,Debit Card,North,Kathmandu,Completed
+ORD01019,2024-05-02,CUST0230,Sneakers,Clothing,5,66.19,0.2,Bank Transfer,North,Bhaktapur,Completed
+ORD01020,2024-06-27,CUST0434,Cookware Set,Home & Kitchen,2,89.13,0.1,Credit Card,Central,Gorkha,Completed
+ORD01021,2024-03-04,CUST0617,Keyboard,Electronics,4,31.4,0.1,Bank Transfer,West,Pokhara,Completed
+ORD01022,2024-09-24,CUST0220,Jacket,Clothing,1,75.02,0.05,Bank Transfer,Central,Bharatpur,Completed
+ORD01023,2024-04-24,CUST0209,Jacket,Clothing,3,69.55,0.1,Bank Transfer,South,Lahan,Completed
+ORD01024,2024-01-25,CUST0211,Sneakers,Clothing,3,54.27,,Digital Wallet,South,Janakpur,Completed
+ORD01025,2024-09-28,CUST0403,Smart Watch,Electronics,5,99.56,0.0,Bank Transfer,East,Birtamod,Completed
+ORD01026,2024-11-26,CUST0136,Coffee Maker,Home & Kitchen,4,60.11,0.15,Credit Card,East,Birtamod,Completed
+ORD01027,2024-01-06,CUST0369,Business Studies,Books,5,22.01,0.05,Bank Transfer,South,Lahan,Cancelled
+ORD01028,2024-06-08,CUST0561,Headphones,Electronics,5,43.32,0.05,Cash,North,Kathmandu,Completed
+ORD01029,2024-10-29,CUST0057,Cookware Set,Home & Kitchen,3,90.1,0.0,Bank Transfer,West,Nepalgunj,Completed
+ORD01030,2024-09-15,CUST0676,Bedsheet Set,Home & Kitchen,4,27.82,0.15,Credit Card,Central,Dhading,Returned
+ORD01031,2024-11-09,CUST0373,Smart Watch,Electronics,1,88.98,0.0,Bank Transfer,West,Pokhara,Returned
+ORD01032,2024-05-31,CUST0440,Blender,Home & Kitchen,3,34.25,0.05,Cash,North,Bidur,Completed
+ORD01033,2024-05-16,CUST0433,Bedsheet Set,Home & Kitchen,1,30.0,0.15,Credit Card,South,Rajbiraj,Completed
+ORD01034,2024-09-16,CUST0662,Python Basics,Books,4,26.86,0.05,Cash,Central,Hetauda,Completed
+ORD01035,2024-02-26,CUST0466,Novel,Books,5,12.2,0.15,Credit Card,Central,Hetauda,Returned
+ORD01036,2024-03-28,CUST0619,Wireless Mouse,Electronics,4,18.23,0.0,Credit Card,South,Lahan,Completed
+ORD01037,2024-08-07,CUST0201,Jeans,Clothing,5,41.43,0.1,Cash,East,Birtamod,Completed
+ORD01038,2024-09-01,CUST0153,Sneakers,Clothing,2,55.27,0.2,Bank Transfer,East,Birtamod,Completed
+ORD01039,2024-02-13,CUST0451,Smart Watch,Electronics,5,85.31,0.05,Credit Card,South,Lahan,Returned
+ORD01040,2024-07-05,CUST0108,Jeans,Clothing,3,42.44,0.1,Debit Card,North,Bhaktapur,Completed
+ORD01041,2024-07-02,CUST0078,Data Analysis Guide,Books,4,34.83,0.05,Debit Card,East,Itahari,Completed
+ORD01042,2024-12-16,CUST0149,Wireless Mouse,Electronics,4,18.87,0.1,Cash,South,Lahan,Pending
+ORD01043,2024-01-29,CUST0190,Sneakers,Clothing,4,65.21,0.15,Credit Card,Central,Dhading,Completed
+ORD01044,2024-12-30,CUST0068,Python Basics,Books,2,22.79,0.1,Digital Wallet,East,Biratnagar,Completed
+ORD01045,2024-06-13,CUST0511,T-Shirt,Clothing,4,13.59,0.15,Cash,Central,Hetauda,Completed
+ORD01046,2024-10-09,CUST0409,Jeans,Clothing,4,38.15,0.1,Bank Transfer,West,Pokhara,Completed
+ORD01047,2024-06-04,CUST0141,Python Basics,Books,5,22.31,0.1,Debit Card,West,Dhangadhi,Completed
+ORD01048,2024-04-23,CUST0198,T-Shirt,Clothing,3,15.38,0.0,Cash,South,Lahan,Completed
+ORD01049,2024-10-09,CUST0651,Keyboard,Electronics,3,34.49,0.1,Credit Card,West,Pokhara,Completed
+ORD01050,2024-09-08,CUST0640,Keyboard,Electronics,3,35.04,0.15,Bank Transfer,East,Biratnagar,Completed
+ORD01051,2024-02-22,CUST0087,Data Analysis Guide,Books,1,36.39,0.1,Bank Transfer,Central,Bharatpur,Completed
+ORD01052,2024-09-15,CUST0430,Smart Watch,Electronics,1,87.99,0.0,Debit Card,West,Pokhara,Cancelled
+ORD01053,2024-10-02,CUST0227,Jacket,Clothing,1,70.05,0.05,Cash,East,Itahari,Completed
+ORD01054,2024-05-21,CUST0252,Wireless Mouse,Electronics,4,18.28,0.1,Bank Transfer,South,Birgunj,Returned
+ORD01055,2024-12-04,CUST0420,Jacket,Clothing,3,72.98,0.15,Debit Card,West,Butwal,Completed
+ORD01056,2024-08-22,CUST0690,Business Studies,Books,5,21.83,0.0,Debit Card,South,Janakpur,Completed
+ORD01057,2024-05-02,CUST0408,Sneakers,Clothing,4,60.42,0.0,Debit Card,East,Itahari,Pending
+ORD01058,2024-01-04,CUST0668,Python Basics,Books,1,22.79,0.05,Digital Wallet,North,Bidur,Pending
+ORD01059,2024-09-04,CUST0575,Wireless Mouse,Electronics,1,17.83,0.0,Debit Card,North,Bhaktapur,Completed
+ORD01060,2024-03-17,CUST0546,Jeans,Clothing,2,39.06,0.2,Credit Card,Central,Dhading,Completed
+ORD01061,2024-10-03,CUST0554,Data Analysis Guide,Books,5,38.57,0.05,Credit Card,North,Bidur,Completed
+ORD01062,2024-07-11,CUST0555,Sneakers,Clothing,1,54.66,0.05,Bank Transfer,Central,Dhading,Completed
+ORD01063,2024-06-19,CUST0179,Keyboard,Electronics,1,28.89,0.0,Bank Transfer,West,Nepalgunj,Completed
+ORD01064,2024-02-29,CUST0685,Business Studies,Books,1,18.81,0.05,Bank Transfer,North,Kathmandu,Completed
+ORD01065,2024-09-17,CUST0643,Jacket,Clothing,3,80.88,0.2,Debit Card,Central,Bharatpur,Completed
+ORD01066,2024-03-01,CUST0421,Sneakers,Clothing,5,60.91,0.05,Cash,East,Dharan,Pending
+ORD01067,2024-06-01,CUST0498,Data Analysis Guide,Books,4,36.32,0.0,Cash,Central,Gorkha,Completed
+ORD01068,2024-11-02,CUST0617,Wireless Mouse,Electronics,3,18.11,0.0,Cash,South,Rajbiraj,Pending
+ORD01069,2024-12-28,CUST0107,T-Shirt,Clothing,1,13.73,0.2,Credit Card,South,Lahan,Completed
+ORD01070,2024-12-16,CUST0046,Headphones,Electronics,2,48.98,0.2,Cash,West,Butwal,Returned
+ORD01071,2024-07-22,CUST0697,Jacket,Clothing,3,70.67,0.0,Credit Card,Central,Dhading,Completed
+ORD01072,2024-03-14,CUST0388,Headphones,Electronics,2,40.83,0.1,Debit Card,Central,Gorkha,Completed
+ORD01073,2024-11-03,CUST0506,Blender,Home & Kitchen,4,38.99,0.0,Debit Card,West,Dhangadhi,Completed
+ORD01074,2024-10-20,CUST0352,Headphones,Electronics,5,41.32,0.1,Digital Wallet,North,Bhaktapur,Completed
+ORD01075,2024-12-28,CUST0363,Cookware Set,Home & Kitchen,2,87.5,0.0,Bank Transfer,East,Itahari,Completed
+ORD01076,2024-08-26,CUST0027,Smart Watch,Electronics,2,95.77,0.15,Digital Wallet,West,Butwal,Completed
+ORD01077,2024-02-21,CUST0203,T-Shirt,Clothing,1,15.12,0.15,Cash,East,Dharan,Completed
+ORD01078,2024-07-03,CUST0061,T-Shirt,Clothing,4,14.3,0.0,Cash,North,Lalitpur,Completed
+ORD01079,2024-06-13,CUST0303,Coffee Maker,Home & Kitchen,3,53.72,0.05,Cash,North,Lalitpur,Pending
+ORD01080,2024-11-04,CUST0016,Sneakers,Clothing,2,63.63,0.0,Credit Card,North,Bhaktapur,Pending
+ORD01081,2024-05-23,CUST0562,Jeans,Clothing,2,38.41,0.0,Bank Transfer,South,Birgunj,Completed
+ORD01082,2024-04-30,CUST0206,Novel,Books,1,11.11,0.0,Bank Transfer,Central,Hetauda,Completed
+ORD01083,2024-01-30,CUST0519,Jacket,Clothing,3,77.67,0.0,Debit Card,East,Biratnagar,Completed
+ORD01084,2024-11-01,CUST0038,Keyboard,Electronics,4,33.07,0.2,Credit Card,West,Dhangadhi,Completed
+ORD01085,2024-10-03,CUST0024,Data Analysis Guide,Books,2,38.99,0.0,Credit Card,West,Butwal,Completed
+ORD01086,2024-01-16,CUST0297,Jeans,Clothing,1,41.26,0.15,Digital Wallet,Central,Gorkha,Completed
+ORD01087,2024-06-07,CUST0552,Wireless Mouse,Electronics,3,16.91,0.0,Credit Card,East,Birtamod,Completed
+ORD01088,2024-06-24,CUST0569,Jacket,Clothing,4,76.37,0.05,Credit Card,East,Biratnagar,Completed
+ORD01089,2024-06-20,CUST0382,Headphones,Electronics,2,46.82,0.05,Digital Wallet,East,Birtamod,Pending
+ORD01090,2024-12-02,CUST0430,Headphones,Electronics,2,41.88,0.15,Credit Card,South,Lahan,Completed
+ORD01091,2024-02-25,CUST0483,Coffee Maker,Home & Kitchen,1,56.19,0.0,Credit Card,North,Bhaktapur,Completed
+ORD01092,2024-04-22,CUST0472,Smart Watch,Electronics,4,83.97,0.0,Credit Card,Central,Bharatpur,Completed
+ORD01093,2024-03-07,CUST0519,Cookware Set,Home & Kitchen,5,103.15,0.1,Digital Wallet,West,Nepalgunj,Completed
+ORD01094,2024-03-30,CUST0023,Data Analysis Guide,Books,4,37.93,0.1,Debit Card,West,Pokhara,Completed
+ORD01095,2024-11-27,CUST0301,Bedsheet Set,Home & Kitchen,3,27.85,0.1,Debit Card,North,Lalitpur,Completed
+ORD01096,2024-12-10,CUST0588,Cookware Set,Home & Kitchen,4,105.7,0.0,Digital Wallet,East,Birtamod,Completed
+ORD01097,2024-01-17,CUST0308,Bedsheet Set,Home & Kitchen,2,31.24,0.0,Credit Card,Central,Bharatpur,Pending
+ORD01098,2024-08-19,CUST0103,Business Studies,Books,1,18.57,0.15,Cash,Central,Gorkha,Completed
+ORD01099,2024-03-26,CUST0466,Jeans,Clothing,2,41.2,0.1,Cash,East,Birtamod,Pending
+ORD01100,2024-03-11,CUST0212,Keyboard,Electronics,4,33.03,0.1,Digital Wallet,Central,Gorkha,Completed
+ORD01101,2024-04-16,CUST0358,Jacket,Clothing,4,68.9,0.0,Digital Wallet,North,Lalitpur,Completed
+ORD01102,2024-03-12,CUST0362,Jacket,Clothing,5,73.81,0.0,Digital Wallet,West,Dhangadhi,Completed
+ORD01103,2024-06-28,CUST0488,Keyboard,Electronics,5,30.64,0.15,Debit Card,Central,Dhading,Completed
+ORD01104,2024-12-30,CUST0651,Bedsheet Set,Home & Kitchen,2,31.06,0.1,Credit Card,North,Bhaktapur,Completed
+ORD01105,2024-08-02,CUST0486,Wireless Mouse,Electronics,1,18.33,0.0,Cash,West,Pokhara,Completed
+ORD01106,2024-09-21,CUST0699,Novel,Books,2,12.81,0.15,Credit Card,Central,Bharatpur,Pending
+ORD01107,2024-06-29,CUST0014,Smart Watch,Electronics,5,87.67,0.1,Cash,South,Birgunj,Completed
+ORD01108,2024-01-06,CUST0548,Wireless Mouse,Electronics,5,17.19,0.0,Digital Wallet,East,Biratnagar,Cancelled
+ORD01109,2024-01-31,CUST0292,Headphones,Electronics,1,49.05,0.05,Bank Transfer,South,Birgunj,Completed
+ORD01110,2024-04-08,CUST0511,Smart Watch,Electronics,1,80.11,0.1,Digital Wallet,South,Janakpur,Completed
+ORD01111,2024-03-30,CUST0060,Headphones,Electronics,3,41.05,0.05,Bank Transfer,West,Nepalgunj,Completed
+ORD01112,2024-11-03,CUST0370,Smart Watch,Electronics,4,87.23,0.1,Cash,North,Lalitpur,Completed
+ORD01113,2024-11-04,CUST0021,Smart Watch,Electronics,5,93.55,0.1,Cash,Central,Gorkha,Completed
+ORD01114,2024-11-08,CUST0466,Smart Watch,Electronics,4,86.79,0.0,Debit Card,East,Dharan,Cancelled
+ORD01115,2024-08-21,CUST0152,T-Shirt,Clothing,2,13.72,0.15,Digital Wallet,South,Lahan,Cancelled
+ORD01116,2024-08-25,CUST0102,Jeans,Clothing,1,40.74,0.05,Bank Transfer,Central,Gorkha,Completed
+ORD01117,2024-05-28,CUST0056,Jacket,Clothing,4,71.54,0.05,Debit Card,Central,Hetauda,Completed
+ORD01118,2024-09-02,CUST0189,Sneakers,Clothing,3,54.07,0.1,Credit Card,West,Butwal,Completed
+ORD01119,2024-10-17,CUST0672,Wireless Mouse,Electronics,5,18.83,0.1,Credit Card,West,Nepalgunj,Completed
+ORD01120,2024-10-06,CUST0690,Headphones,Electronics,3,41.65,0.05,Digital Wallet,Central,Gorkha,Completed
+ORD01121,2024-08-12,CUST0057,Wireless Mouse,Electronics,3,17.82,0.1,Digital Wallet,North,Kathmandu,Completed
+ORD01122,2024-01-22,CUST0686,Cookware Set,Home & Kitchen,2,98.9,0.15,Credit Card,North,Bidur,Pending
+ORD01123,2024-09-22,CUST0412,Novel,Books,1,12.71,0.15,Credit Card,North,Kathmandu,Completed
+ORD01124,2024-05-14,CUST0227,Python Basics,Books,5,22.99,0.15,Digital Wallet,North,Bidur,Completed
+ORD01125,2024-09-29,CUST0660,T-Shirt,Clothing,5,14.59,0.0,Debit Card,South,Lahan,Completed
+ORD01126,2024-07-16,CUST0169,Jeans,Clothing,1,40.08,0.05,Cash,North,Lalitpur,Cancelled
+ORD01127,2024-11-18,CUST0128,Sneakers,Clothing,4,66.63,0.1,Debit Card,West,Pokhara,Completed
+ORD01128,2024-05-03,CUST0161,Blender,Home & Kitchen,2,35.79,0.0,Digital Wallet,North,Bidur,Completed
+ORD01129,2024-12-06,CUST0103,Blender,Home & Kitchen,3,35.73,0.1,Digital Wallet,South,Lahan,Completed
+ORD01130,2024-11-05,CUST0340,Data Analysis Guide,Books,5,34.93,0.0,Credit Card,Central,Dhading,Pending
+ORD01131,2024-05-01,CUST0099,Business Studies,Books,5,18.83,0.0,Credit Card,North,Bidur,Completed
+ORD01132,2024-06-25,CUST0157,Jeans,Clothing,1,39.25,0.0,Cash,South,Janakpur,Completed
+ORD01133,2024-07-13,CUST0260,Coffee Maker,Home & Kitchen,2,50.66,0.0,Digital Wallet,North,Bhaktapur,Completed
+ORD01134,2024-10-08,CUST0454,Cookware Set,Home & Kitchen,5,98.88,0.0,Credit Card,South,Birgunj,Completed
+ORD01135,2024-09-09,CUST0601,Jeans,Clothing,5,43.46,0.1,Credit Card,West,Dhangadhi,Completed
+ORD01136,2024-11-07,CUST0053,Data Analysis Guide,Books,1,36.51,0.1,Digital Wallet,North,Kathmandu,Completed
+ORD01137,2024-05-15,CUST0442,Keyboard,Electronics,5,34.24,0.0,Cash,East,Biratnagar,Returned
+ORD01138,2024-07-03,CUST0073,Business Studies,Books,3,19.44,0.0,Credit Card,West,Nepalgunj,Completed
+ORD01139,2024-06-06,CUST0694,Coffee Maker,Home & Kitchen,3,60.61,0.15,Digital Wallet,South,Lahan,Completed
+ORD01140,2024-11-28,CUST0194,Wireless Mouse,Electronics,1,19.63,0.0,Credit Card,East,Itahari,Completed
+ORD01141,2024-04-21,CUST0600,Coffee Maker,Home & Kitchen,4,59.24,0.05,Debit Card,West,Butwal,Completed
+ORD01142,2024-08-02,CUST0545,Smart Watch,Electronics,4,94.22,0.05,Digital Wallet,South,Birgunj,Completed
+ORD01143,2024-02-13,CUST0228,Bedsheet Set,Home & Kitchen,4,27.41,0.1,Debit Card,Central,Dhading,Completed
+ORD01144,2024-11-07,CUST0227,Cookware Set,Home & Kitchen,4,91.42,0.15,Credit Card,North,Bidur,Completed
+ORD01145,2024-05-20,CUST0222,Bedsheet Set,Home & Kitchen,5,27.8,0.1,Bank Transfer,North,Bidur,Cancelled
+ORD01146,2024-05-04,CUST0330,Data Analysis Guide,Books,5,32.25,0.2,Debit Card,North,Lalitpur,Pending
+ORD01147,2024-08-01,CUST0310,Keyboard,Electronics,4,31.98,0.15,Cash,South,Rajbiraj,Completed
+ORD01148,2024-07-01,CUST0460,Keyboard,Electronics,5,29.1,0.0,Bank Transfer,North,Lalitpur,Completed
+ORD01149,2024-11-06,CUST0326,Jeans,Clothing,4,37.84,0.0,Bank Transfer,East,Birtamod,Cancelled
+ORD01150,2024-07-13,CUST0552,Smart Watch,Electronics,4,98.34,0.0,Bank Transfer,North,Bidur,Completed
+ORD01151,2024-07-08,CUST0327,Sneakers,Clothing,3,63.1,0.05,Debit Card,West,Pokhara,Completed
+ORD01152,2024-02-08,CUST0215,Smart Watch,Electronics,4,91.1,0.1,Bank Transfer,South,Rajbiraj,Completed
+ORD01153,2024-01-09,CUST0229,Sneakers,Clothing,1,58.5,0.0,Credit Card,East,Itahari,Pending
+ORD01154,2024-05-25,CUST0512,Jeans,Clothing,3,43.07,0.0,Debit Card,South,Rajbiraj,Completed
+ORD01155,2024-12-31,CUST0099,Python Basics,Books,3,26.31,0.05,Credit Card,East,Itahari,Completed
+ORD01156,2024-12-01,CUST0201,Headphones,Electronics,5,46.96,0.1,Cash,Central,Hetauda,Completed
+ORD01157,2024-08-18,CUST0219,Business Studies,Books,1,20.65,0.1,Bank Transfer,South,Rajbiraj,Completed
+ORD01158,2024-08-18,CUST0452,Sneakers,Clothing,4,60.07,0.2,Digital Wallet,East,Biratnagar,Completed
+ORD01159,2024-05-23,CUST0091,Jeans,Clothing,1,40.99,0.0,Bank Transfer,Central,Dhading,Completed
+ORD01160,2024-03-05,CUST0316,Jeans,Clothing,5,44.25,0.05,Credit Card,North,Kathmandu,Completed
+ORD01161,2024-01-04,CUST0473,Jeans,Clothing,5,46.86,0.2,Digital Wallet,South,Rajbiraj,Returned
+ORD01162,2024-05-04,CUST0649,Smart Watch,Electronics,2,88.42,0.1,Digital Wallet,East,Dharan,Completed
+ORD01163,2024-04-25,CUST0307,T-Shirt,Clothing,5,14.79,0.1,Cash,East,Biratnagar,Pending
+ORD01164,2024-03-11,CUST0688,Headphones,Electronics,3,44.74,0.05,Credit Card,Central,Hetauda,Completed
+ORD01165,2024-04-04,CUST0426,T-Shirt,Clothing,5,14.9,0.0,Credit Card,North,Lalitpur,Completed
+ORD01166,2024-08-10,CUST0542,Sneakers,Clothing,4,67.08,0.15,Bank Transfer,South,Rajbiraj,Completed
+ORD01167,2024-12-05,CUST0171,Jeans,Clothing,1,44.33,0.1,Debit Card,Central,Dhading,Completed
+ORD01168,2024-09-09,CUST0641,Coffee Maker,Home & Kitchen,2,53.85,0.1,Digital Wallet,North,Bhaktapur,Completed
+ORD01169,2024-06-13,CUST0182,Headphones,Electronics,3,44.18,0.05,Bank Transfer,West,Nepalgunj,Completed
+ORD01170,2024-06-02,CUST0096,Python Basics,Books,2,23.87,0.05,Cash,Central,Bharatpur,Returned
+ORD01171,2024-04-22,CUST0056,Blender,Home & Kitchen,1,34.51,0.0,Debit Card,East,Birtamod,Completed
+ORD01172,2024-02-22,CUST0459,Novel,Books,5,12.19,0.1,,North,Lalitpur,Cancelled
+ORD01173,2024-08-07,CUST0440,Business Studies,Books,5,21.57,0.05,Debit Card,Central,Dhading,Completed
+ORD01174,2024-07-26,CUST0139,Smart Watch,Electronics,3,93.03,0.0,Credit Card,West,Butwal,Completed
+ORD01175,2024-01-03,CUST0616,Jacket,Clothing,2,70.77,0.05,Bank Transfer,West,Butwal,Completed
+ORD01176,2024-06-01,CUST0194,Smart Watch,Electronics,1,94.35,0.15,Debit Card,North,Lalitpur,Completed
+ORD01177,2024-04-11,CUST0427,Blender,Home & Kitchen,5,40.21,0.05,Digital Wallet,East,Itahari,Completed
+ORD01178,2024-03-03,CUST0366,Cookware Set,Home & Kitchen,2,90.99,0.05,Digital Wallet,East,Itahari,Completed
+ORD01179,2024-09-14,CUST0415,Wireless Mouse,Electronics,1,19.19,0.1,Cash,West,Dhangadhi,Completed
+ORD01180,2024-07-11,CUST0520,Data Analysis Guide,Books,2,36.2,0.15,Cash,Central,Hetauda,Completed
+ORD01181,2024-08-19,CUST0650,Keyboard,Electronics,3,34.71,0.1,Credit Card,West,Pokhara,Completed
+ORD01182,2024-09-18,CUST0506,Jeans,Clothing,4,39.06,0.15,Cash,South,Rajbiraj,Returned
+ORD01183,2024-12-25,CUST0636,Blender,Home & Kitchen,2,35.83,0.0,Digital Wallet,North,Bidur,Completed
+ORD01184,2024-10-20,CUST0609,Wireless Mouse,Electronics,5,18.63,0.15,Credit Card,South,Janakpur,Completed
+ORD01185,2024-08-15,CUST0252,Coffee Maker,Home & Kitchen,4,50.03,0.15,Debit Card,West,Dhangadhi,Completed
+ORD01186,2024-11-17,CUST0392,Bedsheet Set,Home & Kitchen,5,27.76,0.05,Digital Wallet,Central,Bharatpur,Completed
+ORD01187,2024-06-23,CUST0139,Smart Watch,Electronics,2,95.53,0.1,Bank Transfer,West,Dhangadhi,Pending
+ORD01188,2024-12-26,CUST0649,T-Shirt,Clothing,4,13.99,0.0,Debit Card,South,Rajbiraj,Pending
+ORD01189,2024-10-05,CUST0677,Headphones,Electronics,2,45.05,0.05,Bank Transfer,Central,Gorkha,Completed
+ORD01190,2024-08-26,CUST0622,Cookware Set,Home & Kitchen,4,106.19,0.0,Credit Card,North,Kathmandu,Completed
+ORD01191,2024-11-26,CUST0520,Smart Watch,Electronics,4,90.01,0.0,Cash,South,Rajbiraj,Pending
+ORD01192,2024-07-07,CUST0595,Python Basics,Books,2,24.23,0.2,Bank Transfer,East,Biratnagar,Completed
+ORD01193,2024-09-20,CUST0556,Business Studies,Books,5,20.46,0.0,Cash,North,Lalitpur,Completed
+ORD01194,2024-04-14,CUST0161,Wireless Mouse,Electronics,5,17.41,0.1,Cash,West,Nepalgunj,Completed
+ORD01195,2024-12-18,CUST0185,T-Shirt,Clothing,5,13.99,0.0,Credit Card,Central,Hetauda,Completed
+ORD01196,2024-08-16,CUST0373,Coffee Maker,Home & Kitchen,2,57.7,0.05,Cash,Central,Bharatpur,Completed
+ORD01197,2024-10-13,CUST0295,Bedsheet Set,Home & Kitchen,4,27.64,0.05,Cash,South,Rajbiraj,Completed
+ORD01198,2024-06-17,CUST0516,T-Shirt,Clothing,1,14.46,0.0,Bank Transfer,Central,Hetauda,Cancelled
+ORD01199,2024-11-13,CUST0516,Headphones,Electronics,1,40.81,0.1,Debit Card,Central,Bharatpur,Completed
+ORD01200,2024-01-28,CUST0684,Wireless Mouse,Electronics,5,20.09,0.2,Debit Card,South,Janakpur,Cancelled
+ORD01201,2024-02-11,CUST0552,Data Analysis Guide,Books,1,31.75,0.05,Digital Wallet,North,Bhaktapur,Completed
+ORD01202,2024-07-04,CUST0009,Jacket,Clothing,5,79.87,0.2,Bank Transfer,West,Pokhara,Completed
+ORD01203,2024-09-25,CUST0239,Data Analysis Guide,Books,3,34.44,0.1,Debit Card,Central,Bharatpur,Completed
+ORD01204,2024-10-23,CUST0229,Jeans,Clothing,2,43.33,0.1,Digital Wallet,East,Itahari,Completed
+ORD01205,2024-06-10,CUST0444,Business Studies,Books,1,19.09,0.0,Bank Transfer,East,Biratnagar,Pending
+ORD01206,2024-08-25,CUST0240,Keyboard,Electronics,4,29.89,0.0,Digital Wallet,Central,Hetauda,Completed
+ORD01207,2024-07-21,CUST0685,Wireless Mouse,Electronics,4,18.82,0.15,Cash,East,Birtamod,Cancelled
+ORD01208,2024-12-17,CUST0202,Novel,Books,3,12.64,0.1,Debit Card,East,Birtamod,Completed
+ORD01209,2024-08-27,CUST0307,Novel,Books,5,11.32,0.05,Debit Card,North,Kathmandu,Completed
+ORD01210,2024-06-01,CUST0573,Jacket,Clothing,2,74.7,0.15,Credit Card,North,Bidur,Completed
+ORD01211,2024-12-20,CUST0258,Jacket,Clothing,3,74.84,0.0,Credit Card,East,Dharan,Completed
+ORD01212,2024-02-09,CUST0032,Jacket,Clothing,2,71.06,0.1,Cash,West,Pokhara,Completed
+ORD01213,2024-12-26,CUST0233,Jeans,Clothing,3,43.02,0.0,Credit Card,West,Dhangadhi,Completed
+ORD01214,2024-02-26,CUST0252,Headphones,Electronics,1,41.94,0.15,Credit Card,West,Butwal,Completed
+ORD01215,2024-04-15,CUST0429,Data Analysis Guide,Books,3,35.43,0.0,Digital Wallet,East,Dharan,Completed
+ORD01216,2024-10-27,CUST0499,Wireless Mouse,Electronics,3,17.11,0.0,Credit Card,South,Janakpur,Completed
+ORD01217,2024-09-25,CUST0385,Cookware Set,Home & Kitchen,3,95.65,0.1,Credit Card,North,Bidur,Completed
+ORD01218,2024-12-21,CUST0285,Headphones,Electronics,3,43.58,0.0,Cash,Central,Bharatpur,Completed
+ORD01219,2024-10-01,CUST0352,Headphones,Electronics,4,44.98,0.15,Bank Transfer,East,Itahari,Completed
+ORD01220,2024-08-21,CUST0101,Cookware Set,Home & Kitchen,3,94.57,0.1,Digital Wallet,South,Janakpur,Completed
+ORD01221,2024-05-06,CUST0127,Jacket,Clothing,2,82.48,0.0,Credit Card,Central,Dhading,Completed
+ORD01222,2024-01-02,CUST0428,Bedsheet Set,Home & Kitchen,2,28.22,0.0,Credit Card,North,Bidur,Completed
+ORD01223,2024-02-15,CUST0606,Wireless Mouse,Electronics,4,19.98,0.15,Digital Wallet,South,Lahan,Completed
+ORD01224,2024-04-18,CUST0366,Data Analysis Guide,Books,5,33.24,0.1,Digital Wallet,North,Lalitpur,Completed
+ORD01225,2024-01-15,CUST0043,Bedsheet Set,Home & Kitchen,4,27.37,0.15,Debit Card,North,Bhaktapur,Completed
+ORD01226,2024-07-04,CUST0688,Data Analysis Guide,Books,4,32.08,0.0,Bank Transfer,Central,Bharatpur,Completed
+ORD01227,2024-10-11,CUST0227,Wireless Mouse,Electronics,5,18.36,0.15,Bank Transfer,North,Bidur,Completed
+ORD01228,2024-12-18,CUST0524,Sneakers,Clothing,5,62.83,0.05,Digital Wallet,North,Bhaktapur,Completed
+ORD01229,2024-06-28,CUST0629,Jeans,Clothing,3,45.54,0.1,Digital Wallet,Central,Hetauda,Completed
+ORD01230,2024-11-16,CUST0691,Jacket,Clothing,1,76.84,0.05,Digital Wallet,North,Bidur,Completed
+ORD01231,2024-12-26,CUST0082,Headphones,Electronics,4,46.84,0.0,Credit Card,East,Biratnagar,Completed
+ORD01232,2024-11-10,CUST0131,Keyboard,Electronics,4,30.05,0.2,Digital Wallet,South,Birgunj,Completed
+ORD01233,2024-06-19,CUST0452,Sneakers,Clothing,2,54.49,0.2,Bank Transfer,South,Birgunj,Returned
+ORD01234,2024-04-29,CUST0534,Smart Watch,Electronics,5,95.6,0.05,Debit Card,West,Pokhara,Completed
+ORD01235,2024-12-23,CUST0585,T-Shirt,Clothing,5,14.05,0.15,Credit Card,South,Rajbiraj,Completed
+ORD01236,2024-03-29,CUST0387,Keyboard,Electronics,2,29.44,0.0,Debit Card,East,Birtamod,Cancelled
+ORD01237,2024-05-30,CUST0111,Smart Watch,Electronics,3,98.46,0.0,Debit Card,West,Pokhara,Returned
+ORD01238,2024-01-28,CUST0499,Bedsheet Set,Home & Kitchen,1,31.14,0.0,Bank Transfer,Central,Bharatpur,Completed
+ORD01239,2024-10-17,CUST0468,T-Shirt,Clothing,1,15.53,0.05,Cash,South,Birgunj,Cancelled
+ORD01240,2024-08-25,CUST0328,T-Shirt,Clothing,2,14.75,0.0,Digital Wallet,South,Lahan,Completed
+ORD01241,2024-02-01,CUST0447,T-Shirt,Clothing,2,16.25,0.05,Bank Transfer,South,Lahan,Completed
+ORD01242,2024-03-22,CUST0149,Coffee Maker,Home & Kitchen,2,51.98,0.0,Digital Wallet,East,Itahari,Completed
+ORD01243,2024-07-22,CUST0568,Sneakers,Clothing,1,59.67,0.1,Digital Wallet,Central,Hetauda,Completed
+ORD01244,2024-07-16,CUST0033,Cookware Set,Home & Kitchen,3,92.96,0.15,Bank Transfer,West,Nepalgunj,Completed
+ORD01245,2024-10-20,CUST0588,Business Studies,Books,4,22.02,0.1,Digital Wallet,South,Janakpur,Completed
+ORD01246,2024-04-07,CUST0587,Jacket,Clothing,2,82.68,0.0,Debit Card,Central,Hetauda,Completed
+ORD01247,2024-12-04,CUST0482,Novel,Books,3,12.52,0.1,Digital Wallet,West,Dhangadhi,Completed
+ORD01248,2024-06-11,CUST0571,Blender,Home & Kitchen,2,35.13,0.0,Debit Card,South,Janakpur,Completed
+ORD01249,2024-10-28,CUST0640,Headphones,Electronics,4,45.27,0.1,Debit Card,East,Biratnagar,Completed
+ORD01250,2024-03-28,CUST0114,Jacket,Clothing,4,71.55,0.1,Digital Wallet,South,Birgunj,Cancelled
+ORD01251,2024-01-14,CUST0382,Blender,Home & Kitchen,5,41.6,0.05,Debit Card,North,Bhaktapur,Completed
+ORD01252,2024-01-21,CUST0452,Python Basics,Books,1,22.33,0.0,Credit Card,East,Itahari,Completed
+ORD01253,2024-05-16,CUST0660,Jacket,Clothing,5,68.4,0.15,Bank Transfer,South,Janakpur,Completed
+ORD01254,2024-12-14,CUST0517,Smart Watch,Electronics,2,93.89,0.15,Cash,Central,Dhading,Completed
+ORD01255,2024-01-18,CUST0417,T-Shirt,Clothing,1,15.0,0.1,Digital Wallet,East,Dharan,Completed
+ORD01256,2024-05-15,CUST0391,Wireless Mouse,Electronics,4,20.06,0.2,Bank Transfer,Central,Gorkha,Completed
+ORD01257,2024-02-09,CUST0101,Blender,Home & Kitchen,1,34.82,0.15,Digital Wallet,Central,Hetauda,Completed
+ORD01258,2024-12-06,CUST0223,Sneakers,Clothing,1,64.57,0.0,Digital Wallet,North,Bidur,Completed
+ORD01259,2024-09-04,CUST0304,Bedsheet Set,Home & Kitchen,5,25.43,0.1,Digital Wallet,Central,Bharatpur,Completed
+ORD01260,2024-10-06,CUST0617,Business Studies,Books,2,18.12,0.0,Debit Card,West,Dhangadhi,Pending
+ORD01261,2024-09-18,CUST0604,Bedsheet Set,Home & Kitchen,3,28.04,0.05,Bank Transfer,South,Birgunj,Completed
+ORD01262,2024-08-28,CUST0450,Blender,Home & Kitchen,2,36.05,0.0,Digital Wallet,South,Lahan,Completed
+ORD01263,2024-10-10,CUST0075,Bedsheet Set,Home & Kitchen,1,28.86,0.2,Credit Card,North,Bhaktapur,Cancelled
+ORD01264,2024-01-03,CUST0505,Python Basics,Books,1,21.74,0.1,Credit Card,Central,Hetauda,Completed
+ORD01265,2024-11-12,CUST0322,Python Basics,Books,1,21.79,0.0,Bank Transfer,Central,Hetauda,Completed
+ORD01266,2024-09-27,CUST0457,Smart Watch,Electronics,3,94.34,0.05,Bank Transfer,South,Birgunj,Cancelled
+ORD01267,2024-09-27,CUST0304,Jacket,Clothing,3,70.97,0.05,Bank Transfer,North,Kathmandu,Completed
+ORD01268,2024-05-23,CUST0505,Wireless Mouse,Electronics,1,19.32,0.1,Credit Card,Central,Gorkha,Returned
+ORD01269,2024-10-20,CUST0153,Data Analysis Guide,Books,2,37.27,0.15,Bank Transfer,North,Kathmandu,Completed
+ORD01270,2024-05-19,CUST0102,Coffee Maker,Home & Kitchen,2,50.22,0.0,Bank Transfer,South,Lahan,Completed
+ORD01271,2024-01-18,CUST0154,Jacket,Clothing,3,80.2,0.05,Digital Wallet,East,Biratnagar,Completed
+ORD01272,2024-11-28,CUST0646,Smart Watch,Electronics,5,85.36,0.1,Cash,West,Pokhara,Completed
+ORD01273,2024-03-26,CUST0053,Jeans,Clothing,4,41.4,0.05,Cash,Central,Bharatpur,Returned
+ORD01274,2024-02-07,CUST0201,Blender,Home & Kitchen,5,34.92,0.05,Cash,North,Bhaktapur,Completed
+ORD01275,2024-08-15,CUST0240,Wireless Mouse,Electronics,1,20.06,0.0,Credit Card,North,Lalitpur,Returned
+ORD01276,2024-03-26,CUST0586,Headphones,Electronics,2,46.05,0.0,Cash,Central,Bharatpur,Completed
+ORD01277,2024-11-10,CUST0252,Data Analysis Guide,Books,4,35.39,0.05,Debit Card,West,Butwal,Cancelled
+ORD01278,2024-06-11,CUST0626,Coffee Maker,Home & Kitchen,2,61.22,0.15,Debit Card,West,Butwal,Returned
+ORD01279,2024-01-02,CUST0692,Headphones,Electronics,5,43.81,0.0,Credit Card,East,Dharan,Completed
+ORD01280,2024-12-14,CUST0456,Smart Watch,Electronics,3,97.54,0.0,Cash,West,Dhangadhi,Returned
+ORD01281,2024-07-07,CUST0241,Novel,Books,2,12.7,0.1,Credit Card,North,Bhaktapur,Completed
+ORD01282,2024-04-06,CUST0419,Blender,Home & Kitchen,5,41.96,0.15,Bank Transfer,South,Birgunj,Completed
+ORD01283,2024-09-04,CUST0469,Cookware Set,Home & Kitchen,3,104.47,0.05,Bank Transfer,West,Nepalgunj,Completed
+ORD01284,2024-07-13,CUST0077,T-Shirt,Clothing,5,16.77,0.0,Bank Transfer,North,Bhaktapur,Completed
+ORD01285,2024-01-11,CUST0584,Smart Watch,Electronics,3,82.68,0.1,Debit Card,West,Dhangadhi,Completed
+ORD01286,2024-10-05,CUST0306,Headphones,Electronics,1,48.38,0.05,Credit Card,Central,Gorkha,Completed
+ORD01287,2024-05-26,CUST0593,Bedsheet Set,Home & Kitchen,4,30.16,0.1,Cash,North,Kathmandu,Completed
+ORD01288,2024-09-13,CUST0429,Wireless Mouse,Electronics,1,19.27,0.0,Digital Wallet,East,Itahari,Completed
+ORD01289,2024-11-23,CUST0603,Smart Watch,Electronics,4,85.56,0.0,Credit Card,South,Rajbiraj,Completed
+ORD01290,2024-08-11,CUST0058,Blender,Home & Kitchen,3,42.27,0.0,Bank Transfer,West,Pokhara,Completed
+ORD01291,2024-09-02,CUST0030,Novel,Books,4,11.34,0.1,Cash,Central,Hetauda,Completed
+ORD01292,2024-04-03,CUST0079,Coffee Maker,Home & Kitchen,5,55.54,0.05,Bank Transfer,West,Nepalgunj,Cancelled
+ORD01293,2024-03-27,CUST0613,Jacket,Clothing,3,76.1,0.0,Credit Card,Central,Dhading,Returned
+ORD01294,2024-05-31,CUST0696,T-Shirt,Clothing,5,14.03,0.05,Cash,South,Birgunj,Cancelled
+ORD01295,2024-11-08,CUST0700,Sneakers,Clothing,1,63.54,0.1,Cash,East,Itahari,Completed
+ORD01296,2024-07-10,CUST0233,Jeans,Clothing,1,38.62,0.0,Credit Card,South,Lahan,Completed
+ORD01297,2024-05-07,CUST0185,Jacket,Clothing,5,78.94,0.1,Digital Wallet,South,Lahan,Cancelled
+ORD01298,2024-10-12,CUST0245,Sneakers,Clothing,3,65.2,0.1,Bank Transfer,North,Kathmandu,Completed
+ORD01299,2024-11-08,CUST0573,Bedsheet Set,Home & Kitchen,3,27.35,0.05,Cash,East,Dharan,Completed
+ORD01300,2024-11-26,CUST0177,Python Basics,Books,1,25.35,0.2,Debit Card,North,Bidur,Completed
+ORD01301,2024-04-19,CUST0384,Python Basics,Books,2,22.43,0.15,Digital Wallet,South,Rajbiraj,Completed
+ORD01302,2024-09-16,CUST0453,Wireless Mouse,Electronics,4,20.09,0.0,Debit Card,East,Birtamod,Completed
+ORD01303,2024-08-04,CUST0253,Sneakers,Clothing,5,66.57,0.0,Debit Card,West,Pokhara,Completed
+ORD01304,2024-06-13,CUST0332,Smart Watch,Electronics,5,83.09,0.0,Digital Wallet,South,Birgunj,Completed
+ORD01305,2024-05-25,CUST0466,Jeans,Clothing,3,44.19,0.0,Cash,North,Kathmandu,Completed
+ORD01306,2024-02-11,CUST0554,Smart Watch,Electronics,3,90.0,0.05,Debit Card,Central,Bharatpur,Completed
+ORD01307,2024-04-10,CUST0133,Wireless Mouse,Electronics,1,18.81,0.15,Cash,West,Dhangadhi,Completed
+ORD01308,2024-07-20,CUST0359,Bedsheet Set,Home & Kitchen,1,29.55,0.15,Bank Transfer,South,Birgunj,Completed
+ORD01309,2024-11-20,CUST0109,Jeans,Clothing,3,42.32,0.0,Cash,North,Kathmandu,Completed
+ORD01310,2024-11-13,CUST0011,Python Basics,Books,3,24.77,0.05,Credit Card,West,Nepalgunj,Completed
+ORD01311,2024-03-09,CUST0452,Headphones,Electronics,1,42.79,0.0,Bank Transfer,Central,Dhading,Completed
+ORD01312,2024-09-05,CUST0338,Headphones,Electronics,3,44.25,0.05,Digital Wallet,South,Lahan,Completed
+ORD01313,2024-02-01,CUST0182,Jeans,Clothing,4,45.79,0.0,Debit Card,North,Bidur,Completed
+ORD01314,2024-09-04,CUST0039,Wireless Mouse,Electronics,5,17.1,0.15,Bank Transfer,West,Nepalgunj,Returned
+ORD01315,2024-05-05,CUST0663,Headphones,Electronics,5,46.42,0.15,Bank Transfer,Central,Gorkha,Completed
+ORD01316,2024-06-13,CUST0579,Python Basics,Books,2,22.57,0.0,,East,Birtamod,Completed
+ORD01317,2024-09-19,CUST0655,Smart Watch,Electronics,2,96.68,0.1,Debit Card,East,Dharan,Cancelled
+ORD01318,2024-06-04,CUST0080,Headphones,Electronics,5,46.23,0.1,Bank Transfer,East,Dharan,Completed
+ORD01319,2024-10-22,CUST0010,T-Shirt,Clothing,4,14.83,0.15,Bank Transfer,South,Lahan,Completed
+ORD01320,2024-07-14,CUST0152,Jacket,Clothing,2,71.62,0.05,Bank Transfer,East,Itahari,Completed
+ORD01321,2024-12-31,CUST0071,Cookware Set,Home & Kitchen,4,94.63,0.0,Cash,South,Birgunj,Completed
+ORD01322,2024-08-21,CUST0322,Jeans,Clothing,1,46.65,0.1,Debit Card,East,Dharan,Completed
+ORD01323,2024-04-18,CUST0452,Cookware Set,Home & Kitchen,3,96.14,0.0,Debit Card,South,Janakpur,Completed
+ORD01324,2024-10-10,CUST0137,Keyboard,Electronics,2,32.11,0.1,Bank Transfer,South,Lahan,Completed
+ORD01325,2024-05-29,CUST0278,Jacket,Clothing,5,79.81,0.0,Cash,Central,Hetauda,Completed
+ORD01326,2024-07-14,CUST0378,Blender,Home & Kitchen,1,37.37,0.1,Bank Transfer,West,Butwal,Completed
+ORD01327,2024-02-20,CUST0223,Python Basics,Books,5,23.86,0.15,Cash,East,Dharan,Completed
+ORD01328,2024-02-13,CUST0323,Jeans,Clothing,2,40.91,0.0,Cash,South,Rajbiraj,Pending
+ORD01329,2024-07-29,CUST0414,Sneakers,Clothing,1,55.99,0.05,Credit Card,North,Lalitpur,Completed
+ORD01330,2024-03-09,CUST0667,Smart Watch,Electronics,4,94.08,0.1,Cash,Central,Hetauda,Completed
+ORD01331,2024-12-31,CUST0218,Smart Watch,Electronics,4,97.19,0.0,Cash,East,Itahari,Completed
+ORD01332,2024-11-09,CUST0062,Smart Watch,Electronics,1,97.83,0.1,Credit Card,North,Kathmandu,Completed
+ORD01333,2024-09-13,CUST0608,Blender,Home & Kitchen,1,41.56,0.1,Credit Card,East,Dharan,Completed
+ORD01334,2024-09-25,CUST0404,Headphones,Electronics,1,44.97,0.05,Cash,North,Lalitpur,Completed
+ORD01335,2024-08-05,CUST0331,Cookware Set,Home & Kitchen,3,91.44,0.15,Debit Card,East,Biratnagar,Completed
+ORD01336,2024-01-23,CUST0505,Keyboard,Electronics,1,33.29,0.05,Digital Wallet,South,Rajbiraj,Pending
+ORD01337,2024-05-23,CUST0687,Data Analysis Guide,Books,4,38.85,0.1,Cash,South,Birgunj,Pending
+ORD01338,2024-06-30,CUST0090,Data Analysis Guide,Books,1,37.1,0.0,Cash,East,Itahari,Pending
+ORD01339,2024-11-30,CUST0603,Smart Watch,Electronics,4,89.79,0.0,Credit Card,North,Bidur,Completed
+ORD01340,2024-03-21,CUST0446,Wireless Mouse,Electronics,5,19.45,0.0,Cash,North,Lalitpur,Completed
+ORD01341,2024-06-30,CUST0410,Wireless Mouse,Electronics,4,19.79,0.15,Cash,South,Rajbiraj,Completed
+ORD01342,2024-05-05,CUST0605,Business Studies,Books,5,22.04,0.15,Cash,North,Lalitpur,Cancelled
+ORD01343,2024-02-19,CUST0213,Wireless Mouse,Electronics,5,19.76,0.15,Debit Card,North,Bidur,Completed
+ORD01344,2024-02-07,CUST0552,T-Shirt,Clothing,1,14.93,0.0,Credit Card,Central,Bharatpur,Completed
+ORD01345,2024-05-13,CUST0400,Sneakers,Clothing,2,57.61,0.05,Bank Transfer,North,Kathmandu,Pending
+ORD01346,2024-01-31,CUST0655,Blender,Home & Kitchen,4,38.38,0.1,Bank Transfer,Central,Dhading,Completed
+ORD01347,2024-01-25,CUST0328,Jacket,Clothing,2,72.91,0.1,Bank Transfer,Central,Dhading,Completed
+ORD01348,2024-05-08,CUST0505,Jeans,Clothing,4,46.51,0.0,Debit Card,Central,Dhading,Completed
+ORD01349,2024-03-14,CUST0349,Python Basics,Books,4,24.28,0.15,Digital Wallet,Central,Hetauda,Completed
+ORD01350,2024-07-22,CUST0276,Wireless Mouse,Electronics,5,18.57,0.0,Credit Card,South,Rajbiraj,Completed
+ORD01351,2024-01-07,CUST0263,Novel,Books,2,11.72,0.0,Bank Transfer,North,Lalitpur,Completed
+ORD01352,2024-04-20,CUST0645,Wireless Mouse,Electronics,2,19.25,0.15,Credit Card,North,Bidur,Completed
+ORD01353,2024-06-14,CUST0587,Jacket,Clothing,1,76.08,0.05,Cash,West,Dhangadhi,Completed
+ORD01354,2024-12-18,CUST0158,Data Analysis Guide,Books,2,32.49,0.05,Bank Transfer,Central,Hetauda,Returned
+ORD01355,2024-08-20,CUST0606,Blender,Home & Kitchen,2,41.47,0.1,Digital Wallet,South,Birgunj,Completed
+ORD01356,2024-11-18,CUST0409,Cookware Set,Home & Kitchen,3,93.0,0.2,Bank Transfer,Central,Bharatpur,Completed
+ORD01357,2024-05-05,CUST0073,Keyboard,Electronics,3,31.85,0.0,Cash,South,Birgunj,Completed
+ORD01358,2024-06-13,CUST0536,Jacket,Clothing,5,70.89,0.1,Credit Card,North,Bhaktapur,Completed
+ORD01359,2024-06-02,CUST0114,Jeans,Clothing,4,42.91,0.0,Credit Card,West,Butwal,Completed
+ORD01360,2024-11-20,CUST0611,Jeans,Clothing,4,44.29,0.0,Credit Card,Central,Gorkha,Completed
+ORD01361,2024-12-17,CUST0319,Jacket,Clothing,1,82.04,0.05,Credit Card,South,Lahan,Completed
+ORD01362,2024-12-18,CUST0642,T-Shirt,Clothing,3,13.67,0.05,Cash,Central,Hetauda,Completed
+ORD01363,2024-10-02,CUST0339,T-Shirt,Clothing,4,16.71,0.0,Credit Card,North,Kathmandu,Completed
+ORD01364,2024-07-03,CUST0060,Keyboard,Electronics,2,33.75,0.05,Credit Card,North,Bhaktapur,Completed
+ORD01365,2024-07-16,CUST0537,Jacket,Clothing,3,72.19,0.1,Cash,East,Biratnagar,Cancelled
+ORD01366,2024-12-24,CUST0509,Wireless Mouse,Electronics,4,17.48,0.1,Digital Wallet,East,Biratnagar,Cancelled
+ORD01367,2024-04-14,CUST0212,Novel,Books,4,11.58,0.1,Digital Wallet,South,Lahan,Completed
+ORD01368,2024-05-06,CUST0143,Bedsheet Set,Home & Kitchen,5,30.59,0.15,Credit Card,West,Butwal,Completed
+ORD01369,2024-11-24,CUST0605,Wireless Mouse,Electronics,3,17.84,0.05,Bank Transfer,East,Biratnagar,Pending
+ORD01370,2024-05-21,CUST0546,Cookware Set,Home & Kitchen,2,95.17,0.05,Cash,South,Birgunj,Pending
+ORD01371,2024-03-27,CUST0209,Novel,Books,2,12.66,0.05,Debit Card,South,Lahan,Completed
+ORD01372,2024-07-24,CUST0491,Headphones,Electronics,4,49.13,0.1,Debit Card,East,Birtamod,Completed
+ORD01373,2024-04-29,CUST0169,Headphones,Electronics,3,47.02,0.0,Bank Transfer,North,Bidur,Completed
+ORD01374,2024-11-22,CUST0127,Headphones,Electronics,3,47.96,0.0,Cash,North,Bhaktapur,Completed
+ORD01375,2024-11-28,CUST0465,Keyboard,Electronics,1,30.02,0.0,Debit Card,East,Birtamod,Completed
+ORD01376,2024-04-21,CUST0583,Coffee Maker,Home & Kitchen,3,60.12,0.05,Cash,South,Lahan,Completed
+ORD01377,2024-07-12,CUST0644,Data Analysis Guide,Books,2,33.62,0.2,Credit Card,West,Butwal,Completed
+ORD01378,2024-12-26,CUST0324,Wireless Mouse,Electronics,3,17.17,0.1,Credit Card,Central,Dhading,Pending
+ORD01379,2024-09-28,CUST0101,Coffee Maker,Home & Kitchen,5,61.31,0.05,Debit Card,East,Dharan,Completed
+ORD01380,2024-03-19,CUST0381,Headphones,Electronics,4,42.5,0.1,Debit Card,Central,Dhading,Returned
+ORD01381,2024-08-04,CUST0477,Bedsheet Set,Home & Kitchen,3,26.04,0.1,Debit Card,East,Birtamod,Pending
+ORD01382,2024-08-14,CUST0680,Cookware Set,Home & Kitchen,5,98.58,0.05,Credit Card,South,Birgunj,Pending
+ORD01383,2024-08-27,CUST0079,T-Shirt,Clothing,5,14.55,0.05,Digital Wallet,South,Lahan,Completed
+ORD01384,2024-01-10,CUST0460,Wireless Mouse,Electronics,3,17.19,0.1,Credit Card,North,Bidur,Completed
+ORD01385,2024-04-19,CUST0359,Blender,Home & Kitchen,4,39.23,0.0,Debit Card,West,Dhangadhi,Completed
+ORD01386,2024-11-08,CUST0412,Business Studies,Books,2,21.34,0.05,Bank Transfer,East,Biratnagar,Cancelled
+ORD01387,2024-03-29,CUST0065,Smart Watch,Electronics,5,95.63,0.05,Credit Card,West,Dhangadhi,Completed
+ORD01388,2024-04-19,CUST0012,Keyboard,Electronics,2,29.89,0.1,Debit Card,South,Lahan,Completed
+ORD01389,2024-04-28,CUST0425,Keyboard,Electronics,2,32.72,0.2,Cash,South,Janakpur,Completed
+ORD01390,2024-03-05,CUST0140,T-Shirt,Clothing,1,16.19,0.1,Debit Card,East,Biratnagar,Completed
+ORD01391,2024-02-26,CUST0430,Coffee Maker,Home & Kitchen,5,51.45,0.05,Debit Card,East,Itahari,Completed
+ORD01392,2024-05-07,CUST0019,Coffee Maker,Home & Kitchen,2,52.01,0.0,Credit Card,North,Lalitpur,Completed
+ORD01393,2024-11-15,CUST0561,Bedsheet Set,Home & Kitchen,5,25.21,0.1,Cash,North,Kathmandu,Completed
+ORD01394,2024-01-01,CUST0234,Data Analysis Guide,Books,1,35.54,0.15,Digital Wallet,Central,Gorkha,Completed
+ORD01395,2024-04-13,CUST0316,Coffee Maker,Home & Kitchen,3,51.86,0.15,Cash,South,Lahan,Completed
+ORD01396,2024-01-23,CUST0242,Keyboard,Electronics,3,33.9,0.15,Bank Transfer,North,Kathmandu,Completed
+ORD01397,2024-07-24,CUST0293,Sneakers,Clothing,3,66.7,0.0,Digital Wallet,North,Lalitpur,Completed
+ORD01398,2024-04-01,CUST0372,Headphones,Electronics,1,42.57,0.1,Digital Wallet,South,Birgunj,Completed
+ORD01399,2024-10-16,CUST0452,Sneakers,Clothing,1,62.57,0.15,Cash,North,Bidur,Completed
+ORD01400,2024-08-02,CUST0483,Business Studies,Books,2,18.93,0.1,Digital Wallet,South,Lahan,Completed
+ORD01401,2024-10-13,CUST0694,Bedsheet Set,Home & Kitchen,3,25.31,0.1,Cash,East,Biratnagar,Pending
+ORD01402,2024-08-20,CUST0126,Novel,Books,4,12.8,0.05,Bank Transfer,Central,Gorkha,Completed
+ORD01403,2024-06-09,CUST0611,T-Shirt,Clothing,3,14.93,0.1,Cash,Central,Dhading,Completed
+ORD01404,2024-11-11,CUST0422,Sneakers,Clothing,2,66.5,0.0,Cash,North,Kathmandu,Completed
+ORD01405,2024-06-23,CUST0217,Sneakers,Clothing,2,61.05,0.0,Credit Card,North,Bidur,Completed
+ORD01406,2024-12-13,CUST0642,Smart Watch,Electronics,4,83.18,0.15,Bank Transfer,North,Kathmandu,Completed
+ORD01407,2024-12-30,CUST0495,Keyboard,Electronics,3,31.97,0.15,Cash,Central,Gorkha,Cancelled
+ORD01408,2024-08-03,CUST0130,Sneakers,Clothing,5,56.68,0.15,Digital Wallet,East,Dharan,Completed
+ORD01409,2024-09-03,CUST0123,Smart Watch,Electronics,3,97.29,0.0,Digital Wallet,West,Nepalgunj,Completed
+ORD01410,2024-04-03,CUST0462,Novel,Books,3,12.62,0.0,Credit Card,South,Rajbiraj,Completed
+ORD01411,2024-10-25,CUST0511,Smart Watch,Electronics,1,86.78,0.0,Digital Wallet,South,Rajbiraj,Completed
+ORD01412,2024-09-02,CUST0032,Smart Watch,Electronics,1,90.43,0.15,Cash,West,Dhangadhi,Pending
+ORD01413,2024-11-26,CUST0440,Blender,Home & Kitchen,5,39.8,0.1,Debit Card,East,Birtamod,Returned
+ORD01414,2024-04-07,CUST0372,Keyboard,Electronics,2,34.31,0.2,Debit Card,North,Lalitpur,Completed
+ORD01415,2024-10-15,CUST0679,Data Analysis Guide,Books,3,32.12,0.0,Digital Wallet,South,Birgunj,Completed
+ORD01416,2024-06-21,CUST0520,Cookware Set,Home & Kitchen,3,85.97,0.1,Credit Card,South,Lahan,Completed
+ORD01417,2024-03-08,CUST0637,Smart Watch,Electronics,1,82.34,0.1,Digital Wallet,East,Biratnagar,Returned
+ORD01418,2024-03-03,CUST0024,Cookware Set,Home & Kitchen,3,93.76,0.0,Bank Transfer,East,Itahari,Completed
+ORD01419,2024-07-24,CUST0535,Bedsheet Set,Home & Kitchen,2,28.07,0.2,Credit Card,West,Nepalgunj,Completed
+ORD01420,2024-04-26,CUST0234,Blender,Home & Kitchen,1,35.34,0.1,,North,Bidur,Returned
+ORD01421,2024-02-07,CUST0388,Coffee Maker,Home & Kitchen,3,54.47,0.0,Credit Card,East,Biratnagar,Returned
+ORD01422,2024-06-05,CUST0615,Bedsheet Set,Home & Kitchen,3,27.92,0.0,Digital Wallet,East,Biratnagar,Completed
+ORD01423,2024-08-26,CUST0609,Bedsheet Set,Home & Kitchen,1,25.87,0.15,Bank Transfer,North,Kathmandu,Completed
+ORD01424,2024-04-26,CUST0158,Jacket,Clothing,3,82.62,0.1,Bank Transfer,West,Nepalgunj,Completed
+ORD01425,2024-12-15,CUST0169,Bedsheet Set,Home & Kitchen,4,28.89,0.1,Credit Card,South,Lahan,Pending
+ORD01426,2024-10-12,CUST0507,Novel,Books,2,11.83,0.1,Cash,East,Itahari,Completed
+ORD01427,2024-07-06,CUST0615,Coffee Maker,Home & Kitchen,5,55.63,0.05,Credit Card,Central,Hetauda,Completed
+ORD01428,2024-12-08,CUST0429,Blender,Home & Kitchen,4,36.83,0.1,Debit Card,East,Dharan,Completed
+ORD01429,2024-06-07,CUST0039,Jacket,Clothing,4,81.6,0.15,Debit Card,North,Lalitpur,Completed
+ORD01430,2024-02-21,CUST0115,Cookware Set,Home & Kitchen,1,97.52,0.0,Digital Wallet,Central,Hetauda,Completed
+ORD01431,2024-01-14,CUST0525,Novel,Books,4,12.11,0.1,Bank Transfer,South,Rajbiraj,Completed
+ORD01432,2024-12-09,CUST0520,Smart Watch,Electronics,2,97.94,0.0,Bank Transfer,Central,Hetauda,Completed
+ORD01433,2024-12-17,CUST0628,Smart Watch,Electronics,4,96.51,0.0,Credit Card,East,Itahari,Completed
+ORD01434,2024-09-27,CUST0373,Sneakers,Clothing,5,64.73,0.05,Debit Card,South,Birgunj,Pending
+ORD01435,2024-02-07,CUST0300,Jacket,Clothing,2,71.22,0.15,Debit Card,East,Birtamod,Completed
+ORD01436,2024-04-17,CUST0079,T-Shirt,Clothing,2,14.01,0.0,Debit Card,South,Lahan,Completed
+ORD01437,2024-01-16,CUST0548,Keyboard,Electronics,1,33.66,0.05,Debit Card,West,Butwal,Cancelled
+ORD01438,2024-01-19,CUST0665,Jacket,Clothing,4,75.23,0.1,Digital Wallet,South,Lahan,Completed
+ORD01439,2024-03-31,CUST0032,Coffee Maker,Home & Kitchen,4,57.77,0.0,Digital Wallet,East,Biratnagar,Cancelled
+ORD01440,2024-07-28,CUST0345,Cookware Set,Home & Kitchen,3,101.4,0.1,Bank Transfer,Central,Hetauda,Completed
+ORD01441,2024-01-24,CUST0249,Bedsheet Set,Home & Kitchen,1,27.02,0.15,Digital Wallet,North,Lalitpur,Completed
+ORD01442,2024-12-26,CUST0522,Cookware Set,Home & Kitchen,2,91.45,0.0,Debit Card,North,Bidur,Completed
+ORD01443,2024-06-15,CUST0535,Coffee Maker,Home & Kitchen,3,55.44,0.0,Credit Card,North,Bidur,Completed
+ORD01444,2024-04-06,CUST0153,Cookware Set,Home & Kitchen,5,91.22,0.2,Debit Card,East,Dharan,Completed
+ORD01445,2024-07-07,CUST0667,Blender,Home & Kitchen,1,39.78,0.0,Digital Wallet,West,Butwal,Completed
+ORD01446,2024-10-16,CUST0097,Jacket,Clothing,2,79.82,0.0,Bank Transfer,South,Rajbiraj,Completed
+ORD01447,2024-04-24,CUST0547,Bedsheet Set,Home & Kitchen,4,28.11,0.2,Debit Card,Central,Gorkha,Completed
+ORD01448,2024-01-18,CUST0519,Keyboard,Electronics,2,33.9,0.15,Credit Card,Central,Hetauda,Pending
+ORD01449,2024-01-19,CUST0114,Smart Watch,Electronics,5,90.09,0.1,Credit Card,North,Kathmandu,Completed
+ORD01450,2024-11-07,CUST0472,T-Shirt,Clothing,5,15.85,0.1,Credit Card,West,Dhangadhi,Completed
+ORD01451,2024-02-10,CUST0190,Business Studies,Books,2,18.99,0.15,Digital Wallet,North,Bidur,Completed
+ORD01452,2024-08-20,CUST0192,Cookware Set,Home & Kitchen,4,100.94,0.1,Cash,North,Bidur,Completed
+ORD01453,2024-05-20,CUST0061,Wireless Mouse,Electronics,4,19.56,0.1,Digital Wallet,West,Pokhara,Completed
+ORD01454,2024-10-11,CUST0523,Blender,Home & Kitchen,4,36.43,0.15,Credit Card,West,Dhangadhi,Completed
+ORD01455,2024-01-23,CUST0566,Headphones,Electronics,1,46.0,0.1,Cash,Central,Hetauda,Completed
+ORD01456,2024-11-24,CUST0354,Bedsheet Set,Home & Kitchen,1,30.47,0.05,Credit Card,West,Dhangadhi,Completed
+ORD01457,2024-09-12,CUST0544,Cookware Set,Home & Kitchen,2,90.72,0.05,Debit Card,East,Birtamod,Completed
+ORD01458,2024-06-13,CUST0245,Cookware Set,Home & Kitchen,1,100.88,0.05,Digital Wallet,South,Birgunj,Completed
+ORD01459,2024-03-16,CUST0396,Cookware Set,Home & Kitchen,2,105.44,0.05,Debit Card,South,Janakpur,Completed
+ORD01460,2024-12-23,CUST0551,Jeans,Clothing,4,45.8,0.05,Digital Wallet,West,Nepalgunj,Completed
+ORD01461,2024-04-20,CUST0302,Jacket,Clothing,3,74.13,0.05,Debit Card,South,Janakpur,Completed
+ORD01462,2024-06-28,CUST0432,Python Basics,Books,2,24.81,0.15,Cash,Central,Gorkha,Completed
+ORD01463,2024-05-24,CUST0102,Blender,Home & Kitchen,1,42.49,0.05,Cash,Central,Bharatpur,Completed
+ORD01464,2024-03-25,CUST0356,T-Shirt,Clothing,2,15.38,0.0,Debit Card,South,Birgunj,Completed
+ORD01465,2024-06-01,CUST0596,T-Shirt,Clothing,3,13.88,0.0,Credit Card,North,Bidur,Completed
+ORD01466,2024-02-25,CUST0542,Smart Watch,Electronics,4,80.99,0.0,Cash,East,Birtamod,Completed
+ORD01467,2024-01-01,CUST0211,Smart Watch,Electronics,2,95.57,0.1,Bank Transfer,North,Lalitpur,Completed
+ORD01468,2024-04-16,CUST0382,Keyboard,Electronics,2,31.78,0.05,Digital Wallet,Central,Bharatpur,Completed
+ORD01469,2024-02-11,CUST0434,T-Shirt,Clothing,3,14.31,0.0,Digital Wallet,Central,Dhading,Completed
+ORD01470,2024-05-31,CUST0657,Python Basics,Books,1,23.44,0.15,Bank Transfer,South,Birgunj,Cancelled
+ORD01471,2024-11-11,CUST0581,T-Shirt,Clothing,2,16.0,0.0,Credit Card,Central,Hetauda,Completed
+ORD01472,2024-02-29,CUST0573,Keyboard,Electronics,1,32.08,0.0,Digital Wallet,North,Bidur,Completed
+ORD01473,2024-01-01,CUST0527,Wireless Mouse,Electronics,3,20.18,0.15,Debit Card,East,Birtamod,Completed
+ORD01474,2024-02-10,CUST0251,Jeans,Clothing,3,44.59,0.1,Digital Wallet,North,Lalitpur,Completed
+ORD01475,2024-07-04,CUST0264,Cookware Set,Home & Kitchen,3,105.86,0.1,Bank Transfer,West,Pokhara,Completed
+ORD01476,2024-04-10,CUST0326,Sneakers,Clothing,4,65.73,0.15,Bank Transfer,Central,Hetauda,Pending
+ORD01477,2024-06-28,CUST0299,Cookware Set,Home & Kitchen,2,90.82,0.15,Cash,South,Lahan,Completed
+ORD01478,2024-01-11,CUST0671,Blender,Home & Kitchen,5,39.71,0.0,Bank Transfer,North,Lalitpur,Completed
+ORD01479,2024-05-01,CUST0613,Keyboard,Electronics,5,28.94,0.1,Digital Wallet,West,Nepalgunj,Completed
+ORD01480,2024-05-30,CUST0627,Coffee Maker,Home & Kitchen,1,61.49,0.1,Credit Card,East,Birtamod,Returned
+ORD01481,2024-06-06,CUST0426,Novel,Books,5,11.49,0.0,Debit Card,East,Biratnagar,Completed
+ORD01482,2024-07-20,CUST0134,T-Shirt,Clothing,1,15.69,0.15,Bank Transfer,West,Dhangadhi,Completed
+ORD01483,2024-10-12,CUST0101,Keyboard,Electronics,2,34.78,0.05,Bank Transfer,West,Pokhara,Pending
+ORD01484,2024-06-20,CUST0193,Business Studies,Books,3,18.71,0.15,Bank Transfer,West,Pokhara,Completed
+ORD01485,2024-11-03,CUST0456,Novel,Books,1,13.04,0.1,Debit Card,Central,Gorkha,Completed
+ORD01486,2024-07-12,CUST0256,Jeans,Clothing,2,37.91,0.05,Debit Card,South,Lahan,Completed
+ORD01487,2024-04-05,CUST0459,T-Shirt,Clothing,1,14.96,0.0,Bank Transfer,North,Bidur,Completed
+ORD01488,2024-03-24,CUST0616,Smart Watch,Electronics,3,89.34,0.15,Credit Card,East,Itahari,Completed
+ORD01489,2024-04-28,CUST0235,Bedsheet Set,Home & Kitchen,5,27.5,0.1,Bank Transfer,Central,Bharatpur,Completed
+ORD01490,2024-08-06,CUST0650,Jeans,Clothing,5,43.22,0.0,Digital Wallet,South,Lahan,Completed
+ORD01491,2024-03-29,CUST0359,Headphones,Electronics,2,49.56,0.0,Digital Wallet,North,Bidur,Pending
+ORD01492,2024-11-30,CUST0562,Blender,Home & Kitchen,3,36.93,0.1,Cash,North,Bhaktapur,Completed
+ORD01493,2024-06-24,CUST0042,Data Analysis Guide,Books,3,35.96,0.0,Bank Transfer,North,Lalitpur,Completed
+ORD01494,2024-11-11,CUST0193,Blender,Home & Kitchen,3,41.54,0.1,Digital Wallet,Central,Dhading,Completed
+ORD01495,2024-09-07,CUST0652,Headphones,Electronics,4,48.15,0.1,Credit Card,South,Birgunj,Completed
+ORD01496,2024-05-02,CUST0621,Headphones,Electronics,5,40.9,0.0,Cash,North,Lalitpur,Completed
+ORD01497,2024-03-24,CUST0400,Python Basics,Books,3,26.58,0.1,Bank Transfer,South,Birgunj,Completed
+ORD01498,2024-09-29,CUST0024,Novel,Books,1,10.92,0.0,Credit Card,Central,Bharatpur,Pending
+ORD01499,2024-05-01,CUST0042,T-Shirt,Clothing,5,15.44,0.15,Digital Wallet,West,Pokhara,Completed
+ORD01500,2024-03-31,CUST0296,Coffee Maker,Home & Kitchen,5,56.46,0.15,Debit Card,Central,Gorkha,Pending
+ORD01501,2024-12-06,CUST0629,T-Shirt,Clothing,2,16.1,0.0,Cash,South,Lahan,Completed
+ORD01502,2024-06-25,CUST0265,Sneakers,Clothing,3,55.96,0.05,Bank Transfer,East,Dharan,Completed
+ORD01503,2024-01-18,CUST0619,Headphones,Electronics,5,42.28,0.05,Cash,Central,Dhading,Completed
+ORD01504,2024-06-30,CUST0375,Headphones,Electronics,3,47.95,0.2,Credit Card,South,Birgunj,Completed
+ORD01505,2024-06-17,CUST0095,Headphones,Electronics,3,41.98,0.05,Credit Card,West,Butwal,Completed
+ORD01506,2024-11-12,CUST0393,Python Basics,Books,5,24.08,0.1,Digital Wallet,West,Pokhara,Pending
+ORD01507,2024-09-17,CUST0256,Headphones,Electronics,5,47.74,0.15,Bank Transfer,Central,Dhading,Completed
+ORD01508,2024-03-11,CUST0158,Wireless Mouse,Electronics,3,19.3,0.0,Debit Card,Central,Hetauda,Completed
+ORD01509,2024-02-25,CUST0473,Sneakers,Clothing,1,56.78,0.1,Bank Transfer,East,Biratnagar,Completed
+ORD01510,2024-08-08,CUST0144,Wireless Mouse,Electronics,3,17.89,0.0,Cash,South,Rajbiraj,Completed
+ORD01511,2024-01-18,CUST0634,Headphones,Electronics,4,50.09,0.1,Credit Card,East,Itahari,Completed
+ORD01512,2024-04-26,CUST0563,Sneakers,Clothing,2,59.92,0.05,Cash,West,Pokhara,Pending
+ORD01513,2024-02-20,CUST0548,Sneakers,Clothing,3,54.59,0.2,Bank Transfer,North,Lalitpur,Completed
+ORD01514,2024-01-08,CUST0054,Bedsheet Set,Home & Kitchen,4,26.55,0.05,Debit Card,West,Nepalgunj,Completed
+ORD01515,2024-12-02,CUST0673,Python Basics,Books,1,23.41,0.0,Bank Transfer,North,Kathmandu,Completed
+ORD01516,2024-02-02,CUST0346,Headphones,Electronics,3,50.39,0.15,Digital Wallet,North,Bidur,Completed
+ORD01517,2024-01-04,CUST0514,Python Basics,Books,4,23.2,0.15,Debit Card,North,Bhaktapur,Completed
+ORD01518,2024-12-07,CUST0135,Business Studies,Books,2,18.12,0.1,Digital Wallet,Central,Hetauda,Completed
+ORD01519,2024-03-09,CUST0538,Blender,Home & Kitchen,3,38.49,0.1,Cash,East,Itahari,Completed
+ORD01520,2024-10-25,CUST0224,Bedsheet Set,Home & Kitchen,4,25.72,0.0,Credit Card,South,Janakpur,Completed
+ORD01521,2024-01-12,CUST0495,Bedsheet Set,Home & Kitchen,1,26.89,0.1,Bank Transfer,West,Nepalgunj,Pending
+ORD01522,2024-02-26,CUST0195,Cookware Set,Home & Kitchen,4,106.24,0.0,Debit Card,East,Dharan,Completed
+ORD01523,2024-02-10,CUST0653,Blender,Home & Kitchen,2,40.09,0.0,Cash,North,Kathmandu,Completed
+ORD01524,2024-09-15,CUST0496,Smart Watch,Electronics,2,81.09,0.15,Digital Wallet,West,Nepalgunj,Cancelled
+ORD01525,2024-08-14,CUST0317,Data Analysis Guide,Books,4,34.95,0.1,Credit Card,East,Dharan,Completed
+ORD01526,2024-06-23,CUST0320,Bedsheet Set,Home & Kitchen,1,26.26,0.0,Digital Wallet,North,Lalitpur,Completed
+ORD01527,2024-03-29,CUST0001,Bedsheet Set,Home & Kitchen,1,25.96,0.0,Debit Card,Central,Dhading,Completed
+ORD01528,2024-02-02,CUST0210,Sneakers,Clothing,3,61.75,0.15,Cash,North,Bhaktapur,Cancelled
+ORD01529,2024-07-27,CUST0553,Headphones,Electronics,5,45.51,0.0,Cash,South,Birgunj,Completed
+ORD01530,2024-03-25,CUST0582,Sneakers,Clothing,1,63.81,0.0,Digital Wallet,East,Biratnagar,Cancelled
+ORD01531,2024-08-04,CUST0700,Jeans,Clothing,4,46.04,0.0,Credit Card,East,Itahari,Completed
+ORD01532,2024-09-08,CUST0061,Jeans,Clothing,1,40.08,0.0,Credit Card,West,Pokhara,Returned
+ORD01533,2024-11-06,CUST0176,Jeans,Clothing,3,46.33,0.0,Cash,South,Rajbiraj,Completed
+ORD01534,2024-06-29,CUST0537,Keyboard,Electronics,3,32.45,0.2,Credit Card,Central,Hetauda,Completed
+ORD01535,2024-01-02,CUST0253,Jacket,Clothing,3,71.77,0.0,Debit Card,East,Itahari,Completed
+ORD01536,2024-04-12,CUST0174,T-Shirt,Clothing,1,16.29,0.05,Digital Wallet,North,Lalitpur,Pending
+ORD01537,2024-11-08,CUST0197,Novel,Books,4,10.89,0.1,Bank Transfer,West,Nepalgunj,Returned
+ORD01538,2024-07-14,CUST0643,Smart Watch,Electronics,2,91.06,0.1,Digital Wallet,South,Birgunj,Completed
+ORD01539,2024-08-14,CUST0601,T-Shirt,Clothing,4,15.88,0.1,Debit Card,West,Pokhara,Completed
+ORD01540,2024-06-16,CUST0004,Smart Watch,Electronics,4,85.58,0.1,Bank Transfer,North,Bidur,Completed
+ORD01541,2024-02-29,CUST0589,Jacket,Clothing,3,81.75,0.1,Cash,Central,Dhading,Completed
+ORD01542,2024-11-24,CUST0390,T-Shirt,Clothing,2,14.29,0.1,Credit Card,North,Kathmandu,Pending
+ORD01543,2024-10-09,CUST0592,Blender,Home & Kitchen,4,41.22,0.1,Digital Wallet,South,Janakpur,Completed
+ORD01544,2024-12-30,CUST0436,Novel,Books,5,11.01,0.1,Cash,South,Lahan,Returned
+ORD01545,2024-11-09,CUST0482,Headphones,Electronics,5,42.08,0.1,Debit Card,North,Bidur,Cancelled
+ORD01546,2024-04-16,CUST0405,Cookware Set,Home & Kitchen,5,93.46,0.0,Digital Wallet,West,Nepalgunj,Completed
+ORD01547,2024-04-03,CUST0515,Headphones,Electronics,2,48.96,0.1,Digital Wallet,Central,Hetauda,Completed
+ORD01548,2024-03-31,CUST0571,Wireless Mouse,Electronics,3,17.24,0.1,Debit Card,West,Nepalgunj,Returned
+ORD01549,2024-12-02,CUST0356,Jeans,Clothing,2,45.89,0.0,Credit Card,Central,Bharatpur,Pending
+ORD01550,2024-07-22,CUST0079,Keyboard,Electronics,5,30.42,0.15,Cash,Central,Gorkha,Completed
+ORD01551,2024-06-15,CUST0066,Bedsheet Set,Home & Kitchen,5,27.99,0.0,Credit Card,North,Lalitpur,Completed
+ORD01552,2024-12-20,CUST0291,Cookware Set,Home & Kitchen,5,92.87,0.0,Digital Wallet,Central,Hetauda,Completed
+ORD01553,2024-08-08,CUST0332,Coffee Maker,Home & Kitchen,1,50.93,0.15,Cash,South,Janakpur,Pending
+ORD01554,2024-11-28,CUST0605,Sneakers,Clothing,2,66.46,0.0,Debit Card,South,Lahan,Completed
+ORD01555,2024-12-26,CUST0024,Bedsheet Set,Home & Kitchen,4,27.9,0.05,Cash,East,Itahari,Completed
+ORD01556,2024-01-30,CUST0623,T-Shirt,Clothing,4,15.78,0.05,Debit Card,East,Dharan,Completed
+ORD01557,2024-05-12,CUST0039,Smart Watch,Electronics,2,91.36,0.15,Debit Card,East,Biratnagar,Completed
+ORD01558,2024-09-25,CUST0349,Headphones,Electronics,1,45.47,0.05,Debit Card,East,Birtamod,Completed
+ORD01559,2024-10-24,CUST0296,Bedsheet Set,Home & Kitchen,1,29.0,0.1,Digital Wallet,Central,Hetauda,Completed
+ORD01560,2024-02-24,CUST0391,Business Studies,Books,4,21.95,0.1,Bank Transfer,East,Biratnagar,Pending
+ORD01561,2024-04-26,CUST0030,Wireless Mouse,Electronics,3,19.5,0.1,Digital Wallet,East,Dharan,Completed
+ORD01562,2024-07-19,CUST0535,T-Shirt,Clothing,3,15.26,0.15,Debit Card,Central,Gorkha,Completed
+ORD01563,2024-10-19,CUST0095,Bedsheet Set,Home & Kitchen,5,29.17,0.15,Bank Transfer,West,Dhangadhi,Returned
+ORD01564,2024-02-11,CUST0546,Blender,Home & Kitchen,1,39.27,0.05,Credit Card,Central,Gorkha,Completed
+ORD01565,2024-08-07,CUST0397,T-Shirt,Clothing,4,14.93,0.2,Debit Card,Central,,Completed
+ORD01566,2024-04-18,CUST0622,Coffee Maker,Home & Kitchen,2,57.06,0.05,Credit Card,North,Bhaktapur,Pending
+ORD01567,2024-03-20,CUST0686,Cookware Set,Home & Kitchen,5,94.77,0.0,Bank Transfer,Central,Dhading,Completed
+ORD01568,2024-07-07,CUST0591,Python Basics,Books,5,25.6,0.0,Credit Card,Central,Hetauda,Returned
+ORD01569,2024-05-31,CUST0317,Wireless Mouse,Electronics,3,20.59,0.1,Cash,East,Biratnagar,Pending
+ORD01570,2024-08-20,CUST0291,Business Studies,Books,2,22.22,0.0,Credit Card,East,,Completed
+ORD01571,2024-04-26,CUST0465,Wireless Mouse,Electronics,2,19.99,0.1,Debit Card,West,Dhangadhi,Completed
+ORD01572,2024-10-28,CUST0455,Business Studies,Books,1,20.65,0.05,Digital Wallet,North,Bhaktapur,Completed
+ORD01573,2024-01-29,CUST0554,Keyboard,Electronics,5,34.08,0.05,Bank Transfer,South,Birgunj,Completed
+ORD01574,2024-11-11,CUST0339,Keyboard,Electronics,1,30.05,0.0,Credit Card,East,Dharan,Completed
+ORD01575,2024-01-11,CUST0324,Headphones,Electronics,3,45.24,0.15,Credit Card,East,Biratnagar,Completed
+ORD01576,2024-09-26,CUST0083,Sneakers,Clothing,3,57.4,0.05,Debit Card,West,Butwal,Returned
+ORD01577,2024-05-06,CUST0119,Jacket,Clothing,4,67.56,0.0,Bank Transfer,West,Nepalgunj,Completed
+ORD01578,2024-05-20,CUST0576,Headphones,Electronics,5,50.07,0.05,Credit Card,Central,Hetauda,Pending
+ORD01579,2024-01-07,CUST0693,T-Shirt,Clothing,3,16.35,0.05,Credit Card,West,Butwal,Completed
+ORD01580,2024-09-13,CUST0422,Jeans,Clothing,4,42.55,0.1,Cash,Central,Bharatpur,Completed
+ORD01581,2024-03-01,CUST0241,Coffee Maker,Home & Kitchen,3,52.58,0.05,Debit Card,East,Dharan,Completed
+ORD01582,2024-08-29,CUST0041,Python Basics,Books,3,25.26,0.0,Credit Card,East,Birtamod,Completed
+ORD01583,2024-09-22,CUST0031,Blender,Home & Kitchen,1,37.83,0.15,Cash,Central,Dhading,Completed
+ORD01584,2024-11-05,CUST0474,Wireless Mouse,Electronics,2,19.92,0.05,Digital Wallet,West,Butwal,Completed
+ORD01585,2024-09-16,CUST0450,Wireless Mouse,Electronics,3,20.72,0.0,Credit Card,East,Birtamod,Pending
+ORD01586,2024-04-20,CUST0199,Data Analysis Guide,Books,1,34.19,0.1,Digital Wallet,North,Bhaktapur,Completed
+ORD01587,2024-09-27,CUST0133,Keyboard,Electronics,2,30.52,0.1,Credit Card,East,Birtamod,Completed
+ORD01588,2024-10-29,CUST0049,T-Shirt,Clothing,3,14.38,0.1,Digital Wallet,East,Itahari,Pending
+ORD01589,2024-04-26,CUST0478,Data Analysis Guide,Books,3,32.22,0.05,Debit Card,North,Bhaktapur,Completed
+ORD01590,2024-02-15,CUST0425,Python Basics,Books,5,23.68,0.05,Debit Card,North,Bhaktapur,Completed
+ORD01591,2024-11-21,CUST0234,T-Shirt,Clothing,5,13.56,0.05,Credit Card,North,,Completed
+ORD01592,2024-02-24,CUST0513,Coffee Maker,Home & Kitchen,4,50.88,0.0,Bank Transfer,North,Bhaktapur,Completed
+ORD01593,2024-08-05,CUST0592,Jeans,Clothing,1,40.31,,Cash,East,Itahari,Completed
+ORD01594,2024-03-27,CUST0363,Bedsheet Set,Home & Kitchen,3,26.18,,Digital Wallet,West,Nepalgunj,Completed
+ORD01595,2024-02-16,CUST0184,Smart Watch,Electronics,4,94.44,0.1,Debit Card,West,Pokhara,Completed
+ORD01596,2024-10-11,CUST0004,Keyboard,Electronics,3,29.54,0.05,Credit Card,West,Nepalgunj,Completed
+ORD01597,2024-02-22,CUST0557,Bedsheet Set,Home & Kitchen,3,30.53,0.0,Credit Card,North,Bhaktapur,Completed
+ORD01598,2024-09-02,CUST0404,Smart Watch,Electronics,3,84.43,0.1,Cash,West,Pokhara,Returned
+ORD01599,2024-09-10,CUST0244,Blender,Home & Kitchen,3,35.11,0.0,Debit Card,South,Rajbiraj,Completed
+ORD01600,2024-01-23,CUST0005,Sneakers,Clothing,3,54.13,0.0,Digital Wallet,Central,Dhading,Completed
+ORD01601,2024-03-04,CUST0570,Novel,Books,1,12.69,0.0,Digital Wallet,South,Lahan,Cancelled
+ORD01602,2024-10-17,CUST0649,Bedsheet Set,Home & Kitchen,3,26.78,0.1,Debit Card,West,Dhangadhi,Completed
+ORD01603,2024-07-04,CUST0337,Sneakers,Clothing,2,60.73,0.1,Cash,North,Bidur,Completed
+ORD01604,2024-02-14,CUST0188,Coffee Maker,Home & Kitchen,4,50.85,0.0,Debit Card,North,Lalitpur,Completed
+ORD01605,2024-12-28,CUST0434,Smart Watch,Electronics,5,99.39,0.0,Digital Wallet,South,Rajbiraj,Pending
+ORD01606,2024-04-06,CUST0610,Jacket,Clothing,3,69.57,0.1,Digital Wallet,West,Dhangadhi,Completed
+ORD01607,2024-01-02,CUST0412,Wireless Mouse,Electronics,2,18.33,0.1,Digital Wallet,East,Biratnagar,Completed
+ORD01608,2024-12-04,CUST0009,Python Basics,Books,5,26.1,0.1,Credit Card,South,Rajbiraj,Returned
+ORD01609,2024-01-07,CUST0137,Bedsheet Set,Home & Kitchen,4,26.71,0.0,Debit Card,South,Janakpur,Completed
+ORD01610,2024-07-21,CUST0069,Data Analysis Guide,Books,3,33.56,0.1,Bank Transfer,East,Dharan,Completed
+ORD01611,2024-12-29,CUST0288,Data Analysis Guide,Books,1,37.73,0.15,Debit Card,South,Rajbiraj,Completed
+ORD01612,2024-07-30,CUST0316,Data Analysis Guide,Books,1,33.6,0.1,Credit Card,East,Itahari,Completed
+ORD01613,2024-08-01,CUST0375,Smart Watch,Electronics,2,80.16,0.0,Credit Card,South,Birgunj,Pending
+ORD01614,2024-05-22,CUST0532,Data Analysis Guide,Books,2,34.79,0.1,Credit Card,South,Lahan,Returned
+ORD01615,2024-02-16,CUST0079,T-Shirt,Clothing,4,13.54,0.0,Digital Wallet,East,Biratnagar,Completed
+ORD01616,2024-07-28,CUST0660,Jeans,Clothing,3,46.21,0.0,Credit Card,South,Janakpur,Completed
+ORD01617,2024-11-24,CUST0185,T-Shirt,Clothing,5,15.62,0.0,Cash,East,Birtamod,Completed
+ORD01618,2024-02-03,CUST0365,Jacket,Clothing,3,77.12,0.15,Debit Card,West,Pokhara,Completed
+ORD01619,2024-05-31,CUST0148,Smart Watch,Electronics,5,84.05,0.05,Credit Card,South,Rajbiraj,Cancelled
+ORD01620,2024-07-15,CUST0249,Smart Watch,Electronics,3,93.8,0.15,Bank Transfer,West,,Completed
+ORD01621,2024-03-01,CUST0583,Keyboard,Electronics,2,33.57,0.05,Digital Wallet,Central,Hetauda,Completed
+ORD01622,2024-08-15,CUST0032,Sneakers,Clothing,4,54.8,0.05,Bank Transfer,Central,Dhading,Pending
+ORD01623,2024-03-07,CUST0339,Data Analysis Guide,Books,3,38.28,0.0,Bank Transfer,Central,Hetauda,Cancelled
+ORD01624,2024-04-09,CUST0409,Bedsheet Set,Home & Kitchen,2,28.77,0.1,Bank Transfer,East,Dharan,Completed
+ORD01625,2024-09-21,CUST0399,T-Shirt,Clothing,3,16.12,0.0,Digital Wallet,East,Biratnagar,Completed
+ORD01626,2024-01-19,CUST0267,Jacket,Clothing,4,71.84,0.05,Cash,East,Birtamod,Completed
+ORD01627,2024-06-12,CUST0265,Jacket,Clothing,2,69.51,0.0,Digital Wallet,North,Lalitpur,Completed
+ORD01628,2024-08-05,CUST0637,Wireless Mouse,Electronics,4,19.51,0.05,Cash,North,Bhaktapur,Completed
+ORD01629,2024-02-18,CUST0169,Bedsheet Set,Home & Kitchen,5,30.09,0.05,Credit Card,South,Janakpur,Pending
+ORD01630,2024-04-17,CUST0337,Keyboard,Electronics,3,31.52,0.0,Debit Card,West,Nepalgunj,Completed
+ORD01631,2024-05-05,CUST0255,Blender,Home & Kitchen,2,34.4,0.0,Cash,East,Itahari,Completed
+ORD01632,2024-08-30,CUST0536,Bedsheet Set,Home & Kitchen,3,30.24,0.2,Credit Card,South,Birgunj,Completed
+ORD01633,2024-12-23,CUST0565,Jeans,Clothing,5,39.7,0.0,Bank Transfer,South,Rajbiraj,Completed
+ORD01634,2024-11-02,CUST0594,Data Analysis Guide,Books,1,34.11,0.0,Bank Transfer,South,Birgunj,Completed
+ORD01635,2024-03-10,CUST0060,Wireless Mouse,Electronics,5,19.21,0.0,Cash,West,Nepalgunj,Completed
+ORD01636,2024-01-07,CUST0069,Data Analysis Guide,Books,3,32.27,0.05,Cash,North,Kathmandu,Pending
+ORD01637,2024-01-19,CUST0263,Cookware Set,Home & Kitchen,5,87.0,0.1,Bank Transfer,Central,Dhading,Completed
+ORD01638,2024-08-06,CUST0309,Cookware Set,Home & Kitchen,4,86.04,0.0,Cash,South,Janakpur,Completed
+ORD01639,2024-02-27,CUST0045,Bedsheet Set,Home & Kitchen,4,30.85,0.05,Digital Wallet,Central,Gorkha,Completed
+ORD01640,2024-03-25,CUST0626,Business Studies,Books,5,19.37,0.1,Cash,North,Kathmandu,Completed
+ORD01641,2024-11-06,CUST0628,Business Studies,Books,1,20.91,0.0,Debit Card,East,Biratnagar,Pending
+ORD01642,2024-11-15,CUST0298,Jeans,Clothing,3,46.94,,Digital Wallet,South,Janakpur,Completed
+ORD01643,2024-11-03,CUST0539,Blender,Home & Kitchen,1,39.8,0.2,Credit Card,North,Bidur,Completed
+ORD01644,2024-04-02,CUST0396,Bedsheet Set,Home & Kitchen,2,28.43,0.0,Debit Card,East,Biratnagar,Completed
+ORD01645,2024-08-14,CUST0460,Sneakers,Clothing,1,60.88,0.0,Digital Wallet,East,Birtamod,Completed
+ORD01646,2024-08-11,CUST0612,Data Analysis Guide,Books,4,34.4,0.0,Digital Wallet,West,Nepalgunj,Completed
+ORD01647,2024-03-08,CUST0065,Jacket,Clothing,4,77.4,0.0,Bank Transfer,East,Biratnagar,Returned
+ORD01648,2024-07-21,CUST0163,Jeans,Clothing,4,46.66,0.05,Digital Wallet,South,Birgunj,Completed
+ORD01649,2024-07-11,CUST0300,Headphones,Electronics,1,48.3,0.1,Credit Card,South,Birgunj,Completed
+ORD01650,2024-05-24,CUST0627,Headphones,Electronics,2,44.7,0.05,Bank Transfer,West,Butwal,Completed
+ORD01651,2024-10-02,CUST0415,Python Basics,Books,4,23.36,0.0,Cash,East,Itahari,Completed
+ORD01652,2024-09-05,CUST0278,Jeans,Clothing,5,45.96,0.0,Credit Card,East,Birtamod,Completed
+ORD01653,2024-07-13,CUST0021,Jacket,Clothing,5,69.74,0.2,Cash,Central,Dhading,Cancelled
+ORD01654,2024-09-22,CUST0416,Keyboard,Electronics,1,34.78,0.15,Credit Card,West,Nepalgunj,Completed
+ORD01655,2024-10-06,CUST0189,Sneakers,Clothing,3,57.37,0.0,Cash,East,Birtamod,Pending
+ORD01656,2024-07-26,CUST0230,Coffee Maker,Home & Kitchen,1,58.16,0.1,Cash,South,Rajbiraj,Completed
+ORD01657,2024-04-07,CUST0698,Novel,Books,5,12.93,0.05,Credit Card,Central,Hetauda,Completed
+ORD01658,2024-10-04,CUST0369,Smart Watch,Electronics,1,89.44,0.1,Bank Transfer,East,Itahari,Cancelled
+ORD01659,2024-09-19,CUST0098,Jeans,Clothing,5,39.58,0.1,Cash,Central,Dhading,Completed
+ORD01660,2024-12-25,CUST0035,Jeans,Clothing,1,45.61,0.15,Bank Transfer,South,Janakpur,Completed
+ORD01661,2024-02-24,CUST0272,Blender,Home & Kitchen,1,37.27,0.0,Cash,West,Nepalgunj,Pending
+ORD01662,2024-06-02,CUST0046,Jacket,Clothing,5,72.79,0.0,Cash,South,Rajbiraj,Cancelled
+ORD01663,2024-12-04,CUST0301,Sneakers,Clothing,3,60.73,0.2,Bank Transfer,North,Lalitpur,Completed
+ORD01664,2024-07-07,CUST0291,Jacket,Clothing,3,74.68,0.0,Debit Card,South,Rajbiraj,Completed
+ORD01665,2024-12-10,CUST0616,Bedsheet Set,Home & Kitchen,4,29.41,0.0,Bank Transfer,East,Birtamod,Completed
+ORD01666,2024-01-05,CUST0235,Jacket,Clothing,2,69.76,0.1,Credit Card,West,Nepalgunj,Returned
+ORD01667,2024-01-13,CUST0194,T-Shirt,Clothing,4,14.94,0.1,Bank Transfer,South,Lahan,Completed
+ORD01668,2024-10-18,CUST0432,Bedsheet Set,Home & Kitchen,3,30.69,0.1,Digital Wallet,Central,Gorkha,Completed
+ORD01669,2024-05-11,CUST0448,Coffee Maker,Home & Kitchen,2,49.94,0.1,Cash,East,Dharan,Completed
+ORD01670,2024-07-09,CUST0027,Sneakers,Clothing,2,60.04,0.1,Debit Card,West,Butwal,Completed
+ORD01671,2024-06-05,CUST0059,Cookware Set,Home & Kitchen,1,99.31,0.0,Cash,South,Lahan,Completed
+ORD01672,2024-05-29,CUST0118,Business Studies,Books,2,21.91,0.1,Cash,Central,Bharatpur,Completed
+ORD01673,2024-12-09,CUST0544,Headphones,Electronics,3,46.38,0.1,Bank Transfer,South,Rajbiraj,Completed
+ORD01674,2024-02-04,CUST0147,Bedsheet Set,Home & Kitchen,1,30.28,0.15,Bank Transfer,South,Rajbiraj,Completed
+ORD01675,2024-10-09,CUST0695,Keyboard,Electronics,1,30.37,0.0,Cash,West,Butwal,Completed
+ORD01676,2024-11-21,CUST0309,Bedsheet Set,Home & Kitchen,4,27.37,0.0,Debit Card,East,Itahari,Completed
+ORD01677,2024-08-28,CUST0654,Keyboard,Electronics,3,35.43,0.1,Debit Card,South,Janakpur,Completed
+ORD01678,2024-05-24,CUST0173,Coffee Maker,Home & Kitchen,1,60.22,0.0,Debit Card,South,Janakpur,Completed
+ORD01679,2024-02-28,CUST0297,Wireless Mouse,Electronics,4,18.92,0.0,Credit Card,North,Lalitpur,Completed
+ORD01680,2024-09-06,CUST0097,Jeans,Clothing,4,42.19,0.15,Credit Card,North,Kathmandu,Completed
+ORD01681,2024-06-20,CUST0593,Business Studies,Books,1,19.98,0.05,Digital Wallet,West,Dhangadhi,Completed
+ORD01682,2024-02-24,CUST0419,Jeans,Clothing,2,38.34,0.0,Debit Card,North,Kathmandu,Completed
+ORD01683,2024-05-11,CUST0053,Business Studies,Books,2,21.93,0.0,Cash,West,Butwal,Completed
+ORD01684,2024-04-07,CUST0521,Data Analysis Guide,Books,4,37.8,0.0,Digital Wallet,North,Lalitpur,Completed
+ORD01685,2024-03-06,CUST0622,Novel,Books,1,12.0,0.1,Digital Wallet,East,Biratnagar,Completed
+ORD01686,2024-09-06,CUST0480,Headphones,Electronics,5,43.27,0.05,Debit Card,South,Birgunj,Completed
+ORD01687,2024-03-14,CUST0566,Cookware Set,Home & Kitchen,2,92.67,0.0,Digital Wallet,West,Nepalgunj,Completed
+ORD01688,2024-12-02,CUST0194,Headphones,Electronics,1,41.72,0.05,Credit Card,South,Rajbiraj,Completed
+ORD01689,2024-11-10,CUST0303,Jeans,Clothing,5,44.47,0.0,Cash,North,Kathmandu,Completed
+ORD01690,2024-12-25,CUST0599,Business Studies,Books,1,20.45,0.0,Credit Card,Central,Hetauda,Completed
+ORD01691,2024-11-30,CUST0426,Blender,Home & Kitchen,1,36.16,0.0,Cash,West,Butwal,Pending
+ORD01692,2024-03-30,CUST0429,T-Shirt,Clothing,5,15.56,0.05,Credit Card,West,Butwal,Completed
+ORD01693,2024-03-18,CUST0537,Jeans,Clothing,3,46.85,0.0,Bank Transfer,West,Dhangadhi,Completed
+ORD01694,2024-05-05,CUST0431,Cookware Set,Home & Kitchen,3,88.06,0.0,Digital Wallet,South,Janakpur,Completed
+ORD01695,2024-06-20,CUST0089,Coffee Maker,Home & Kitchen,4,55.05,0.05,Debit Card,East,Dharan,Completed
+ORD01696,2024-11-18,CUST0149,Jeans,Clothing,4,42.37,0.05,Digital Wallet,South,Lahan,Completed
+ORD01697,2024-09-25,CUST0545,Business Studies,Books,4,18.73,0.0,Debit Card,Central,Bharatpur,Completed
+ORD01698,2024-08-23,CUST0170,Keyboard,Electronics,1,32.54,0.0,,South,Lahan,Completed
+ORD01699,2024-11-17,CUST0466,Headphones,Electronics,3,46.5,0.0,Credit Card,East,Birtamod,Cancelled
+ORD01700,2024-08-24,CUST0333,Coffee Maker,Home & Kitchen,2,51.4,0.05,Cash,North,Bhaktapur,Completed
+ORD01701,2024-05-18,CUST0435,Python Basics,Books,5,22.42,0.1,Credit Card,North,Lalitpur,Completed
+ORD01702,2024-05-31,CUST0167,Headphones,Electronics,3,48.98,0.0,Credit Card,West,Dhangadhi,Completed
+ORD01703,2024-07-08,CUST0218,Smart Watch,Electronics,1,86.2,0.1,Cash,North,Bidur,Returned
+ORD01704,2024-02-02,CUST0482,Wireless Mouse,Electronics,5,19.22,0.1,Cash,South,Rajbiraj,Completed
+ORD01705,2024-09-28,CUST0121,Novel,Books,2,12.45,0.0,Debit Card,Central,Hetauda,Completed
+ORD01706,2024-08-26,CUST0216,Keyboard,Electronics,2,34.71,0.0,Credit Card,West,Dhangadhi,Completed
+ORD01707,2024-09-24,CUST0699,T-Shirt,Clothing,5,15.94,0.0,Cash,West,Dhangadhi,Completed
+ORD01708,2024-07-14,CUST0107,Data Analysis Guide,Books,4,37.97,0.0,Bank Transfer,West,Dhangadhi,Completed
+ORD01709,2024-10-13,CUST0405,Wireless Mouse,Electronics,5,19.19,0.05,Digital Wallet,North,Bhaktapur,Completed
+ORD01710,2024-12-13,CUST0107,Sneakers,Clothing,4,59.93,0.0,Credit Card,North,Lalitpur,Completed
+ORD01711,2024-07-27,CUST0496,Jacket,Clothing,5,73.99,0.15,Bank Transfer,South,Lahan,Completed
+ORD01712,2024-06-11,CUST0090,Blender,Home & Kitchen,1,37.37,0.05,Cash,West,Nepalgunj,Completed
+ORD01713,2024-02-08,CUST0402,Jeans,Clothing,3,41.67,0.1,Cash,West,Dhangadhi,Completed
+ORD01714,2024-10-11,CUST0308,Jacket,Clothing,2,69.63,0.1,Credit Card,East,Dharan,Completed
+ORD01715,2024-11-26,CUST0485,Wireless Mouse,Electronics,2,18.38,0.05,Debit Card,East,Itahari,Pending
+ORD01716,2024-09-13,CUST0003,Blender,Home & Kitchen,2,37.46,0.15,Digital Wallet,East,Birtamod,Returned
+ORD01717,2024-11-12,CUST0362,Coffee Maker,Home & Kitchen,2,49.92,0.2,Debit Card,West,Dhangadhi,Completed
+ORD01718,2024-11-11,CUST0380,Keyboard,Electronics,3,30.74,0.05,Credit Card,South,Janakpur,Completed
+ORD01719,2024-10-19,CUST0169,Jacket,Clothing,5,79.91,0.0,Credit Card,South,Rajbiraj,Completed
+ORD01720,2024-07-03,CUST0209,Data Analysis Guide,Books,4,35.95,0.05,Bank Transfer,Central,Hetauda,Cancelled
+ORD01721,2024-02-06,CUST0495,Wireless Mouse,Electronics,2,19.93,0.0,Bank Transfer,North,Bidur,Completed
+ORD01722,2024-01-02,CUST0387,Headphones,Electronics,3,45.87,0.05,Credit Card,North,Kathmandu,Completed
+ORD01723,2024-03-15,CUST0406,Sneakers,Clothing,3,65.27,0.05,Bank Transfer,Central,Hetauda,Completed
+ORD01724,2024-06-06,CUST0655,T-Shirt,Clothing,2,16.13,0.05,Bank Transfer,East,Itahari,Completed
+ORD01725,2024-09-29,CUST0284,Wireless Mouse,Electronics,3,17.05,0.1,Debit Card,South,Lahan,Pending
+ORD01726,2024-06-15,CUST0609,T-Shirt,Clothing,4,16.72,0.0,Digital Wallet,Central,Gorkha,Pending
+ORD01727,2024-01-09,CUST0682,Smart Watch,Electronics,2,80.39,0.05,Debit Card,North,,Completed
+ORD01728,2024-03-17,CUST0404,T-Shirt,Clothing,3,15.47,0.0,Debit Card,West,Pokhara,Completed
+ORD01729,2024-12-24,CUST0149,Bedsheet Set,Home & Kitchen,4,30.08,0.1,Digital Wallet,South,Lahan,Cancelled
+ORD01730,2024-12-27,CUST0293,Sneakers,Clothing,3,58.38,0.1,Debit Card,Central,Gorkha,Completed
+ORD01731,2024-05-18,CUST0033,Keyboard,Electronics,2,33.01,0.0,Debit Card,West,Nepalgunj,Completed
+ORD01732,2024-10-21,CUST0489,Data Analysis Guide,Books,3,34.29,0.1,Debit Card,North,Lalitpur,Completed
+ORD01733,2024-09-20,CUST0192,Wireless Mouse,Electronics,4,16.9,0.0,Credit Card,East,Birtamod,Completed
+ORD01734,2024-12-06,CUST0647,Coffee Maker,Home & Kitchen,2,49.6,0.1,Bank Transfer,West,Dhangadhi,Completed
+ORD01735,2024-11-20,CUST0458,T-Shirt,Clothing,3,13.81,0.1,Digital Wallet,South,Janakpur,Completed
+ORD01736,2024-08-18,CUST0343,Cookware Set,Home & Kitchen,4,87.56,0.05,Bank Transfer,North,Kathmandu,Pending
+ORD01737,2024-05-24,CUST0131,Wireless Mouse,Electronics,2,19.14,0.1,Cash,East,Biratnagar,Pending
+ORD01738,2024-08-17,CUST0070,Wireless Mouse,Electronics,2,18.79,0.15,Credit Card,West,Pokhara,Completed
+ORD01739,2024-04-26,CUST0471,Sneakers,Clothing,5,60.01,0.1,Debit Card,East,Itahari,Completed
+ORD01740,2024-05-07,CUST0537,Headphones,Electronics,2,47.35,0.05,Debit Card,South,Lahan,Completed
+ORD01741,2024-08-10,CUST0187,Headphones,Electronics,3,40.67,0.1,Bank Transfer,Central,Bharatpur,Completed
+ORD01742,2024-07-28,CUST0008,Bedsheet Set,Home & Kitchen,1,26.87,0.05,Debit Card,East,Itahari,Completed
+ORD01743,2024-07-31,CUST0224,Business Studies,Books,5,21.42,0.1,Digital Wallet,West,Dhangadhi,Cancelled
+ORD01744,2024-05-29,CUST0536,Smart Watch,Electronics,3,97.92,0.15,Credit Card,Central,Dhading,Completed
+ORD01745,2024-01-04,CUST0407,Data Analysis Guide,Books,4,34.88,0.0,Bank Transfer,Central,Bharatpur,Completed
+ORD01746,2024-08-08,CUST0060,Bedsheet Set,Home & Kitchen,4,25.7,0.0,Digital Wallet,South,Lahan,Pending
+ORD01747,2024-07-29,CUST0081,Novel,Books,2,12.91,0.0,Cash,South,Lahan,Cancelled
+ORD01748,2024-12-08,CUST0075,Blender,Home & Kitchen,2,41.6,0.0,Debit Card,Central,Dhading,Completed
+ORD01749,2024-07-03,CUST0531,Blender,Home & Kitchen,4,37.66,0.05,Debit Card,West,Dhangadhi,Completed
+ORD01750,2024-06-20,CUST0548,Sneakers,Clothing,5,57.21,0.0,Debit Card,Central,Bharatpur,Completed
+ORD01751,2024-01-25,CUST0286,Coffee Maker,Home & Kitchen,1,50.03,0.1,Cash,Central,Dhading,Completed
+ORD01752,2024-03-13,CUST0483,Python Basics,Books,5,24.72,0.0,Bank Transfer,West,Butwal,Completed
+ORD01753,2024-05-03,CUST0015,Keyboard,Electronics,5,35.21,0.0,Debit Card,East,Birtamod,Completed
+ORD01754,2024-05-18,CUST0394,Sneakers,Clothing,1,62.95,0.1,Digital Wallet,North,Bidur,Completed
+ORD01755,2024-05-12,CUST0191,Wireless Mouse,Electronics,1,17.94,0.05,Cash,South,Rajbiraj,Completed
+ORD01756,2024-05-24,CUST0575,Novel,Books,4,12.5,0.05,Digital Wallet,Central,Hetauda,Completed
+ORD01757,2024-10-08,CUST0343,Sneakers,Clothing,5,64.98,0.1,Digital Wallet,East,Biratnagar,Completed
+ORD01758,2024-02-17,CUST0596,Cookware Set,Home & Kitchen,2,95.44,0.2,Credit Card,West,Dhangadhi,Completed
+ORD01759,2024-05-01,CUST0395,Data Analysis Guide,Books,4,37.81,0.1,Credit Card,South,Janakpur,Completed
+ORD01760,2024-02-29,CUST0321,Data Analysis Guide,Books,5,34.52,0.0,Bank Transfer,East,Biratnagar,Completed
+ORD01761,2024-04-22,CUST0663,Keyboard,Electronics,2,31.25,0.0,Credit Card,South,Birgunj,Returned
+ORD01762,2024-09-07,CUST0698,Coffee Maker,Home & Kitchen,2,56.55,0.2,Cash,West,Butwal,Completed
+ORD01763,2024-01-18,CUST0319,Novel,Books,5,12.03,0.1,Digital Wallet,East,Biratnagar,Completed
+ORD01764,2024-05-04,CUST0251,Keyboard,Electronics,2,35.68,0.1,Cash,West,Pokhara,Completed
+ORD01765,2024-01-09,CUST0453,Blender,Home & Kitchen,3,38.52,0.1,Credit Card,South,Birgunj,Pending
+ORD01766,2024-12-15,CUST0121,Jacket,Clothing,3,73.86,0.0,,Central,Gorkha,Completed
+ORD01767,2024-09-23,CUST0271,Bedsheet Set,Home & Kitchen,3,27.63,0.05,Digital Wallet,East,Itahari,Completed
+ORD01768,2024-03-30,CUST0593,Jacket,Clothing,2,76.54,0.1,Bank Transfer,North,Bidur,Pending
+ORD01769,2024-03-13,CUST0628,Smart Watch,Electronics,4,87.05,0.15,Debit Card,West,Dhangadhi,Completed
+ORD01770,2024-02-06,CUST0291,Smart Watch,Electronics,4,94.25,0.0,Cash,South,Janakpur,Completed
+ORD01771,2024-06-22,CUST0274,Smart Watch,Electronics,2,87.55,0.1,Bank Transfer,South,Lahan,Completed
+ORD01772,2024-10-02,CUST0613,Keyboard,Electronics,3,31.5,0.0,Bank Transfer,Central,Hetauda,Returned
+ORD01773,2024-08-01,CUST0142,Bedsheet Set,Home & Kitchen,1,29.0,0.2,Cash,West,Butwal,Completed
+ORD01774,2024-11-18,CUST0043,Jeans,Clothing,2,38.36,0.0,Digital Wallet,West,Butwal,Completed
+ORD01775,2024-05-05,CUST0051,Wireless Mouse,Electronics,5,19.32,0.1,Bank Transfer,West,Nepalgunj,Pending
+ORD01776,2024-04-11,CUST0078,Blender,Home & Kitchen,3,38.42,0.0,Digital Wallet,South,Birgunj,Completed
+ORD01777,2024-06-23,CUST0616,Cookware Set,Home & Kitchen,4,94.97,0.1,Cash,North,Bidur,Completed
+ORD01778,2024-03-14,CUST0029,T-Shirt,Clothing,5,15.87,0.1,Digital Wallet,East,Dharan,Completed
+ORD01779,2024-12-23,CUST0233,Business Studies,Books,4,21.34,0.0,Debit Card,Central,Dhading,Completed
+ORD01780,2024-03-08,CUST0422,T-Shirt,Clothing,4,16.29,0.15,Bank Transfer,East,Birtamod,Completed
+ORD01781,2024-06-24,CUST0427,Data Analysis Guide,Books,4,34.39,0.15,Credit Card,Central,Gorkha,Completed
+ORD01782,2024-07-10,CUST0583,Wireless Mouse,Electronics,3,17.98,0.15,Debit Card,East,,Pending
+ORD01783,2024-01-21,CUST0687,Bedsheet Set,Home & Kitchen,4,29.6,0.0,Debit Card,North,Bhaktapur,Completed
+ORD01784,2024-06-20,CUST0282,Novel,Books,2,12.34,0.1,Debit Card,West,Butwal,Completed
+ORD01785,2024-06-15,CUST0164,Novel,Books,5,12.47,0.1,Cash,South,Birgunj,Completed
+ORD01786,2024-04-04,CUST0064,Jacket,Clothing,1,76.67,0.1,Digital Wallet,North,Lalitpur,Completed
+ORD01787,2024-02-16,CUST0624,Coffee Maker,Home & Kitchen,5,58.85,0.05,Bank Transfer,West,Butwal,Completed
+ORD01788,2024-01-17,CUST0262,Jacket,Clothing,5,70.64,0.1,Cash,North,Lalitpur,Completed
+ORD01789,2024-01-04,CUST0629,Coffee Maker,Home & Kitchen,1,56.22,0.0,Digital Wallet,Central,Dhading,Completed
+ORD01790,2024-06-25,CUST0244,Blender,Home & Kitchen,4,35.52,0.05,Cash,West,Butwal,Completed
+ORD01791,2024-02-02,CUST0530,Business Studies,Books,5,19.79,0.0,Credit Card,West,Butwal,Completed
+ORD01792,2024-12-17,CUST0451,Jacket,Clothing,3,78.46,0.0,Digital Wallet,East,Itahari,Completed
+ORD01793,2024-03-30,CUST0500,Wireless Mouse,Electronics,2,18.66,0.0,Credit Card,South,Janakpur,Completed
+ORD01794,2024-08-26,CUST0457,Cookware Set,Home & Kitchen,5,93.43,0.0,Cash,South,Lahan,Completed
+ORD01795,2024-09-03,CUST0215,Headphones,Electronics,3,49.26,0.1,Bank Transfer,South,Rajbiraj,Completed
+ORD01796,2024-06-30,CUST0073,Smart Watch,Electronics,1,95.23,0.05,Digital Wallet,East,Birtamod,Completed
+ORD01797,2024-11-19,CUST0008,Jacket,Clothing,2,76.18,0.0,Cash,South,Janakpur,Completed
+ORD01798,2024-02-10,CUST0295,Bedsheet Set,Home & Kitchen,4,31.05,0.1,Debit Card,Central,Bharatpur,Completed
+ORD01799,2024-03-26,CUST0625,Keyboard,Electronics,3,31.79,0.15,Bank Transfer,Central,Hetauda,Completed
+ORD01800,2024-04-02,CUST0450,Smart Watch,Electronics,2,95.53,0.15,Bank Transfer,Central,Gorkha,Returned
+ORD01801,2024-02-19,CUST0472,Wireless Mouse,Electronics,4,17.33,0.15,Debit Card,West,Butwal,Completed
+ORD01802,2024-04-17,CUST0182,Business Studies,Books,1,19.26,0.2,Credit Card,South,Rajbiraj,Completed
+ORD01803,2024-04-24,CUST0341,Coffee Maker,Home & Kitchen,2,53.59,0.1,Cash,North,Kathmandu,Completed
+ORD01804,2024-10-06,CUST0285,Headphones,Electronics,3,41.55,0.2,Digital Wallet,North,Bidur,Completed
+ORD01805,2024-04-20,CUST0096,Smart Watch,Electronics,1,89.93,0.15,Bank Transfer,West,Butwal,Completed
+ORD01806,2024-11-16,CUST0430,Sneakers,Clothing,2,56.54,0.0,Bank Transfer,South,Rajbiraj,Returned
+ORD01807,2024-10-09,CUST0255,Headphones,Electronics,5,46.78,0.15,Debit Card,Central,Hetauda,Completed
+ORD01808,2024-11-26,CUST0283,Blender,Home & Kitchen,5,35.79,0.1,Debit Card,South,,Pending
+ORD01809,2024-02-08,CUST0418,Jacket,Clothing,5,69.54,0.1,Bank Transfer,Central,Bharatpur,Completed
+ORD01810,2024-12-26,CUST0022,Data Analysis Guide,Books,2,38.96,0.15,Debit Card,Central,Dhading,Pending
+ORD01811,2024-08-12,CUST0656,Wireless Mouse,Electronics,1,19.33,0.05,Cash,East,Itahari,Returned
+ORD01812,2024-12-25,CUST0156,Blender,Home & Kitchen,5,42.03,0.05,Debit Card,Central,Dhading,Cancelled
+ORD01813,2024-05-09,CUST0476,Headphones,Electronics,2,45.35,0.1,Debit Card,Central,Gorkha,Completed
+ORD01814,2024-12-14,CUST0544,Business Studies,Books,4,18.15,0.1,Cash,North,Bidur,Pending
+ORD01815,2024-08-03,CUST0108,Novel,Books,1,12.32,0.15,Debit Card,South,Lahan,Completed
+ORD01816,2024-01-27,CUST0174,Bedsheet Set,Home & Kitchen,4,28.64,0.15,Cash,South,Lahan,Completed
+ORD01817,2024-05-30,CUST0289,Jeans,Clothing,3,37.94,0.1,Debit Card,South,Rajbiraj,Completed
+ORD01818,2024-02-20,CUST0573,Keyboard,Electronics,5,34.86,0.2,Credit Card,Central,Dhading,Completed
+ORD01819,2024-12-10,CUST0446,Cookware Set,Home & Kitchen,1,98.46,0.0,Digital Wallet,East,Itahari,Completed
+ORD01820,2024-04-21,CUST0327,Blender,Home & Kitchen,3,40.43,0.2,Bank Transfer,East,Dharan,Completed
+ORD01821,2024-03-22,CUST0595,Headphones,Electronics,5,45.39,0.0,Cash,West,Nepalgunj,Completed
+ORD01822,2024-07-21,CUST0332,T-Shirt,Clothing,2,15.54,0.1,Debit Card,North,Bhaktapur,Completed
+ORD01823,2024-06-04,CUST0621,Sneakers,Clothing,4,57.4,0.0,Digital Wallet,Central,Dhading,Completed
+ORD01824,2024-02-05,CUST0540,Cookware Set,Home & Kitchen,1,105.85,,Cash,South,Lahan,Pending
+ORD01825,2024-10-25,CUST0121,Coffee Maker,Home & Kitchen,4,54.35,0.05,Cash,East,Birtamod,Completed
+ORD01826,2024-11-05,CUST0269,Blender,Home & Kitchen,2,35.56,0.0,Cash,South,Lahan,Pending
+ORD01827,2024-09-28,CUST0018,Blender,Home & Kitchen,3,34.67,0.1,Digital Wallet,North,Bidur,Pending
+ORD01828,2024-08-13,CUST0167,Smart Watch,Electronics,5,92.56,0.1,Credit Card,West,Dhangadhi,Completed
+ORD01829,2024-05-27,CUST0016,T-Shirt,Clothing,4,16.75,0.0,Credit Card,South,Rajbiraj,Completed
+ORD01830,2024-07-17,CUST0074,Wireless Mouse,Electronics,3,20.3,0.1,Credit Card,West,Pokhara,Completed
+ORD01831,2024-07-09,CUST0003,Blender,Home & Kitchen,1,40.07,0.0,Credit Card,South,Rajbiraj,Completed
+ORD01832,2024-03-01,CUST0471,Jacket,Clothing,2,83.84,0.0,Bank Transfer,East,Dharan,Completed
+ORD01833,2024-01-30,CUST0287,T-Shirt,Clothing,5,15.89,0.0,Digital Wallet,West,Dhangadhi,Completed
+ORD01834,2024-04-02,CUST0329,Keyboard,Electronics,2,31.19,0.1,Digital Wallet,North,Lalitpur,Completed
+ORD01835,2024-06-15,CUST0536,Keyboard,Electronics,4,33.03,0.1,Digital Wallet,South,Birgunj,Completed
+ORD01836,2024-02-28,CUST0567,Cookware Set,Home & Kitchen,3,87.17,0.1,Credit Card,Central,Gorkha,Completed
+ORD01837,2024-02-09,CUST0374,Wireless Mouse,Electronics,2,17.55,0.15,Debit Card,West,Nepalgunj,Completed
+ORD01838,2024-11-07,CUST0321,Wireless Mouse,Electronics,4,18.35,0.1,Digital Wallet,Central,Gorkha,Completed
+ORD01839,2024-05-17,CUST0455,Coffee Maker,Home & Kitchen,2,51.94,0.1,Cash,Central,Hetauda,Pending
+ORD01840,2024-08-01,CUST0291,Sneakers,Clothing,2,66.59,0.2,Cash,West,Dhangadhi,Completed
+ORD01841,2024-07-10,CUST0310,Jacket,Clothing,3,83.93,0.05,Digital Wallet,East,Dharan,Completed
+ORD01842,2024-09-26,CUST0210,Jacket,Clothing,4,73.62,0.0,Credit Card,West,Dhangadhi,Completed
+ORD01843,2024-09-27,CUST0133,Cookware Set,Home & Kitchen,5,100.32,0.0,Digital Wallet,South,Birgunj,Completed
+ORD01844,2024-04-18,CUST0140,Jacket,Clothing,4,74.23,0.1,Digital Wallet,South,Lahan,Completed
+ORD01845,2024-11-06,CUST0459,Coffee Maker,Home & Kitchen,4,51.19,0.05,Cash,South,Lahan,Completed
+ORD01846,2024-05-15,CUST0582,Business Studies,Books,4,19.48,0.0,Cash,South,Janakpur,Completed
+ORD01847,2024-11-01,CUST0297,Bedsheet Set,Home & Kitchen,2,26.64,0.15,Credit Card,East,Dharan,Cancelled
+ORD01848,2024-05-28,CUST0067,T-Shirt,Clothing,2,14.58,0.2,Debit Card,North,Bhaktapur,Completed
+ORD01849,2024-02-10,CUST0428,Bedsheet Set,Home & Kitchen,3,26.52,0.0,Debit Card,Central,Dhading,Completed
+ORD01850,2024-10-05,CUST0632,Jeans,Clothing,4,38.84,0.0,Bank Transfer,West,Dhangadhi,Pending
+ORD01851,2024-01-12,CUST0370,T-Shirt,Clothing,4,14.22,0.0,Credit Card,Central,Bharatpur,Completed
+ORD01852,2024-10-09,CUST0019,Jeans,Clothing,1,46.17,0.05,Debit Card,East,Itahari,Pending
+ORD01853,2024-01-16,CUST0058,Jeans,Clothing,4,38.59,0.15,Credit Card,Central,Hetauda,Completed
+ORD01854,2024-03-16,CUST0366,Headphones,Electronics,2,43.72,0.1,Debit Card,South,Rajbiraj,Completed
+ORD01855,2024-08-08,CUST0604,Jeans,Clothing,5,42.68,0.0,Credit Card,South,Rajbiraj,Completed
+ORD01856,2024-12-10,CUST0041,Keyboard,Electronics,4,31.3,0.05,Debit Card,South,Rajbiraj,Completed
+ORD01857,2024-05-29,CUST0528,Jeans,Clothing,5,42.58,0.0,Digital Wallet,Central,Bharatpur,Completed
+ORD01858,2024-02-14,CUST0546,Jeans,Clothing,4,38.2,0.05,Digital Wallet,West,Butwal,Pending
+ORD01859,2024-03-26,CUST0037,Novel,Books,3,12.51,0.05,Debit Card,East,Birtamod,Completed
+ORD01860,2024-11-23,CUST0149,Wireless Mouse,Electronics,1,18.94,0.1,Digital Wallet,Central,Gorkha,Cancelled
+ORD01861,2024-09-22,CUST0003,Blender,Home & Kitchen,2,39.89,0.05,Digital Wallet,East,Biratnagar,Completed
+ORD01862,2024-02-06,CUST0397,T-Shirt,Clothing,5,15.37,0.15,Bank Transfer,South,Lahan,Completed
+ORD01863,2024-05-20,CUST0123,Smart Watch,Electronics,2,88.67,0.0,Bank Transfer,West,Nepalgunj,Cancelled
+ORD01864,2024-04-06,CUST0642,Wireless Mouse,Electronics,1,18.08,0.1,Debit Card,Central,Bharatpur,Cancelled
+ORD01865,2024-03-06,CUST0064,Smart Watch,Electronics,2,84.53,0.0,Cash,Central,Bharatpur,Completed
+ORD01866,2024-11-05,CUST0455,Wireless Mouse,Electronics,3,18.69,0.0,Digital Wallet,North,Kathmandu,Completed
+ORD01867,2024-08-14,CUST0551,Headphones,Electronics,4,40.76,0.15,Debit Card,North,Lalitpur,Completed
+ORD01868,2024-03-06,CUST0125,Jacket,Clothing,5,72.92,0.1,Cash,North,Kathmandu,Completed
+ORD01869,2024-08-26,CUST0177,Sneakers,Clothing,5,62.95,0.0,Cash,North,Lalitpur,Pending
+ORD01870,2024-05-31,CUST0558,Wireless Mouse,Electronics,3,17.09,0.05,Debit Card,Central,Hetauda,Completed
+ORD01871,2024-01-23,CUST0065,Wireless Mouse,Electronics,3,16.91,0.1,Credit Card,West,Butwal,Completed
+ORD01872,2024-06-13,CUST0310,Smart Watch,Electronics,5,92.87,0.15,Credit Card,Central,Gorkha,Completed
+ORD01873,2024-03-08,CUST0176,Jeans,Clothing,1,41.48,0.1,Digital Wallet,South,Birgunj,Completed
+ORD01874,2024-03-30,CUST0010,T-Shirt,Clothing,3,16.15,0.0,Bank Transfer,Central,Hetauda,Completed
+ORD01875,2024-11-17,CUST0317,Jacket,Clothing,3,82.97,0.05,Digital Wallet,South,Rajbiraj,Completed
+ORD01876,2024-09-16,CUST0341,Wireless Mouse,Electronics,4,20.55,0.0,Debit Card,Central,Bharatpur,Completed
+ORD01877,2024-02-19,CUST0244,Smart Watch,Electronics,5,88.43,0.0,Credit Card,North,Bhaktapur,Returned
+ORD01878,2024-11-07,CUST0569,Novel,Books,4,11.5,0.1,Digital Wallet,North,Bhaktapur,Cancelled
+ORD01879,2024-07-29,CUST0068,Smart Watch,Electronics,4,92.02,0.1,Credit Card,West,Nepalgunj,Completed
+ORD01880,2024-11-16,CUST0301,Headphones,Electronics,4,46.72,0.0,Cash,West,Butwal,Completed
+ORD01881,2024-09-30,CUST0127,Wireless Mouse,Electronics,3,19.18,0.1,Bank Transfer,East,Birtamod,Cancelled
+ORD01882,2024-05-04,CUST0531,Data Analysis Guide,Books,2,33.98,0.1,Credit Card,West,Dhangadhi,Cancelled
+ORD01883,2024-07-14,CUST0390,Blender,Home & Kitchen,2,34.73,0.1,Cash,Central,Dhading,Cancelled
+ORD01884,2024-07-13,CUST0494,Cookware Set,Home & Kitchen,4,89.89,0.0,Bank Transfer,Central,Bharatpur,Completed
+ORD01885,2024-09-20,CUST0076,Business Studies,Books,4,18.68,0.05,Debit Card,South,Birgunj,Completed
+ORD01886,2024-03-31,CUST0320,Smart Watch,Electronics,2,82.53,0.0,Bank Transfer,West,Pokhara,Completed
+ORD01887,2024-05-01,CUST0036,Novel,Books,5,13.25,0.0,Bank Transfer,North,Lalitpur,Completed
+ORD01888,2024-03-30,CUST0227,Keyboard,Electronics,5,28.9,0.0,Cash,South,Rajbiraj,Completed
+ORD01889,2024-04-18,CUST0662,Coffee Maker,Home & Kitchen,4,56.78,0.0,Debit Card,East,Dharan,Completed
+ORD01890,2024-02-29,CUST0509,T-Shirt,Clothing,2,16.63,0.0,Digital Wallet,Central,Dhading,Completed
+ORD01891,2024-01-14,CUST0055,T-Shirt,Clothing,5,14.69,0.0,Digital Wallet,Central,Dhading,Completed
+ORD01892,2024-12-10,CUST0259,Business Studies,Books,2,20.32,0.15,Cash,Central,Gorkha,Completed
+ORD01893,2024-01-28,CUST0610,Wireless Mouse,Electronics,3,19.48,0.1,Credit Card,East,Itahari,Completed
+ORD01894,2024-11-21,CUST0120,Novel,Books,5,11.64,0.0,Digital Wallet,Central,Dhading,Completed
+ORD01895,2024-01-02,CUST0530,T-Shirt,Clothing,3,15.08,0.15,Debit Card,South,Janakpur,Completed
+ORD01896,2024-10-11,CUST0225,Cookware Set,Home & Kitchen,2,102.58,0.0,Credit Card,North,Kathmandu,Cancelled
+ORD01897,2024-04-30,CUST0334,Business Studies,Books,1,21.28,0.05,Credit Card,East,Biratnagar,Completed
+ORD01898,2024-07-08,CUST0614,Wireless Mouse,Electronics,2,19.94,0.15,Cash,North,Bidur,Completed
+ORD01899,2024-04-13,CUST0471,Python Basics,Books,4,26.81,0.05,Credit Card,West,Butwal,Completed
+ORD01900,2024-06-28,CUST0199,Jeans,Clothing,4,41.22,0.0,Debit Card,Central,Hetauda,Completed
+ORD01901,2024-06-14,CUST0007,Blender,Home & Kitchen,2,40.45,0.05,Debit Card,West,Pokhara,Completed
+ORD01902,2024-07-12,CUST0165,Headphones,Electronics,1,46.47,0.05,Cash,West,Butwal,Completed
+ORD01903,2024-05-23,CUST0293,Jacket,Clothing,4,78.5,0.1,Digital Wallet,Central,Bharatpur,Pending
+ORD01904,2024-07-15,CUST0094,Coffee Maker,Home & Kitchen,1,58.45,0.05,Cash,East,Biratnagar,Completed
+ORD01905,2024-10-29,CUST0618,T-Shirt,Clothing,1,15.97,0.05,Cash,Central,Hetauda,Returned
+ORD01906,2024-06-08,CUST0039,Keyboard,Electronics,3,35.04,0.0,Credit Card,Central,Dhading,Completed
+ORD01907,2024-05-12,CUST0379,Smart Watch,Electronics,3,86.94,0.05,Credit Card,West,Dhangadhi,Completed
+ORD01908,2024-02-18,CUST0684,Data Analysis Guide,Books,2,36.53,0.0,Bank Transfer,South,Janakpur,Completed
+ORD01909,2024-05-11,CUST0235,Smart Watch,Electronics,2,85.59,0.15,Digital Wallet,South,Birgunj,Completed
+ORD01910,2024-02-15,CUST0376,Blender,Home & Kitchen,2,39.17,0.1,Credit Card,North,Lalitpur,Returned
+ORD01911,2024-03-07,CUST0052,Data Analysis Guide,Books,2,37.28,0.05,Cash,South,Birgunj,Completed
+ORD01912,2024-12-14,CUST0511,Wireless Mouse,Electronics,1,19.87,0.1,Credit Card,East,Biratnagar,Completed
+ORD01913,2024-02-02,CUST0685,Headphones,Electronics,1,44.66,0.0,Credit Card,North,Bidur,Completed
+ORD01914,2024-06-25,CUST0542,Blender,Home & Kitchen,2,38.45,0.0,Debit Card,North,Bhaktapur,Returned
+ORD01915,2024-11-01,CUST0105,Keyboard,Electronics,1,31.15,0.05,Digital Wallet,North,Bidur,Completed
+ORD01916,2024-12-14,CUST0247,Coffee Maker,Home & Kitchen,2,51.55,0.05,Digital Wallet,Central,,Completed
+ORD01917,2024-02-23,CUST0507,Coffee Maker,Home & Kitchen,3,52.65,0.1,Digital Wallet,Central,Dhading,Completed
+ORD01918,2024-02-29,CUST0560,Blender,Home & Kitchen,1,41.83,0.2,Credit Card,South,Lahan,Completed
+ORD01919,2024-05-16,CUST0283,T-Shirt,Clothing,4,14.52,0.05,Credit Card,North,Kathmandu,Completed
+ORD01920,2024-07-21,CUST0674,Coffee Maker,Home & Kitchen,4,61.29,0.05,Cash,North,Lalitpur,Completed
+ORD01921,2024-12-17,CUST0143,Bedsheet Set,Home & Kitchen,3,26.69,0.1,Bank Transfer,East,Birtamod,Pending
+ORD01922,2024-03-17,CUST0520,Smart Watch,Electronics,4,94.26,0.0,Digital Wallet,North,Bidur,Completed
+ORD01923,2024-03-01,CUST0348,Jacket,Clothing,5,76.97,0.0,Digital Wallet,West,Nepalgunj,Completed
+ORD01924,2024-04-02,CUST0499,Python Basics,Books,1,25.28,0.2,Credit Card,Central,Hetauda,Completed
+ORD01925,2024-11-16,CUST0418,Cookware Set,Home & Kitchen,1,98.96,0.15,Bank Transfer,South,Lahan,Completed
+ORD01926,2024-01-11,CUST0303,Jacket,Clothing,2,79.16,0.2,Bank Transfer,Central,Dhading,Completed
+ORD01927,2024-05-19,CUST0571,Jacket,Clothing,4,82.44,0.0,Cash,Central,Hetauda,Pending
+ORD01928,2024-02-13,CUST0589,Wireless Mouse,Electronics,5,18.94,0.0,Debit Card,North,Lalitpur,Completed
+ORD01929,2024-02-27,CUST0573,Keyboard,Electronics,5,29.28,0.05,Digital Wallet,North,Kathmandu,Completed
+ORD01930,2024-12-01,CUST0063,Wireless Mouse,Electronics,3,17.75,0.15,Digital Wallet,South,Janakpur,Cancelled
+ORD01931,2024-01-01,CUST0297,Business Studies,Books,3,21.12,0.0,Bank Transfer,North,Bidur,Completed
+ORD01932,2024-04-27,CUST0525,Wireless Mouse,Electronics,3,18.66,0.0,Credit Card,West,Pokhara,Completed
+ORD01933,2024-12-01,CUST0607,Cookware Set,Home & Kitchen,1,96.96,0.0,Cash,South,Janakpur,Completed
+ORD01934,2024-08-10,CUST0254,Wireless Mouse,Electronics,3,19.08,0.1,Digital Wallet,North,Kathmandu,Completed
+ORD01935,2024-01-27,CUST0519,Keyboard,Electronics,3,31.49,0.1,Debit Card,Central,Dhading,Completed
+ORD01936,2024-06-19,CUST0397,T-Shirt,Clothing,2,16.05,0.1,Bank Transfer,West,Butwal,Pending
+ORD01937,2024-12-21,CUST0155,Jacket,Clothing,4,79.44,0.0,Credit Card,North,Bidur,Pending
+ORD01938,2024-05-26,CUST0626,Blender,Home & Kitchen,5,40.17,0.1,Credit Card,North,Lalitpur,Completed
+ORD01939,2024-07-12,CUST0312,Novel,Books,2,12.69,0.05,Digital Wallet,Central,Gorkha,Cancelled
+ORD01940,2024-07-13,CUST0424,Business Studies,Books,5,21.92,0.0,Credit Card,North,Bidur,Completed
+ORD01941,2024-08-29,CUST0202,Headphones,Electronics,1,46.39,0.0,Cash,East,Itahari,Cancelled
+ORD01942,2024-03-09,CUST0018,Coffee Maker,Home & Kitchen,5,61.2,0.05,Debit Card,West,Nepalgunj,Pending
+ORD01943,2024-11-03,CUST0317,Keyboard,Electronics,4,29.64,0.0,Digital Wallet,Central,Hetauda,Cancelled
+ORD01944,2024-12-27,CUST0506,Data Analysis Guide,Books,2,36.37,0.2,Credit Card,West,Pokhara,Pending
+ORD01945,2024-02-22,CUST0230,T-Shirt,Clothing,4,15.87,0.05,Debit Card,West,Nepalgunj,Returned
+ORD01946,2024-10-26,CUST0651,Jacket,Clothing,2,75.37,0.05,Bank Transfer,East,Dharan,Completed
+ORD01947,2024-10-25,CUST0526,Wireless Mouse,Electronics,4,17.82,0.1,Debit Card,South,Janakpur,Completed
+ORD01948,2024-09-28,CUST0450,Wireless Mouse,Electronics,1,18.89,0.1,Cash,East,Biratnagar,Completed
+ORD01949,2024-05-15,CUST0565,Wireless Mouse,Electronics,2,18.13,0.0,Bank Transfer,West,Butwal,Completed
+ORD01950,2024-06-20,CUST0603,Data Analysis Guide,Books,2,38.5,0.1,Digital Wallet,South,Janakpur,Completed
+ORD01951,2024-11-03,CUST0505,Coffee Maker,Home & Kitchen,1,53.82,0.0,Digital Wallet,Central,Gorkha,Cancelled
+ORD01952,2024-02-25,CUST0578,Python Basics,Books,2,22.53,0.05,Bank Transfer,West,Butwal,Completed
+ORD01953,2024-10-30,CUST0500,Headphones,Electronics,4,46.21,0.1,Digital Wallet,West,Butwal,Pending
+ORD01954,2024-12-02,CUST0603,Coffee Maker,Home & Kitchen,4,54.29,0.1,Bank Transfer,East,Biratnagar,Completed
+ORD01955,2024-09-06,CUST0073,Wireless Mouse,Electronics,3,17.04,0.05,Cash,North,Bhaktapur,Pending
+ORD01956,2024-05-04,CUST0241,Jeans,Clothing,1,43.02,0.0,Bank Transfer,Central,Hetauda,Returned
+ORD01957,2024-07-23,CUST0622,T-Shirt,Clothing,2,15.27,0.05,Digital Wallet,West,Nepalgunj,Completed
+ORD01958,2024-01-19,CUST0332,Smart Watch,Electronics,5,83.49,0.0,Debit Card,West,Dhangadhi,Completed
+ORD01959,2024-12-07,CUST0011,Jeans,Clothing,2,43.32,0.15,Cash,West,Dhangadhi,Completed
+ORD01960,2024-05-05,CUST0594,Smart Watch,Electronics,1,91.21,0.05,Debit Card,Central,Gorkha,Pending
+ORD01961,2024-01-21,CUST0459,Sneakers,Clothing,3,64.21,0.15,Debit Card,North,Bidur,Pending
+ORD01962,2024-08-28,CUST0638,Cookware Set,Home & Kitchen,1,93.06,0.05,Debit Card,South,Rajbiraj,Completed
+ORD01963,2024-08-15,CUST0012,Keyboard,Electronics,2,30.55,0.15,Cash,South,Lahan,Completed
+ORD01964,2024-01-20,CUST0103,Data Analysis Guide,Books,5,38.82,0.0,Debit Card,South,Birgunj,Completed
+ORD01965,2024-10-01,CUST0358,Jacket,Clothing,2,76.76,0.0,Digital Wallet,North,Bhaktapur,Completed
+ORD01966,2024-08-21,CUST0128,Coffee Maker,Home & Kitchen,4,49.83,0.0,Debit Card,North,Bidur,Pending
+ORD01967,2024-10-17,CUST0365,Cookware Set,Home & Kitchen,3,102.65,0.0,Cash,North,Bhaktapur,Completed
+ORD01968,2024-10-29,CUST0243,Blender,Home & Kitchen,2,35.84,0.15,Credit Card,East,Dharan,Cancelled
+ORD01969,2024-03-18,CUST0148,Coffee Maker,Home & Kitchen,4,59.01,0.1,Debit Card,North,Kathmandu,Returned
+ORD01970,2024-03-18,CUST0540,Python Basics,Books,3,25.32,0.1,Debit Card,Central,Hetauda,Cancelled
+ORD01971,2024-12-04,CUST0028,Coffee Maker,Home & Kitchen,2,61.22,0.05,Bank Transfer,East,Dharan,Completed
+ORD01972,2024-07-13,CUST0613,Wireless Mouse,Electronics,2,20.58,0.1,Cash,Central,Dhading,Completed
+ORD01973,2024-06-09,CUST0108,Keyboard,Electronics,5,30.73,0.1,Credit Card,North,Bhaktapur,Pending
+ORD01974,2024-04-15,CUST0407,Coffee Maker,Home & Kitchen,1,58.77,0.15,Debit Card,West,Pokhara,Completed
+ORD01975,2024-08-21,CUST0695,Smart Watch,Electronics,5,86.3,0.1,Digital Wallet,East,Birtamod,Returned
+ORD01976,2024-10-02,CUST0080,Headphones,Electronics,3,46.73,0.1,Credit Card,South,Birgunj,Completed
+ORD01977,2024-01-01,CUST0649,Keyboard,Electronics,5,33.01,0.0,Credit Card,East,Dharan,Completed
+ORD01978,2024-07-21,CUST0213,Jeans,Clothing,2,38.3,0.2,Debit Card,North,Bidur,Returned
+ORD01979,2024-04-12,CUST0519,Wireless Mouse,Electronics,3,16.67,0.0,Debit Card,East,Dharan,Pending
+ORD01980,2024-04-12,CUST0600,Coffee Maker,Home & Kitchen,4,50.2,0.05,Cash,Central,Gorkha,Completed
+ORD01981,2024-11-17,CUST0163,Bedsheet Set,Home & Kitchen,2,25.99,0.15,Credit Card,East,Birtamod,Completed
+ORD01982,2024-01-23,CUST0244,Bedsheet Set,Home & Kitchen,2,26.79,0.0,Digital Wallet,Central,Gorkha,Completed
+ORD01983,2024-05-25,CUST0603,Jeans,Clothing,3,46.18,0.0,Debit Card,North,Bhaktapur,Completed
+ORD01984,2024-06-16,CUST0072,Jeans,Clothing,4,42.59,0.05,Digital Wallet,East,Dharan,Completed
+ORD01985,2024-10-19,CUST0076,Sneakers,Clothing,2,64.52,0.05,Cash,South,Rajbiraj,Completed
+ORD01986,2024-02-17,CUST0212,Sneakers,Clothing,4,65.07,0.15,Debit Card,Central,Hetauda,Completed
+ORD01987,2024-06-07,CUST0423,Blender,Home & Kitchen,4,40.34,0.15,Cash,West,Butwal,Completed
+ORD01988,2024-02-25,CUST0565,Wireless Mouse,Electronics,1,18.24,0.05,Credit Card,Central,Dhading,Completed
+ORD01989,2024-10-15,CUST0394,Data Analysis Guide,Books,5,38.15,0.2,Digital Wallet,South,Birgunj,Completed
+ORD01990,2024-08-19,CUST0346,Keyboard,Electronics,1,34.02,0.1,Debit Card,South,Janakpur,Completed
+ORD01991,2024-06-30,CUST0610,Bedsheet Set,Home & Kitchen,4,29.78,0.15,Debit Card,West,Butwal,Completed
+ORD01992,2024-05-23,CUST0121,Coffee Maker,Home & Kitchen,3,60.41,0.0,Credit Card,East,Dharan,Completed
+ORD01993,2024-02-26,CUST0632,Wireless Mouse,Electronics,4,19.09,0.05,Debit Card,North,Bhaktapur,Completed
+ORD01994,2024-12-03,CUST0219,Blender,Home & Kitchen,4,38.62,0.0,Debit Card,Central,Hetauda,Completed
+ORD01995,2024-08-25,CUST0194,Smart Watch,Electronics,4,97.53,0.0,,North,Lalitpur,Completed
+ORD01996,2024-04-26,CUST0668,Coffee Maker,Home & Kitchen,4,55.0,0.1,Bank Transfer,South,Rajbiraj,Pending
+ORD01997,2024-05-31,CUST0453,Blender,Home & Kitchen,5,40.98,0.0,Debit Card,South,Janakpur,Pending
+ORD01998,2024-02-26,CUST0632,Wireless Mouse,Electronics,4,19.09,0.05,Debit Card,North,Bhaktapur,Completed
+ORD01999,2024-12-03,CUST0219,Blender,Home & Kitchen,4,38.62,0.0,Debit Card,Central,Hetauda,Completed
+ORD02000,2024-08-25,CUST0194,Smart Watch,Electronics,4,97.53,0.0,,North,Lalitpur,Completed
